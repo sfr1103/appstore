@@ -1,0 +1,33 @@
+services:
+  lite:
+    image: ghcr.io/nuomiiiii/lite:2.3.10
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/nuomiiiii/lite:2.3.10
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      # Panel. LITE_LISTEN defaults to 0.0.0.0:27777 and takes a full address,
+      # not a bare port, so the container side is pinned and only the host port varies.
+      - ${PANEL_APP_PORT_HTTP}:27777
+      # Built-in HTTPS listener (settings key https_listen, ":36888" by default,
+      # disabled until enabled in the admin panel). Mapped here so turning HTTPS on
+      # later does not require re-creating the container. Remove this line if you
+      # terminate TLS at a reverse proxy instead and do not want the port exposed.
+      - ${PANEL_APP_PORT_HTTPS}:36888
+    environment:
+      # Log timestamps and scheduled tasks (traffic resets, reports) use this zone.
+      # LITE_DEPLOYMENT=docker is already baked into the image and keeps the
+      # in-app self-update disabled, so there is nothing to set for it here.
+      TZ: ${TZ}
+    volumes:
+      # SQLite database (lite.db), metrics store, themes and generated secrets.
+      # Back this up before any upgrade: schema migrations run on first start.
+      - ./data:/app/data
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

@@ -1,0 +1,35 @@
+name: Dozzle
+tags:
+  - "实用工具"
+title: "Dozzle 容器日志查看"
+description: "轻量、网页式的 Docker 实时日志查看器。在浏览器中实时串流容器日志（不存储日志文件），支持容器名称模糊搜索、正则与 SQL 日志搜索、分屏多日志查看、实时 CPU/内存统计，以及可选的多主机代理。"
+additionalProperties:
+  key: dozzle
+  name: Dozzle
+  tags:
+    - Tool
+  shortDescZh: "轻量实时的 Docker 容器日志网页查看器"
+  shortDescEn: "Lightweight real-time Docker container log viewer"
+  description:
+    en: "Lightweight, web-based real-time Docker log viewer. It streams container logs live in the browser (no log files stored), with fuzzy container search, regex and SQL log search, split-screen multi-log view, live CPU/memory stats, and optional multi-host agents. Ideal for quickly tailing logs across many containers."
+    es-es: "Visor de logs de Docker en tiempo real, ligero y basado en web. Transmite los logs de los contenedores en directo en el navegador (sin guardar archivos), con busqueda difusa de contenedores, busqueda de logs por regex y SQL, vista multipanel, estadisticas de CPU/memoria en vivo y agentes multi-host opcionales."
+    ja: "軽量な Web ベースの Docker リアルタイムログビューア。ブラウザでコンテナログをライブ表示(ログファイルは保存しない)。コンテナ名のあいまい検索、正規表現・SQL によるログ検索、分割画面での複数ログ表示、CPU/メモリのライブ統計、任意のマルチホストエージェントに対応します。"
+    ms: "Pelihat log Docker masa nyata berasaskan web yang ringan. Menstrim log kontena secara langsung dalam pelayar (tiada fail log disimpan), dengan carian kabur kontena, carian log regex dan SQL, paparan berbilang log, statistik CPU/memori langsung, dan ejen berbilang hos pilihan."
+    pt-br: "Visualizador de logs do Docker em tempo real, leve e baseado na web. Transmite logs dos contêineres ao vivo no navegador (sem salvar arquivos), com busca difusa de contêineres, busca de logs por regex e SQL, visualizacao em varias janelas, estatisticas de CPU/memoria ao vivo e agentes multi-host opcionais."
+    ru: "Легкий веб-просмотрщик логов Docker в реальном времени. Транслирует логи контейнеров прямо в браузер (без сохранения файлов), с нечетким поиском контейнеров, поиском логов по regex и SQL, многооконным просмотром, живой статистикой CPU/памяти и опциональными агентами для нескольких хостов."
+    ko: "가벼운 웹 기반 Docker 실시간 로그 뷰어입니다. 컨테이너 로그를 브라우저로 실시간 스트리밍하며(로그 파일 저장 없음), 컨테이너 퍼지 검색, 정규식 및 SQL 로그 검색, 분할 화면 다중 로그 보기, 실시간 CPU/메모리 통계, 선택적 멀티 호스트 에이전트를 지원합니다."
+    zh-Hant: "輕量、網頁式的 Docker 即時日誌檢視器。在瀏覽器中即時串流容器日誌（不儲存日誌檔），支援容器名稱模糊搜尋、正規表達式與 SQL 日誌搜尋、分割畫面多日誌檢視、即時 CPU/記憶體統計，以及可選的多主機代理。"
+    zh: "轻量、网页式的 Docker 实时日志查看器。在浏览器中实时串流容器日志（不存储日志文件），支持容器名称模糊搜索、正则与 SQL 日志搜索、分屏多日志查看、实时 CPU/内存统计，以及可选的多主机代理。"
+    tr: "Hafif, web tabanli gercek zamanli Docker log goruntuleyici. Konteyner loglarini tarayiciya canli akitir (log dosyasi saklamaz); bulanik konteyner arama, regex ve SQL log arama, bolunmus coklu log gorunumu, canli CPU/bellek istatistikleri ve istege bagli coklu ana bilgisayar ajanlari sunar."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+    - arm/v6
+    - arm/v7
+  recommend: 0
+  website: https://dozzle.dev
+  github: https://github.com/amir20/dozzle
+  document: https://dozzle.dev/guide/getting-started

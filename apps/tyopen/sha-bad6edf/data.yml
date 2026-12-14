@@ -1,0 +1,112 @@
+additionalProperties:
+  formFields:
+  - default: 10000
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Port
+    labelZh: 端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Port
+      es-es: Puerto
+      ja: ポート
+      ms: Port
+      pt-br: Porta
+      ru: Порт
+      ko: 포트
+      zh-Hant: 埠
+      zh: 端口
+      tr: Bağlantı Noktası
+  - default: ''
+    envKey: TYOPEN_ADMIN_PASSWORD
+    labelEn: Admin Password
+    labelZh: 管理员密码
+    required: true
+    type: password
+    label:
+      en: Admin Password
+      es-es: Contrasena del administrador
+      ja: 管理者パスワード
+      ms: Kata Laluan Pentadbir
+      pt-br: Senha do administrador
+      ru: Пароль администратора
+      ko: 관리자 비밀번호
+      zh-Hant: 管理員密碼
+      zh: 管理员密码
+      tr: Yonetici Parolasi
+  - default: ''
+    envKey: TYOPEN_JWT_SECRET
+    labelEn: JWT Secret
+    labelZh: JWT 密钥
+    required: true
+    type: password
+    label:
+      en: JWT Secret
+      es-es: Secreto JWT
+      ja: JWT シークレット
+      ms: Rahsia JWT
+      pt-br: Segredo JWT
+      ru: Секрет JWT
+      ko: JWT 시크릿
+      zh-Hant: JWT 密鑰
+      zh: JWT 密钥
+      tr: JWT Gizli Anahtari
+  - default: ''
+    edit: true
+    envKey: TYOPEN_SITE_URL
+    labelEn: Site URL
+    labelZh: 站点访问地址
+    required: true
+    rule: paramHttp
+    type: text
+    label:
+      en: Site URL
+      es-es: URL del sitio
+      ja: サイトURL
+      ms: URL Laman
+      pt-br: URL do site
+      ru: URL сайта
+      ko: 사이트 URL
+      zh-Hant: 站點存取位址
+      zh: 站点访问地址
+      tr: Site URL'si
+  - default: 127.0.0.1
+    edit: true
+    envKey: TYOPEN_TRUSTED_PROXIES
+    labelEn: Trusted Proxies
+    labelZh: 受信反向代理
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Trusted Proxies
+      es-es: Proxies de confianza
+      ja: 信頼するプロキシ
+      ms: Proksi Dipercayai
+      pt-br: Proxies confiaveis
+      ru: Доверенные прокси
+      ko: 신뢰할 프록시
+      zh-Hant: 受信反向代理
+      zh: 受信反向代理
+      tr: Guvenilen Proksiler
+  - default: Asia/Shanghai
+    edit: true
+    envKey: TZ
+    labelEn: Timezone
+    labelZh: 时区
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Timezone
+      es-es: Zona horaria
+      ja: タイムゾーン
+      ms: Zon Waktu
+      pt-br: Fuso horario
+      ru: Часовой пояс
+      ko: 시간대
+      zh-Hant: 時區
+      zh: 时区
+      tr: Saat Dilimi

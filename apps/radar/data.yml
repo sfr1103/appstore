@@ -1,0 +1,33 @@
+name: Freebie Radar
+tags:
+  - "实用工具"
+title: "Freebie Radar 白嫖资源雷达"
+description: "白嫖与资讯资源聚合雷达。定时采集 100+ 个源，用 AI 二审过滤掉假福利，按获取方式（抽奖/试用/推广）分级隔离，并支持 Telegram 即时推送。内置 Web 管理界面、SQLite 存储、定时调度，可选接入 FlareSolverr 绕过 Cloudflare 采集受限站点。"
+additionalProperties:
+  key: radar
+  name: Freebie Radar
+  tags:
+    - Tool
+  shortDescZh: "白嫖资源聚合雷达：100+ 源采集 + AI 过滤 + TG 推送"
+  shortDescEn: "Freebie aggregator: 100+ sources, AI filtering, Telegram push"
+  description:
+    en: "Freebie and information aggregator radar. Collects from 100+ sources on a schedule, uses an AI second pass to filter out fake offers, separates entries by how they are obtained (giveaway, trial, promotion), and pushes to Telegram. Ships a web admin UI, SQLite storage and a built-in scheduler, with optional FlareSolverr to collect from Cloudflare-protected sites."
+    es-es: "Radar agregador de oportunidades y recursos. Recopila de mas de 100 fuentes de forma programada, aplica una segunda pasada de IA para descartar ofertas falsas, separa las entradas segun su forma de obtencion (sorteo, prueba, promocion) y envia a Telegram. Incluye interfaz web de administracion, almacenamiento SQLite y programador integrado, con FlareSolverr opcional para sitios protegidos por Cloudflare."
+    ja: "無料配布・情報リソースの集約レーダー。100 以上のソースを定期的に収集し、AI による二次審査で偽のお得情報を除外、入手方法(抽選・トライアル・プロモーション)ごとに分類し、Telegram へ通知します。Web 管理画面、SQLite 保存、内蔵スケジューラを備え、Cloudflare 保護サイト向けに FlareSolverr を任意で併用できます。"
+    ms: "Radar pengagregat tawaran dan sumber maklumat. Mengumpul daripada lebih 100 sumber mengikut jadual, menggunakan pas kedua AI untuk menapis tawaran palsu, memisahkan entri mengikut cara diperoleh (cabutan, percubaan, promosi) dan menghantar ke Telegram. Disertakan UI pentadbir web, storan SQLite dan penjadual terbina dalam, dengan FlareSolverr pilihan untuk laman dilindungi Cloudflare."
+    pt-br: "Radar agregador de ofertas e recursos. Coleta de mais de 100 fontes de forma agendada, aplica uma segunda passada de IA para descartar ofertas falsas, separa as entradas pelo modo de obtencao (sorteio, teste, promocao) e envia para o Telegram. Inclui interface web de administracao, armazenamento SQLite e agendador integrado, com FlareSolverr opcional para sites protegidos pela Cloudflare."
+    ru: "Радар-агрегатор халявы и информационных ресурсов. Регулярно собирает данные из более чем 100 источников, применяет второй проход ИИ для отсева фальшивых предложений, разделяет записи по способу получения (розыгрыш, пробный период, промоакция) и отправляет в Telegram. Включает веб-панель администратора, хранилище SQLite и встроенный планировщик, а также опциональный FlareSolverr для сайтов под защитой Cloudflare."
+    ko: "무료 혜택 및 정보 리소스 수집 레이더입니다. 100개 이상의 소스를 주기적으로 수집하고, AI 2차 심사로 가짜 혜택을 걸러내며, 획득 방식(추첨, 체험, 프로모션)별로 분리해 Telegram으로 전송합니다. 웹 관리 UI, SQLite 저장소, 내장 스케줄러를 포함하며 Cloudflare 보호 사이트 수집용 FlareSolverr를 선택적으로 사용할 수 있습니다."
+    zh-Hant: "白嫖與資訊資源聚合雷達。定時採集 100+ 個來源，用 AI 二審過濾假福利，依取得方式（抽獎/試用/推廣）分級隔離，並支援 Telegram 即時推送。內建 Web 管理介面、SQLite 儲存、定時排程，可選接入 FlareSolverr 繞過 Cloudflare 採集受限站點。"
+    zh: "白嫖与资讯资源聚合雷达。定时采集 100+ 个源，用 AI 二审过滤掉假福利，按获取方式（抽奖/试用/推广）分级隔离，并支持 Telegram 即时推送。内置 Web 管理界面、SQLite 存储、定时调度，可选接入 FlareSolverr 绕过 Cloudflare 采集受限站点。"
+    tr: "Ucretsiz firsat ve bilgi kaynaklarini birlestiren radar. 100'den fazla kaynaktan duzenli olarak veri toplar, sahte firsatlari elemek icin ikinci bir AI gecisi uygular, kayitlari edinme bicimine gore (cekilis, deneme, promosyon) ayirir ve Telegram'a gonderir. Web yonetim arayuzu, SQLite depolama ve yerlesik zamanlayici icerir; Cloudflare korumali siteler icin istege bagli FlareSolverr destegi sunar."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/ZiChuanLan/freebie-radar
+  github: https://github.com/ZiChuanLan/freebie-radar
+  document: https://github.com/ZiChuanLan/freebie-radar/blob/main/README.md

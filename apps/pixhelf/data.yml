@@ -1,0 +1,33 @@
+name: Pixhelf
+tags:
+  - "实用工具"
+title: "Pixhelf 相册"
+description: "以 Rust 编写的快速自建相册与视频画廊，支持中文自然语言搜索与以图搜图。可浏览图片、视频、GIF 与实况照片，管理相册与收藏，上传与下载原图，并连接本地媒体目录或 OpenList 外部存储。"
+additionalProperties:
+  key: pixhelf
+  name: Pixhelf
+  tags:
+    - Tool
+  shortDescZh: "Rust 自建相册/画廊，支持中文搜索与以图搜图"
+  shortDescEn: "Rust self-hosted photo/video gallery with Chinese search and image search"
+  description:
+    en: "Fast self-hosted photo and video gallery written in Rust, with Chinese natural-language search and reverse image search. Browse images, videos, GIFs and live photos, organize albums and favorites, upload and download originals, and connect a local media folder or OpenList storage."
+    es-es: "Galeria de fotos y videos autoalojada y rapida, escrita en Rust, con busqueda en lenguaje natural en chino y busqueda por imagen. Explora imagenes, videos, GIF y fotos en vivo, organiza albumes y favoritos, sube y descarga originales, y conecta una carpeta local u OpenList."
+    ja: "Rust 製の高速なセルフホスト型フォト・動画ギャラリー。中国語の自然言語検索と類似画像検索に対応し、画像・動画・GIF・ライブフォトの閲覧、アルバムとお気に入りの整理、原本のアップロードとダウンロード、ローカルフォルダや OpenList の接続ができます。"
+    ms: "Galeri foto dan video yang dihoskan sendiri dan pantas, ditulis dalam Rust, dengan carian bahasa semula jadi Cina dan carian imej terbalik. Layari imej, video, GIF dan foto langsung, susun album dan kegemaran, muat naik dan turun asal, serta sambungkan folder media tempatan atau OpenList."
+    pt-br: "Galeria de fotos e videos auto-hospedada e rapida, escrita em Rust, com busca em linguagem natural em chines e busca por imagem. Navegue por imagens, videos, GIFs e fotos ao vivo, organize albuns e favoritos, envie e baixe originais e conecte uma pasta local ou OpenList."
+    ru: "Быстрая самостоятельно размещаемая галерея фото и видео на Rust с поиском на китайском естественном языке и поиском по изображению. Просмотр изображений, видео, GIF и живых фото, альбомы и избранное, загрузка и скачивание оригиналов, подключение локальной папки или OpenList."
+    ko: "Rust로 작성된 빠른 자체 호스팅 사진·동영상 갤러리입니다. 중국어 자연어 검색과 이미지로 검색을 지원하며, 이미지·동영상·GIF·라이브 포토 감상, 앨범과 즐겨찾기 정리, 원본 업로드/다운로드, 로컬 폴더 및 OpenList 연결이 가능합니다."
+    zh-Hant: "以 Rust 撰寫的快速自架相片與影片畫廊，支援中文自然語言搜尋與以圖搜圖。可瀏覽圖片、影片、GIF 與實況照片，管理相簿與收藏，上傳與下載原檔，並連接本機媒體目錄或 OpenList 外部儲存。"
+    zh: "以 Rust 编写的快速自建相册与视频画廊，支持中文自然语言搜索与以图搜图。可浏览图片、视频、GIF 与实况照片，管理相册与收藏，上传与下载原图，并连接本地媒体目录或 OpenList 外部存储。"
+    tr: "Rust ile yazilmis, hizli ve kendi sunucunuzda barindirilan foto ve video galerisi; Cince dogal dil aramasi ve ters gorsel arama destekler. Gorsel, video, GIF ve canli fotograflari gezin, albüm ve favorileri duzenle, orijinalleri yukle/indir ve yerel medya klasoru ya da OpenList baglayin."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/eureka6/Pixhelf
+  github: https://github.com/eureka6/Pixhelf
+  document: https://github.com/eureka6/Pixhelf/blob/master/docs/README.md

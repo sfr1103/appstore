@@ -1,0 +1,57 @@
+additionalProperties:
+  formFields:
+  - default: 17800
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Port
+    labelZh: 端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Port
+      es-es: Puerto
+      ja: ポート
+      ms: Port
+      pt-br: Porta
+      ru: Порт
+      ko: 포트
+      zh-Hant: 埠
+      zh: 端口
+      tr: Bağlantı Noktası
+  - default: zh
+    edit: true
+    envKey: FLUXDOWN_LANG
+    labelEn: Web UI Language
+    labelZh: 界面语言
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Web UI Language
+      es-es: Idioma de la interfaz web
+      ja: Web UI の言語
+      ms: Bahasa Antara Muka Web
+      pt-br: Idioma da interface web
+      ru: Язык веб-интерфейса
+      ko: 웹 UI 언어
+      zh-Hant: 介面語言
+      zh: 界面语言
+      tr: Web Arayuz Dili
+  - default: ''
+    envKey: FLUXDOWN_TOKEN
+    labelEn: Access Key
+    labelZh: 访问密钥
+    required: false
+    type: password
+    label:
+      en: Access Key
+      es-es: Clave de acceso
+      ja: アクセスキー
+      ms: Kunci Akses
+      pt-br: Chave de acesso
+      ru: Ключ доступа
+      ko: 액세스 키
+      zh-Hant: 存取金鑰
+      zh: 访问密钥
+      tr: Erisim Anahtari

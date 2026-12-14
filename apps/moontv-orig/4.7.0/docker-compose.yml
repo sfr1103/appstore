@@ -1,0 +1,61 @@
+services:
+  moontv-orig-core:
+    image: ghcr.io/stardm0/moontv:v4.7.0
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/stardm0/moontv:v4.7.0
+    container_name: ${CONTAINER_NAME}
+    restart: unless-stopped
+    networks:
+      - 1panel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:3000
+    environment:
+      # Required in redis/upstash storage mode. Set a strong password.
+      USERNAME: ${USERNAME}
+      PASSWORD: ${PASSWORD}
+      # Storage backend this stack provisions. Keep redis to use the bundled store.
+      NEXT_PUBLIC_STORAGE_TYPE: redis
+      # Points at the bundled redis service. The suffix ${CONTAINER_NAME}-moontv-orig-redis
+      # matches the container_name the generator assigns, so instances do not collide.
+      REDIS_URL: redis://${CONTAINER_NAME}-moontv-orig-redis:6379
+      TZ: ${TZ:-Asia/Shanghai}
+    depends_on:
+      moontv-orig-redis:
+        condition: service_healthy
+    labels:
+      createdBy: Apps
+
+  moontv-orig-redis:
+    image: redis:7-alpine
+    container_name: ${CONTAINER_NAME}-moontv-orig-redis
+    restart: unless-stopped
+    networks:
+      - 1panel-network
+    volumes:
+      # AOF persistence so favorites and play records survive restarts.
+      - moontv-orig-redis-data:/data
+    command:
+      - redis-server
+      - "--appendonly"
+      - "yes"
+    healthcheck:
+      test:
+        - CMD
+        - redis-cli
+        - ping
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    labels:
+      createdBy: Apps
+
+volumes:
+  moontv-orig-redis-data:
+    # Bind the volume name to this instance so several MoonTV installs on the same
+    # 1Panel host do not share (and clobber) one redis data volume.
+    name: ${CONTAINER_NAME}-redis-data
+
+networks:
+  1panel-network:
+    external: true

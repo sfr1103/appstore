@@ -1,0 +1,52 @@
+services:
+  pansou:
+    # Pinned by digest — upstream publishes no versioned tags.
+    # Auto-update cannot track this app; bump the digest manually.
+    image: ghcr.io/fish2018/pansou-web@sha256:36b137896fc0de747ec12b0196d9f45da29c671438897dae19135ab1f784d0d7
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/fish2018/pansou-web@sha256:36b137896fc0de747ec12b0196d9f45da29c671438897dae19135ab1f784d0d7
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      # nginx serves the web UI on 80 and proxies /api to the backend, which
+      # listens on 127.0.0.1:8888 inside the same container. Only 80 is needed
+      # for plain HTTP service; the backend port is never published.
+      - ${PANEL_APP_PORT_HTTP}:80
+      # 443 only starts listening once /app/data/ssl holds fullchain.pem and
+      # privkey.pem; mapping it up front lets HTTPS be enabled without re-creating.
+      - ${PANEL_APP_PORT_HTTPS}:443
+    environment:
+      # Backend bind address inside the container. Must stay 127.0.0.1:8888 so the
+      # backend is never reachable directly from outside the frontend proxy.
+      PANSOU_HOST: 127.0.0.1
+      PANSOU_PORT: 8888
+      # All persistent data lives under /app/data, including the optional
+      # ssl directory used for built-in HTTPS.
+      CACHE_PATH: /app/data/cache
+      LOG_PATH: /app/data/logs
+      # nginx server_name. With a real domain here, keep it in sync with
+      # PANEL_APP_PORT_HTTPS if you enable the built-in HTTPS.
+      DOMAIN: ${DOMAIN}
+      # JWT authentication for the whole panel. Leaving this enabled is the safe
+      # default for anything reachable beyond localhost.
+      AUTH_ENABLED: "true"
+      # Comma separated user:pass pairs. Do not use a comma inside a password.
+      AUTH_USERS: ${AUTH_USERS}
+      # When empty the backend generates one at startup; setting it explicitly
+      # keeps issued tokens valid across container re-creation.
+      AUTH_JWT_SECRET: ${AUTH_JWT_SECRET}
+      AUTH_TOKEN_EXPIRY: ${AUTH_TOKEN_EXPIRY}
+      # Plugin list, must name directories that exist upstream.
+      ENABLED_PLUGINS: ${ENABLED_PLUGINS}
+      TZ: ${TZ}
+    volumes:
+      # Cache, logs and optional SSL certificates only. Nothing else persists.
+      - ./data:/app/data
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

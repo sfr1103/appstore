@@ -1,0 +1,43 @@
+services:
+  tyopen:
+    # Pinned by digest — upstream publishes no versioned tags.
+    # Auto-update cannot track this app; bump the digest manually.
+    image: ghcr.io/wp-x/tyopen@sha256:bad6edfb47bbf5cf54b91fe53ad7e6e7e96eb78a95d9a19605d80a911cf387a1
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/wp-x/tyopen@sha256:bad6edfb47bbf5cf54b91fe53ad7e6e7e96eb78a95d9a19605d80a911cf387a1
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      # Panel, share pages and WebDAV all live on this one port.
+      - ${PANEL_APP_PORT_HTTP}:10000
+    environment:
+      # Container listen port and data directory, pinned to the image defaults
+      # (TYOPEN_PORT=10000, TYOPEN_DATA_DIR=/data) so the mapping and mount agree.
+      TYOPEN_PORT: 10000
+      TYOPEN_DATA_DIR: /data
+      # Login password, minimum 12 characters. Only used until an admin password
+      # hash exists in the database; a password changed in the panel wins over it.
+      TYOPEN_ADMIN_PASSWORD: ${TYOPEN_ADMIN_PASSWORD}
+      # JWT signing key, minimum 32 characters. Rotating it invalidates every
+      # existing session, including WebDAV bearer tokens.
+      TYOPEN_JWT_SECRET: ${TYOPEN_JWT_SECRET}
+      # External address used to build share links, QR codes and WebDAV paths.
+      # If this stays on localhost, every link handed out points at localhost.
+      TYOPEN_SITE_URL: ${TYOPEN_SITE_URL}
+      # Comma separated IP/CIDR of reverse proxy egress addresses. Upstream
+      # defaults to empty, which trusts no X-Forwarded-* header at all, so behind
+      # a proxy this must be set or every visitor looks like the proxy IP.
+      TYOPEN_TRUSTED_PROXIES: ${TYOPEN_TRUSTED_PROXIES}
+      TZ: ${TZ}
+    volumes:
+      # SQLite database (tyopen.db), session state and settings. The program
+      # tightens this directory to 0700 and the database file to 0600 itself.
+      - ./data:/data
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

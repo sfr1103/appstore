@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+*.tmp
+__pycache__/
+
+# 自动更新脚本的运行产物，只留在 CI 的临时目录 / 本地运行时使用
+updates.json
+candidates.json
+smoke-result.json
+smoke-ok.json
+
+commit_msg.txt

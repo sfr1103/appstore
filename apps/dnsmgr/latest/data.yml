@@ -1,0 +1,58 @@
+additionalProperties:
+  formFields:
+  - default: 8081
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Web UI Port (80 in container)
+    labelZh: 网页端口（容器内 80）
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Web UI Port (80 in container)
+      es-es: Puerto de la interfaz web (80 en el contenedor)
+      ja: Web UI ポート（コンテナ内 80）
+      ms: Port UI Web (80 dalam kontena)
+      pt-br: Porta da interface web (80 no contêiner)
+      ru: Порт веб-интерфейса (80 в контейнере)
+      ko: 웹 UI 포트(컨테이너 내 80)
+      zh-Hant: 網頁埠（容器內 80）
+      zh: 网页端口（容器内 80）
+      tr: Web Arayuz Portu (konteynerde 80)
+  - default: 123456
+    edit: true
+    envKey: PANEL_DB_ROOT_PASSWORD
+    labelEn: MySQL root password
+    labelZh: MySQL root 密码
+    required: true
+    rule: paramCommon
+    type: text
+    label:
+      en: MySQL root password
+      es-es: Contrasena root de MySQL
+      ja: MySQL root パスワード
+      ms: Kata laluan root MySQL
+      pt-br: Senha root do MySQL
+      ru: Пароль root MySQL
+      ko: MySQL root 비밀번호
+      zh-Hant: MySQL root 密碼
+      zh: MySQL root 密码
+      tr: MySQL root sifresi
+  - default: Asia/Shanghai
+    edit: true
+    envKey: TZ
+    labelEn: Timezone
+    labelZh: 时区
+    required: false
+    type: text
+    label:
+      en: Timezone
+      es-es: Zona horaria
+      ja: タイムゾーン
+      ms: Zon Waktu
+      pt-br: Fuso horario
+      ru: Часовой пояс
+      ko: 시간대
+      zh-Hant: 時區
+      zh: 时区
+      tr: Saat Dilimi

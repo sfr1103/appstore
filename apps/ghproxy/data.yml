@@ -1,0 +1,33 @@
+name: GHProxy
+tags:
+  - "实用工具"
+title: GHProxy
+description: "基于 Go 的高性能 GitHub 代理，支持 raw 文件、releases、git clone、脚本多层加速与 Docker/OCI 镜像仓库反代。"
+additionalProperties:
+  key: ghproxy
+  name: GHProxy
+  tags:
+    - Tool
+  shortDescZh: "基于 Go 的高性能 GitHub 代理加速服务"
+  shortDescEn: "High-performance GitHub proxy built with Go"
+  description:
+    en: "High-performance GitHub proxy built with Go, supporting raw files, releases, git clone, script nesting and Docker/OCI registry mirroring."
+    es-es: "Proxy de GitHub de alto rendimiento creado con Go, compatible con archivos raw, releases, git clone, anidamiento de scripts y espejo de registros Docker/OCI."
+    ja: "Go で構築された高性能な GitHub プロキシ。raw ファイル、リリース、git clone、スクリプトの多段加速、Docker/OCI レジストリのミラーリングに対応。"
+    ms: "Proksi GitHub berprestasi tinggi yang dibina dengan Go, menyokong fail raw, releases, git clone, penyarangan skrip dan cermin daftar Docker/OCI."
+    pt-br: "Proxy GitHub de alto desempenho criado em Go, com suporte a arquivos raw, releases, git clone, encadeamento de scripts e espelhamento de registros Docker/OCI."
+    ru: "Высокопроизводительный прокси GitHub на Go с поддержкой raw-файлов, релизов, git clone, многоуровневого ускорения скриптов и зеркалирования реестров Docker/OCI."
+    ko: "Go로 구축된 고성능 GitHub 프록시로 raw 파일, 릴리스, git clone, 스크립트 다중 가속 및 Docker/OCI 레지스트리 미러링을 지원합니다."
+    zh-Hant: "基於 Go 的高效能 GitHub 代理，支援 raw 檔案、releases、git clone、腳本多層加速與 Docker/OCI 映像倉庫反代。"
+    zh: "基于 Go 的高性能 GitHub 代理，支持 raw 文件、releases、git clone、脚本多层加速与 Docker/OCI 镜像仓库反代。"
+    tr: "Go ile gelistirilmis yuksek performansli GitHub proxy'si; raw dosyalar, releases, git clone, betik zincirleme ve Docker/OCI kayit defteri aynalama destegi sunar."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/WJQSERVER-STUDIO/ghproxy
+  github: https://github.com/WJQSERVER-STUDIO/ghproxy
+  document: https://wjqserver-docs.pages.dev/docs/ghproxy/

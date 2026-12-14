@@ -1,0 +1,35 @@
+name: 3x-ui
+tags:
+  - "实用工具"
+title: 3x-ui
+description: "开源的 Xray-core 服务器 Web 管理面板，支持多协议入站。"
+additionalProperties:
+  key: 3x-ui
+  name: 3x-ui
+  tags:
+    - Tool
+  shortDescZh: "开源的 Xray-core 服务器 Web 管理面板"
+  shortDescEn: "Open-source web control panel for Xray-core servers"
+  description:
+    en: "Open-source web control panel for managing Xray-core servers with multi-protocol inbounds."
+    es-es: "Panel de control web de codigo abierto para gestionar servidores Xray-core con entradas multiprotocolo."
+    ja: "マルチプロトコルのインバウンドを備えた Xray-core サーバーを管理するオープンソースの Web コントロールパネル。"
+    ms: "Panel kawalan web sumber terbuka untuk mengurus pelayan Xray-core dengan inbound berbilang protokol."
+    pt-br: "Painel de controle web de codigo aberto para gerenciar servidores Xray-core com inbounds multiprotocolo."
+    ru: "Открытая веб-панель управления серверами Xray-core с многопротокольными входящими подключениями."
+    ko: "다중 프로토콜 인바운드를 갖춘 Xray-core 서버를 관리하는 오픈소스 웹 제어판입니다."
+    zh-Hant: "開源的 Xray-core 伺服器 Web 管理面板，支援多協定入站。"
+    zh: "开源的 Xray-core 服务器 Web 管理面板，支持多协议入站。"
+    tr: "Cok protokollu girislerle Xray-core sunucularini yoneten acik kaynakli web kontrol paneli."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+    - arm/v6
+    - arm/v7
+  recommend: 0
+  website: https://docs.sanaei.dev
+  github: https://github.com/MHSanaei/3x-ui
+  document: https://docs.sanaei.dev

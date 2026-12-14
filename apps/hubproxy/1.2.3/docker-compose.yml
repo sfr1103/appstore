@@ -1,0 +1,43 @@
+services:
+  hubproxy:
+    image: ghcr.io/sky22333/hubproxy:1.2.3
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/sky22333/hubproxy:1.2.3
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      # Container side stays 5000: SERVER_PORT is pinned there below, and registry
+      # clients speak the whole Docker Registry API v2 against this one port.
+      - ${PANEL_APP_PORT_HTTP}:5000
+    environment:
+      # Listen port. The app does read SERVER_PORT, but it must stay in sync with
+      # the mapping above, so it is fixed instead of user-editable.
+      SERVER_PORT: 5000
+      # Serve the built-in image search and offline-archive web UI.
+      ENABLE_FRONTEND: ${ENABLE_FRONTEND}
+      # Per-file limit in bytes (default 2GB); also caps GitHub file downloads.
+      MAX_FILE_SIZE: ${MAX_FILE_SIZE}
+      # Per-IP request budget and the window it applies to.
+      RATE_LIMIT: ${RATE_LIMIT}
+      RATE_PERIOD_HOURS: ${RATE_PERIOD_HOURS}
+      # Comma separated IPs/CIDRs exempt from rate limiting.
+      IP_WHITELIST: ${IP_WHITELIST}
+    volumes:
+      # The app reads /app/config.toml (CONFIG_PATH is not set). Mounting the file
+      # lets users tune registries, access lists and the outbound proxy from the
+      # panel; the package ships data/config.toml so the mount always has a source.
+      - ./data/config.toml:/app/config.toml
+    labels:
+      createdBy: Apps
+    logging:
+      # Access logs are verbose; cap them the same way upstream does.
+      driver: json-file
+      options:
+        max-size: "200m"
+        max-file: "3"
+networks:
+  1panel-network:
+    external: true

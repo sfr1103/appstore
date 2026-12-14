@@ -1,0 +1,34 @@
+name: ruTorrent
+tags:
+  - "实用工具"
+title: "ruTorrent BT 下载"
+description: "知名 BitTorrent 客户端 rTorrent，搭配 ruTorrent 网页界面。可在浏览器中搜索、添加、监控与管理种子，内置丰富插件（autotools、ratio、计划任务、RSS、做种时间等）。支持 amd64/arm64/armv7 多架构，并以 PUID/PGID 对应宿主用户权限。"
+additionalProperties:
+  key: rutorrent
+  name: ruTorrent
+  tags:
+    - Tool
+  shortDescZh: "rTorrent + ruTorrent 网页 BT 下载客户端"
+  shortDescEn: "rTorrent BitTorrent client with the ruTorrent web UI"
+  description:
+    en: "Popular rTorrent BitTorrent client with the ruTorrent web UI. Search, add, monitor and manage torrents from the browser, with a rich plugin set (autotools, ratio, scheduler, RSS, seeding-time, etc.). Supports multi-arch amd64/arm64/armv7 and PUID/PGID user mapping for clean host permissions."
+    es-es: "Popular cliente BitTorrent rTorrent con la interfaz web ruTorrent. Busca, anade, supervisa y gestiona torrents desde el navegador, con un amplio conjunto de plugins (autotools, ratio, planificador, RSS, tiempo de siembra, etc.). Soporta multiples arquitecturas amd64/arm64/armv7 y mapeo de usuario PUID/PGID."
+    ja: "Web UI「ruTorrent」付きの人気 BitTorrent クライアント rTorrent。ブラウザからトレントの検索・追加・監視・管理ができ、豊富なプラグイン(autotools、ratio、スケジューラ、RSS、シード時間など)を備えます。amd64/arm64/armv7 のマルチアーキテクチャと PUID/PGID によるユーザーマッピングに対応します。"
+    ms: "Klien BitTorrent rTorrent yang popular dengan UI web ruTorrent. Cari, tambah, pantau dan urus torrent dari pelayar, dengan set plugin yang kaya (autotools, ratio, penjadual, RSS, masa seeding, dll). Menyokong berbilang seni bina amd64/arm64/armv7 dan pemetaan pengguna PUID/PGID."
+    pt-br: "Popular cliente BitTorrent rTorrent com a interface web ruTorrent. Pesquise, adicione, monitore e gerencie torrents pelo navegador, com um rico conjunto de plugins (autotools, ratio, agendador, RSS, tempo de semeadura, etc.). Suporta multiplas arquiteturas amd64/arm64/armv7 e mapeamento de usuario PUID/PGID."
+    ru: "Популярный BitTorrent-клиент rTorrent с веб-интерфейсом ruTorrent. Поиск, добавление, мониторинг и управление торрентами из браузера, с богатым набором плагинов (autotools, ratio, планировщик, RSS, время раздачи и т. д.). Поддержка архитектур amd64/arm64/armv7 и сопоставления пользователей PUID/PGID."
+    ko: "ruTorrent 웹 UI가 포함된 인기 BitTorrent 클라이언트 rTorrent입니다. 브라우저에서 토렌트 검색, 추가, 모니터링, 관리를 할 수 있으며 autotools, ratio, 스케줄러, RSS, 시딩 시간 등 풍부한 플러그인을 제공합니다. amd64/arm64/armv7 멀티 아키텍처와 PUID/PGID 사용자 매핑을 지원합니다."
+    zh-Hant: "知名 BitTorrent 用戶端 rTorrent，搭配 ruTorrent 網頁介面。可在瀏覽器中搜尋、加入、監控與管理種子，內建豐富外掛（autotools、ratio、排程、RSS、做種時間等）。支援 amd64/arm64/armv7 多架構，並以 PUID/PGID 對應宿主使用者權限。"
+    zh: "知名 BitTorrent 客户端 rTorrent，搭配 ruTorrent 网页界面。可在浏览器中搜索、添加、监控与管理种子，内置丰富插件（autotools、ratio、计划任务、RSS、做种时间等）。支持 amd64/arm64/armv7 多架构，并以 PUID/PGID 对应宿主用户权限。"
+    tr: "ruTorrent web arayuzlu populer BitTorrent istemcisi rTorrent. Tarayicidan torrent arayin, ekleyin, izleyin ve yonetin; autotools, ratio, zamanlayici, RSS, seed suresi gibi zengin eklentilerle. amd64/arm64/armv7 coklu mimari ve PUID/PGID kullanici eslemesi destekler."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+    - arm/v7
+  recommend: 0
+  website: https://docs.linuxserver.io/images/docker-rutorrent/
+  github: https://github.com/linuxserver/docker-rutorrent
+  document: https://github.com/linuxserver/docker-rutorrent/blob/master/README.md

@@ -1,0 +1,33 @@
+name: TyOpen
+tags:
+  - "实用工具"
+title: TyOpen
+description: "电信天翼云盘（cloud.189.cn）的轻量直链分享工具：生成一条链接，对方点开即可下载，支持加密、限次、过期、文件管理与 WebDAV 挂载。"
+additionalProperties:
+  key: tyopen
+  name: TyOpen
+  tags:
+    - Tool
+  shortDescZh: "天翼云盘轻量直链分享工具"
+  shortDescEn: "Lightweight direct-link sharing tool for China Telecom Cloud"
+  description:
+    en: "Lightweight direct-link sharing tool for China Telecom Cloud (cloud.189.cn): generate a link and anyone can download, with password protection, expiry, download limits, file management and WebDAV mounting."
+    es-es: "Herramienta ligera de enlaces directos para China Telecom Cloud (cloud.189.cn): genera un enlace y cualquiera puede descargar, con contrasena, caducidad, limites de descargas, gestion de archivos y montaje WebDAV."
+    ja: "中国電信クラウド (cloud.189.cn) 向けの軽量な直リンク共有ツール。リンクを生成すれば誰でもダウンロードでき、パスワード保護、有効期限、回数制限、ファイル管理、WebDAV マウントに対応。"
+    ms: "Alat perkongsian pautan terus ringan untuk China Telecom Cloud (cloud.189.cn): jana pautan dan sesiapa boleh memuat turun, dengan perlindungan kata laluan, tamat tempoh, had muat turun, pengurusan fail dan lekapan WebDAV."
+    pt-br: "Ferramenta leve de compartilhamento por link direto para o China Telecom Cloud (cloud.189.cn): gere um link e qualquer pessoa baixa, com protecao por senha, expiracao, limite de downloads, gerenciamento de arquivos e montagem WebDAV."
+    ru: "Легкий инструмент прямых ссылок для China Telecom Cloud (cloud.189.cn): создайте ссылку, и любой сможет скачать файл; есть пароль, срок действия, лимит скачиваний, управление файлами и монтирование WebDAV."
+    ko: "China Telecom Cloud(cloud.189.cn)용 경량 직링크 공유 도구입니다. 링크를 만들면 누구나 내려받을 수 있으며 비밀번호 보호, 만료, 다운로드 횟수 제한, 파일 관리, WebDAV 마운트를 지원합니다."
+    zh-Hant: "電信天翼雲盤（cloud.189.cn）的輕量直鏈分享工具：產生連結，對方點開即可下載，支援加密、限次、過期、檔案管理與 WebDAV 掛載。"
+    zh: "电信天翼云盘（cloud.189.cn）的轻量直链分享工具：生成一条链接，对方点开即可下载，支持加密、限次、过期、文件管理与 WebDAV 挂载。"
+    tr: "China Telecom Cloud (cloud.189.cn) icin hafif dogrudan baglanti paylasim araci: bir baglanti olusturun, herkes indirebilsin; sifre korumasi, son kullanma, indirme limiti, dosya yonetimi ve WebDAV baglama destegi."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/wp-x/tyopen
+  github: https://github.com/wp-x/tyopen
+  document: https://github.com/wp-x/tyopen/blob/main/README.md

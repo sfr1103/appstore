@@ -1,0 +1,54 @@
+services:
+  myip:
+    # 1Panel substitutes the instance name at install time, so several
+    # instances can coexist on one host.
+    container_name: ${CONTAINER_NAME}
+    # Tags on Docker Hub carry a "v" prefix (e.g. v8.2.0); a bare "8.2.0"
+    # does not exist and fails to resolve.
+    image: jason5ng32/myip:v8.2.0
+    # The image runs `npm start`, which boots frontend-server.js on 18966 and
+    # backend-server.js on 11966 in the same container. Only 18966 is exposed
+    # by the image, and the frontend proxies /api to the backend, so mapping
+    # 18966 alone is sufficient.
+    stdin_open: true
+    tty: true
+    restart: always
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:18966
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+      # MaxMind GeoLite2 credentials. REQUIRED for IP geolocation and ASN
+      # lookups: without them the MaxMind source answers 503. Free to obtain
+      # from https://www.maxmind.com/en/geolite2/signup
+      MAXMIND_ACCOUNT_ID: ${MAXMIND_ACCOUNT_ID}
+      MAXMIND_LICENSE_KEY: ${MAXMIND_LICENSE_KEY}
+      # Offline datasets (MaxMind / CAIDA / PeeringDB) refresh daily at
+      # DATASET_UPDATE_CRON unless this is "false".
+      DATASET_AUTO_UPDATE: ${DATASET_AUTO_UPDATE}
+      DATASET_UPDATE_CRON: ${DATASET_UPDATE_CRON}
+      # Backend host allowlist. REQUIRED when serving a real domain: requests
+      # arriving with a host not listed here get 403. Comma-separated, no
+      # scheme; leave empty only for localhost-only access.
+      ALLOWED_DOMAINS: ${ALLOWED_DOMAINS}
+    volumes:
+      # Offline datasets are written next to the code, not under /app/data:
+      #   common/maxmind-db   common/as-org-db   common/as-rel-db
+      #   common/oui-db       common/peeringdb-db
+      # Mount each as its own directory so a container rebuild does not
+      # re-download hundreds of MB. The image ships these paths, and Docker
+      # copies image content into a named empty bind on first use, so seeding
+      # from the image still works when the host dir starts out empty.
+      - ./datasets/maxmind-db:/app/common/maxmind-db
+      - ./datasets/as-org-db:/app/common/as-org-db
+      - ./datasets/as-rel-db:/app/common/as-rel-db
+      - ./datasets/oui-db:/app/common/oui-db
+      - ./datasets/peeringdb-db:/app/common/peeringdb-db
+    labels:
+      createdBy: Apps
+
+    networks:
+      - 1panel-network
+
+networks:
+  1panel-network:
+    external: true

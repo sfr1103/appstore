@@ -1,0 +1,25 @@
+services:
+  fastnet:
+    # FastNet is published only as the floating "latest" tag upstream; there is
+    # no versioned tag to pin. Current binary version is 0.8.10.
+    image: linkease/fastnet:latest
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:3200
+    environment:
+      # Log timestamps and time-based tests use this zone.
+      TZ: ${TZ:-Asia/Shanghai}
+      # Fixed to the container port; only the host side is configurable, since
+      # FASTNET_ADDR must match the port the container actually listens on.
+      FASTNET_ADDR: 0.0.0.0:3200
+      # Optional. Defaults use the ":-" form so a blank form value stays empty
+      # (no token) instead of injecting an empty token argument.
+      FASTNET_TOKEN: ${FASTNET_TOKEN:-}
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

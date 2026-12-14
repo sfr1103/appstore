@@ -1,0 +1,33 @@
+name: "MoonTV (Lite)"
+tags:
+  - "实用工具"
+title: "MoonTV 影视聚合（精简版）"
+description: "原版轻量 MoonTV：开箱即用、跨平台影视聚合播放器。搜索多个 CMS 资源站，用 ArtPlayer 在浏览器播放 HLS，并通过 Redis/Upstash 同步收藏与观看进度。比增强版分支更精简，专注搜索、播放、收藏与剧集追更。"
+additionalProperties:
+  key: moontv-orig
+  name: "MoonTV (Lite)"
+  tags:
+    - Tool
+  shortDescZh: "原版轻量影视聚合播放器，多源搜索 + 收藏同步 + 追更"
+  shortDescEn: "The original lightweight film/TV aggregation player with search, sync and series following"
+  description:
+    en: "The original lightweight MoonTV: an out-of-the-box, cross-platform film and TV aggregation player. It searches many CMS sources, plays HLS in the browser with ArtPlayer, and syncs favorites and watch progress via Redis/Upstash. A leaner build than the enhanced forks, focused on search, playback, favorites and series-following."
+    es-es: "El MoonTV original y ligero: un reproductor agregador de cine y TV multiplataforma y listo para usar. Busca en muchas fuentes CMS, reproduce HLS en el navegador con ArtPlayer y sincroniza favoritos y progreso via Redis/Upstash. Una version mas ligera que los forks mejorados, centrada en busqueda, reproduccion, favoritos y seguimiento de series."
+    ja: "オリジナルの軽量 MoonTV。すぐ使えるクロスプラットフォームな映画・TV 集約プレーヤーです。多数の CMS ソースを検索し、ArtPlayer でブラウザ再生、Redis/Upstash でお気に入りと視聴進捗を同期します。拡張フォークより軽量で、検索・再生・お気に入り・シリーズ追跡に特化しています。"
+    ms: "MoonTV asal yang ringan: pemain agregasi filem dan TV merentas platform yang sedia guna. Mencari banyak sumber CMS, memainkan HLS dalam pelayar dengan ArtPlayer, dan menyegerakkan kegemaran serta kemajuan tontonan melalui Redis/Upstash. Binaan lebih ringan daripada fork dipertingkat, fokus pada carian, main balik, kegemaran dan ikutan siri."
+    pt-br: "O MoonTV original e leve: um player agregador de filmes e TV multiplataforma e pronto para uso. Busca muitas fontes CMS, reproduz HLS no navegador com ArtPlayer e sincroniza favoritos e progresso via Redis/Upstash. Uma versao mais enxuta que os forks aprimorados, focada em busca, reproducao, favoritos e acompanhamento de series."
+    ru: "Оригинальный облегченный MoonTV: готовый к использованию кроссплатформенный агрегатор фильмов и ТВ. Ищет по множеству CMS-источников, воспроизводит HLS в браузере через ArtPlayer и синхронизирует избранное и прогресс через Redis/Upstash. Более легкая сборка, чем расширенные форки: поиск, воспроизведение, избранное и отслеживание сериалов."
+    ko: "오리지널 경량 MoonTV: 바로 사용 가능한 크로스 플랫폼 영화·TV 통합 플레이어입니다. 여러 CMS 소스를 검색하고 ArtPlayer로 브라우저에서 HLS를 재생하며 Redis/Upstash로 즐겨찾기와 시청 진행률을 동기화합니다. 확장 포크보다 가볍고 검색, 재생, 즐겨찾기, 시리즈 추적에 집중합니다."
+    zh-Hant: "原版輕量 MoonTV：開箱即用、跨平台影視聚合播放器。搜尋多個 CMS 資源站，以 ArtPlayer 在瀏覽器播放 HLS，並透過 Redis/Upstash 同步收藏與觀看進度。比增強版分支更精簡，專注搜尋、播放、收藏與劇集追更。"
+    zh: "原版轻量 MoonTV：开箱即用、跨平台影视聚合播放器。搜索多个 CMS 资源站，用 ArtPlayer 在浏览器播放 HLS，并通过 Redis/Upstash 同步收藏与观看进度。比增强版分支更精简，专注搜索、播放、收藏与剧集追更。"
+    tr: "Orijinal hafif MoonTV: kutudan cikinca calisan, platformlar arasi film ve TV toplayici oynatici. Bircok CMS kaynagini arar, ArtPlayer ile tarayicida HLS oynatir ve Redis/Upstash ile favori ve izleme ilerlemesini esitler. Gelismis fork'lardan daha yalindir; arama, oynatma, favoriler ve dizi takibine odaklanir."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/Stardm0/MoonTV
+  github: https://github.com/Stardm0/MoonTV
+  document: https://github.com/Stardm0/MoonTV/blob/main/README.md

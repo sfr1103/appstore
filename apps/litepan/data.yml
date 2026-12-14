@@ -1,0 +1,32 @@
+name: LitePan
+tags:
+  - "实用工具"
+title: LitePan
+description: "轻量的多网盘聚合面板，支持 WebDAV、STRM 生成、媒体刮削、FUSE 本地挂载与 302 直链播放。"
+additionalProperties:
+  key: litepan
+  name: LitePan
+  tags:
+    - Tool
+  shortDescZh: "轻量的多网盘聚合挂载与 STRM 管理工具"
+  shortDescEn: "Lightweight multi-cloud-drive aggregation and STRM manager"
+  description:
+    en: "Lightweight multi-cloud-drive aggregation panel with WebDAV, STRM generation, media scraping, FUSE local mounting and 302 direct-link playback."
+    es-es: "Panel ligero de agregacion de multiples nubes con WebDAV, generacion de STRM, raspado de medios, montaje local FUSE y reproduccion por enlace directo 302."
+    ja: "WebDAV、STRM 生成、メディアスクレイピング、FUSE ローカルマウント、302 直リンク再生に対応した軽量な複数クラウドドライブ統合パネル。"
+    ms: "Panel ringan agregasi berbilang pemacu awan dengan WebDAV, penjanaan STRM, pengikisan media, lekapan setempat FUSE dan main semula pautan terus 302."
+    pt-br: "Painel leve de agregacao de varios drives em nuvem com WebDAV, geracao de STRM, scraping de midia, montagem local FUSE e reproducao por link direto 302."
+    ru: "Легкая панель агрегации нескольких облачных дисков с WebDAV, генерацией STRM, скрейпингом медиа, локальным монтированием FUSE и прямыми ссылками 302."
+    ko: "WebDAV, STRM 생성, 미디어 스크래핑, FUSE 로컬 마운트, 302 직링크 재생을 지원하는 경량 다중 클라우드 드라이브 통합 패널입니다."
+    zh-Hant: "輕量的多網盤聚合面板，支援 WebDAV、STRM 生成、媒體刮削、FUSE 本機掛載與 302 直鏈播放。"
+    zh: "轻量的多网盘聚合面板，支持 WebDAV、STRM 生成、媒体刮削、FUSE 本地挂载与 302 直链播放。"
+    tr: "WebDAV, STRM uretimi, medya kazima, FUSE yerel baglama ve 302 dogrudan baglanti oynatma destekli hafif coklu bulut surucu toplama paneli."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+  recommend: 0
+  website: https://www.litepan.top
+  github: https://github.com/Ponphil/LitePan
+  document: https://www.litepan.top

@@ -1,0 +1,33 @@
+name: "Danmu API"
+tags:
+  - "实用工具"
+title: "Danmu API 弹幕服务"
+description: "自建弹幕聚合 API 服务器，兼容弹弹play 协议。可从爱奇艺、优酷、腾讯、芒果、B站、咪咕、人人、韩剧TV、搜狐、乐视、西瓜、巴哈姆特、Animeko 等来源获取弹幕，合并去重，内置网页控制台用于测试与管理。"
+additionalProperties:
+  key: danmu-api
+  name: "Danmu API"
+  tags:
+    - Tool
+  shortDescZh: "多平台弹幕聚合 API，兼容弹弹play 协议"
+  shortDescEn: "Multi-platform danmaku aggregation API, Dandanplay-compatible"
+  description:
+    en: "Self-hosted danmaku (bullet comment) aggregation API server compatible with the Dandanplay protocol. Fetches comments from iQIYI, Youku, Tencent, Mango, Bilibili, Migu, Renren, HanjuTV, Sohu, Leshi, Xigua, Bahamut, Animeko and more, merges and deduplicates them, and ships with a built-in web console for testing and management."
+    es-es: "Servidor API autoalojado de agregacion de danmaku (comentarios flotantes) compatible con el protocolo Dandanplay. Obtiene comentarios de iQIYI, Youku, Tencent, Mango, Bilibili, Migu, Renren, HanjuTV, Sohu, Leshi, Xigua, Bahamut, Animeko y mas, los fusiona y deduplica, e incluye una consola web integrada."
+    ja: "Dandanplay プロトコル互換のセルフホスト型ダンマク集約 API サーバー。iQIYI・Youku・Tencent・Mango・Bilibili・Migu・Renren・HanjuTV・Sohu・Leshi・Xigua・Bahamut・Animeko などのコメントを取得して統合・重複排除し、テストと管理用の Web コンソールを同梱します。"
+    ms: "Pelayan API agregasi danmaku (komen terbang) yang dihoskan sendiri dan serasi dengan protokol Dandanplay. Mengambil komen daripada iQIYI, Youku, Tencent, Mango, Bilibili, Migu, Renren, HanjuTV, Sohu, Leshi, Xigua, Bahamut, Animeko dan lain-lain, menggabung serta menyahduplikasi, dengan konsol web terbina dalam."
+    pt-br: "Servidor de API de agregacao de danmaku (comentarios flutuantes) auto-hospedado e compativel com o protocolo Dandanplay. Busca comentarios de iQIYI, Youku, Tencent, Mango, Bilibili, Migu, Renren, HanjuTV, Sohu, Leshi, Xigua, Bahamut, Animeko e outros, mescla e remove duplicatas, com console web integrado."
+    ru: "Самостоятельно размещаемый API-сервер агрегации данмаку (бегущих комментариев), совместимый с протоколом Dandanplay. Собирает комментарии с iQIYI, Youku, Tencent, Mango, Bilibili, Migu, Renren, HanjuTV, Sohu, Leshi, Xigua, Bahamut, Animeko и других, объединяет и удаляет дубликаты, включает веб-консоль."
+    ko: "Dandanplay 프로토콜과 호환되는 자체 호스팅 탄막(댓글) 집계 API 서버입니다. iQIYI, Youku, Tencent, Mango, Bilibili, Migu, Renren, HanjuTV, Sohu, Leshi, Xigua, Bahamut, Animeko 등에서 댓글을 가져와 병합 및 중복 제거하며, 테스트와 관리를 위한 웹 콘솔을 포함합니다."
+    zh-Hant: "自架式彈幕聚合 API 伺服器，相容彈弹play 協議。可從愛奇藝、優酷、騰訊、芒果、B站、咪咕、人人、韓劇TV、搜狐、樂視、西瓜、巴哈姆特、Animeko 等來源取得彈幕，合併並去重，內建網頁主控台供測試與管理。"
+    zh: "自建弹幕聚合 API 服务器，兼容弹弹play 协议。可从爱奇艺、优酷、腾讯、芒果、B站、咪咕、人人、韩剧TV、搜狐、乐视、西瓜、巴哈姆特、Animeko 等来源获取弹幕，合并去重，内置网页控制台用于测试与管理。"
+    tr: "Dandanplay protokoluyle uyumlu, kendi sunucunuzda barindirabileceginiz danmaku (kayan yorum) toplama API sunucusu. iQIYI, Youku, Tencent, Mango, Bilibili, Migu, Renren, HanjuTV, Sohu, Leshi, Xigua, Bahamut, Animeko ve daha fazlasindan yorum ceker, birlestirir ve tekrarlari kaldirir; yerlesik bir web konsolu sunar."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/huangxd-/danmu_api
+  github: https://github.com/huangxd-/danmu_api
+  document: https://github.com/huangxd-/danmu_api/blob/main/README.md

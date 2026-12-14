@@ -1,0 +1,38 @@
+name: TaoSync
+tags:
+  - "实用工具"
+title: TaoSync
+description: "支持内置存储引擎与 OpenList / AList v3+ 的自动化文件同步工具，具备定时任务、加密、重试与通知。"
+additionalProperties:
+  key: taosync
+  name: TaoSync
+  tags:
+    - Tool
+  shortDescZh: "内置存储引擎与 OpenList/AList 的自动化同步工具"
+  shortDescEn: "Automated sync tool for built-in storage and OpenList/AList"
+  description:
+    en: "Automated file synchronization tool with a built-in storage engine and support for OpenList / AList v3+, supporting scheduled jobs, encryption, retries and notifications."
+    es-es: "Herramienta de sincronizacion automatica de archivos con motor de almacenamiento integrado y soporte para OpenList / AList v3+, con tareas programadas, cifrado, reintentos y notificaciones."
+    ja: "内蔵ストレージエンジンと OpenList / AList v3+ に対応した自動ファイル同期ツール。定時ジョブ、暗号化、再試行、通知を備える。"
+    ms: "Alat penyegerakan fail automatik dengan enjin storan terbina dalam dan sokongan OpenList / AList v3+, menyokong tugas berjadual, penyulitan, cubaan semula dan pemberitahuan."
+    pt-br: "Ferramenta de sincronizacao automatica de arquivos com mecanismo de armazenamento integrado e suporte a OpenList / AList v3+, com tarefas agendadas, criptografia, novas tentativas e notificacoes."
+    ru: "Инструмент автоматической синхронизации файлов со встроенным механизмом хранения и поддержкой OpenList / AList v3+: задания по расписанию, шифрование, повторы и уведомления."
+    ko: "내장 스토리지 엔진과 OpenList / AList v3+를 지원하는 자동 파일 동기화 도구로 예약 작업, 암호화, 재시도, 알림을 제공합니다."
+    zh-Hant: "支援內建儲存引擎與 OpenList / AList v3+ 的自動化檔案同步工具，具備定時任務、加密、重試與通知。"
+    zh: "支持内置存储引擎与 OpenList / AList v3+ 的自动化文件同步工具，具备定时任务、加密、重试与通知。"
+    tr: "Yerlesik depolama motoru ve OpenList / AList v3+ destekli otomatik dosya senkronizasyon araci; zamanlanmis gorevler, sifreleme, yeniden deneme ve bildirimler sunar."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+    - arm/v7
+    - 386
+    - arm/v6
+    - s390x
+    - ppc64le
+  recommend: 0
+  website: https://github.com/dr34m-cn/taosync
+  github: https://github.com/dr34m-cn/taosync
+  document: https://github.com/dr34m-cn/taosync/blob/main/README.md

@@ -1,0 +1,33 @@
+name: MyIP
+tags:
+  - "实用工具"
+title: "MyIP IP 工具箱"
+description: "开源的一站式 IP 工具箱。多来源并列检测 IPv4/IPv6 归属地与 ASN、WebRTC 与 DNS 泄露检测、广告与跟踪屏蔽检测、网速测试、全球延迟测试、MTR 路由追踪、封锁与分流测试，以及 DNS 解析、Whois、MAC 查询、IP 计算器、IP 批量查询、ASN 档案等。内置前端与后端双 Node 进程（node:alpine），以本地离线数据集支撑地理与 ASN 查询，初次启动自动下载。"
+additionalProperties:
+  key: myip
+  name: MyIP
+  tags:
+    - Tool
+  shortDescZh: "一站式 IP 工具箱：归属地/ASN、泄露检测、测速、MTR、Whois"
+  shortDescEn: "All-in-one IP toolbox: geolocation/ASN, leak tests, speed test, MTR, Whois"
+  description:
+    en: "Open-source all-in-one IP toolbox. Detects IPv4/IPv6 geolocation and ASN from several independent sources, runs WebRTC and DNS leak tests, ad/tracker blocking checks, speed tests, global latency tests, MTR traceroutes, censorship and proxy-rule tests, plus DNS resolution, Whois, MAC lookup, an IP calculator, bulk IP lookup and ASN profiles. Ships frontend + backend Node processes on node:alpine with local offline datasets for geo and ASN lookups, downloaded on first boot."
+    es-es: "Caja de herramientas IP de codigo abierto todo en uno. Detecta geolocalizacion y ASN de IPv4/IPv6 desde varias fuentes independientes, ejecuta pruebas de fuga WebRTC y DNS, comprobaciones de bloqueo de anuncios y rastreadores, pruebas de velocidad, latencia global, traceroute MTR, censura y reglas de proxy, ademas de resolucion DNS, Whois, consulta MAC, calculadora IP, consulta masiva de IP y perfiles ASN. Incluye procesos Node de frontend y backend sobre node:alpine con conjuntos de datos offline locales, descargados en el primer arranque."
+    ja: "オープンソースのオールインワン IP ツールボックス。複数の独立したソースから IPv4/IPv6 の位置情報と ASN を検出し、WebRTC と DNS リークテスト、広告・トラッカー遮断チェック、速度テスト、グローバル遅延テスト、MTR トレースルート、検閲・プロキシルールテストに加え、DNS 解決、Whois、MAC 検索、IP 計算機、IP 一括検索、ASN プロファイルを提供します。node:alpine 上のフロントエンドとバックエンドの Node プロセス、および初回起動時にダウンロードされるローカルのオフライン地理・ASN データセットを同梱します。"
+    ms: "Kotak alat IP sumber terbuka semua-dalam-satu. Mengesan geolokasi dan ASN IPv4/IPv6 daripada beberapa sumber bebas, menjalankan ujian kebocoran WebRTC dan DNS, semakan sekatan iklan dan penjejak, ujian kelajuan, kependaman global, jejak laluan MTR, penapisan dan ujian peraturan proksi, serta penyelesaian DNS, Whois, carian MAC, kalkulator IP, carian IP pukal dan profil ASN. Disertakan proses Node frontend dan backend pada node:alpine dengan set data luar talian tempatan, dimuat turun pada but pertama."
+    pt-br: "Caixa de ferramentas IP de codigo aberto tudo-em-um. Detecta geolocalizacao e ASN de IPv4/IPv6 a partir de varias fontes independentes, executa testes de vazamento WebRTC e DNS, verificacoes de bloqueio de anuncios e rastreadores, testes de velocidade, latencia global, traceroute MTR, censura e regras de proxy, alem de resolucao DNS, Whois, consulta MAC, calculadora IP, consulta em massa de IP e perfis ASN. Inclui processos Node de frontend e backend sobre node:alpine com conjuntos de dados offline locais, baixados no primeiro boot."
+    ru: "Открытый универсальный набор IP-инструментов. Определяет геолокацию и ASN для IPv4/IPv6 из нескольких независимых источников, выполняет проверки утечек WebRTC и DNS, проверки блокировки рекламы и трекеров, тесты скорости, глобальной задержки, трассировку MTR, тесты цензуры и правил прокси, а также разрешение DNS, Whois, поиск по MAC, IP-калькулятор, массовый поиск IP и профили ASN. Включает фронтенд- и бэкенд-процессы Node на node:alpine с локальными офлайн-наборами данных, загружаемыми при первом запуске."
+    ko: "오픈소스 올인원 IP 도구 모음입니다. 여러 독립 소스에서 IPv4/IPv6 위치와 ASN을 감지하고, WebRTC 및 DNS 유출 테스트, 광고·추적기 차단 점검, 속도 테스트, 글로벌 지연 테스트, MTR 경로 추적, 검열 및 프록시 규칙 테스트와 함께 DNS 조회, Whois, MAC 조회, IP 계산기, IP 일괄 조회, ASN 프로필을 제공합니다. node:alpine 기반의 프론트엔드·백엔드 Node 프로세스와 첫 부팅 시 내려받는 로컬 오프라인 지리·ASN 데이터셋을 포함합니다."
+    zh-Hant: "開源的一站式 IP 工具箱。多來源並列偵測 IPv4/IPv6 歸屬地與 ASN、WebRTC 與 DNS 洩漏偵測、廣告與追蹤封鎖偵測、網速測試、全球延遲測試、MTR 路由追蹤、封鎖與分流測試，以及 DNS 解析、Whois、MAC 查詢、IP 計算器、IP 批次查詢、ASN 檔案等。內建前端與後端雙 Node 程序（node:alpine），以本地離線資料集支撐地理與 ASN 查詢，初次啟動自動下載。"
+    zh: "开源的一站式 IP 工具箱。多来源并列检测 IPv4/IPv6 归属地与 ASN、WebRTC 与 DNS 泄露检测、广告与跟踪屏蔽检测、网速测试、全球延迟测试、MTR 路由追踪、封锁与分流测试，以及 DNS 解析、Whois、MAC 查询、IP 计算器、IP 批量查询、ASN 档案等。内置前端与后端双 Node 进程（node:alpine），以本地离线数据集支撑地理与 ASN 查询，初次启动自动下载。"
+    tr: "Acik kaynakli hepsi bir arada IP arac kutusu. Bircok bagimsiz kaynaktan IPv4/IPv6 konum ve ASN bilgisi tespit eder; WebRTC ve DNS sizinti testleri, reklam ve izleyici engelleme kontrolleri, hiz testi, kuresel gecikme testi, MTR rota izleme, sansur ve proxy kural testlerinin yani sira DNS cozumleme, Whois, MAC sorgulama, IP hesaplayici, toplu IP sorgulama ve ASN profilleri sunar. node:alpine uzerinde on uc ve arka uc Node surecleri ile ilk acilista indirilen yerel cevrimdisi konum ve ASN veri kumelerini icerir."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://ipcheck.ing
+  github: https://github.com/jason5ng32/MyIP
+  document: https://docs.ipcheck.ing

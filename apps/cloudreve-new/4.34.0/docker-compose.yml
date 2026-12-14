@@ -1,0 +1,37 @@
+services:
+  cloudreve:
+    # Self-built image, source repo: sfr97/Cloudreve-New
+    # Pinned to 4.30.0 (one dir per released tag).
+    image: ghcr.io/sfr97/cloudreve-new:v4.34.0
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/sfr97/cloudreve-new:v4.34.0
+    container_name: ${CONTAINER_NAME}
+    restart: unless-stopped
+    networks:
+      - 1panel-network
+    ports:
+      # Web UI + API listen on 5212 inside the container (SystemConfig.Listen = ':5212').
+      - ${PANEL_APP_PORT_HTTP}:5212
+      # Bundled aria2 RPC + DHT listener on 6888 (tcp for RPC, udp for DHT peers).
+      - ${PANEL_APP_ARIA2_PORT}:6888
+      - ${PANEL_APP_ARIA2_UDP_PORT}:6888/udp
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+      # Default single-container mode uses SQLite under /cloudreve/data.
+      # For PostgreSQL + Redis (recommended for production), add the sidecars and:
+      #   CR_CONF_Database.Type: postgres
+      #   CR_CONF_Database.Host: <db-host>
+      #   CR_CONF_Database.User: cloudreve
+      #   CR_CONF_Database.Name: cloudreve
+      #   CR_CONF_Database.Port: "5432"
+      #   CR_CONF_Redis.Server: <redis-host>:6379
+    volumes:
+      # DB (cloudreve.db), config, uploads temp and aria2 session all live here.
+      - ./data:/cloudreve/data
+    labels:
+      createdBy: Apps
+
+networks:
+  1panel-network:
+    external: true

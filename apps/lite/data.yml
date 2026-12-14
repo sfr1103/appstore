@@ -1,0 +1,33 @@
+name: Lite
+tags:
+  - "实用工具"
+title: "Lite 探针"
+description: "轻量的服务器监控面板，支持多节点状态、资源与流量指标、Ping 与回程线路探测、SSL 检查与公开状态页。"
+additionalProperties:
+  key: lite
+  name: Lite
+  tags:
+    - Tool
+  shortDescZh: "轻量的多节点服务器监控探针"
+  shortDescEn: "Lightweight multi-node server monitoring panel"
+  description:
+    en: "Lightweight server monitoring panel with multi-node status, resource and traffic metrics, ping and return-route probes, SSL checks and public status pages."
+    es-es: "Panel ligero de monitorizacion de servidores con estado multinodo, metricas de recursos y trafico, sondas de ping y ruta de retorno, comprobacion SSL y paginas de estado publicas."
+    ja: "マルチノードの状態、リソースとトラフィックの指標、ping と戻り経路の監視、SSL チェック、公開ステータスページを備えた軽量なサーバー監視パネル。"
+    ms: "Panel pemantauan pelayan ringan dengan status berbilang nod, metrik sumber dan trafik, siasatan ping dan laluan balik, semakan SSL serta halaman status awam."
+    pt-br: "Painel leve de monitoramento de servidores com status multino, metricas de recursos e trafego, sondagens de ping e rota de retorno, verificacao SSL e paginas de status publicas."
+    ru: "Легкая панель мониторинга серверов: статус нескольких узлов, метрики ресурсов и трафика, ping и обратный маршрут, проверка SSL и публичные страницы статуса."
+    ko: "다중 노드 상태, 리소스 및 트래픽 지표, 핑과 리턴 경로 감시, SSL 검사, 공개 상태 페이지를 제공하는 경량 서버 모니터링 패널입니다."
+    zh-Hant: "輕量的伺服器監控面板，支援多節點狀態、資源與流量指標、Ping 與回程線路探測、SSL 檢查與公開狀態頁。"
+    zh: "轻量的服务器监控面板，支持多节点状态、资源与流量指标、Ping 与回程线路探测、SSL 检查与公开状态页。"
+    tr: "Coklu dugum durumu, kaynak ve trafik olcutleri, ping ve donus yolu sondalari, SSL kontrolu ve genel durum sayfalari sunan hafif sunucu izleme paneli."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/nuomiiiii/lite
+  github: https://github.com/nuomiiiii/lite
+  document: https://nuomiiiii.github.io/Lite-document/

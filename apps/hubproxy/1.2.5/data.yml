@@ -1,0 +1,116 @@
+additionalProperties:
+  formFields:
+  - default: 5000
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Port
+    labelZh: 端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Port
+      es-es: Puerto
+      ja: ポート
+      ms: Port
+      pt-br: Porta
+      ru: Порт
+      ko: 포트
+      zh-Hant: 埠
+      zh: 端口
+      tr: Bağlantı Noktası
+  - default: 'true'
+    edit: true
+    envKey: ENABLE_FRONTEND
+    labelEn: Enable Web Frontend
+    labelZh: 启用网页前端
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Enable Web Frontend
+      es-es: Habilitar interfaz web
+      ja: Web フロントエンドを有効化
+      ms: Dayakan Antara Muka Web
+      pt-br: Ativar interface web
+      ru: Включить веб-интерфейс
+      ko: 웹 프론트엔드 사용
+      zh-Hant: 啟用網頁前端
+      zh: 启用网页前端
+      tr: Web Arayuzunu Etkinlestir
+  - default: 2147483648
+    edit: true
+    envKey: MAX_FILE_SIZE
+    labelEn: Max File Size (bytes)
+    labelZh: 单文件大小上限（字节）
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Max File Size (bytes)
+      es-es: Tamano maximo de archivo (bytes)
+      ja: 最大ファイルサイズ（バイト）
+      ms: Saiz Fail Maksimum (bait)
+      pt-br: Tamanho maximo do arquivo (bytes)
+      ru: Максимальный размер файла (байт)
+      ko: 최대 파일 크기(바이트)
+      zh-Hant: 單檔大小上限（位元組）
+      zh: 单文件大小上限（字节）
+      tr: Maksimum Dosya Boyutu (bayt)
+  - default: 500
+    edit: true
+    envKey: RATE_LIMIT
+    labelEn: Rate Limit (requests per period)
+    labelZh: 限流请求数（每周期）
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Rate Limit (requests per period)
+      es-es: Limite de peticiones por periodo
+      ja: レート制限（期間あたりのリクエスト数）
+      ms: Had Kadar (permintaan setiap tempoh)
+      pt-br: Limite de requisicoes por periodo
+      ru: Лимит запросов за период
+      ko: 요청 제한(기간당 요청 수)
+      zh-Hant: 限流請求數（每週期）
+      zh: 限流请求数（每周期）
+      tr: Hiz Limiti (donem basina istek)
+  - default: 3
+    edit: true
+    envKey: RATE_PERIOD_HOURS
+    labelEn: Rate Limit Period (hours)
+    labelZh: 限流周期（小时）
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Rate Limit Period (hours)
+      es-es: Periodo del limite (horas)
+      ja: レート制限の期間（時間）
+      ms: Tempoh Had Kadar (jam)
+      pt-br: Periodo do limite (horas)
+      ru: Период лимита (часы)
+      ko: 요청 제한 기간(시간)
+      zh-Hant: 限流週期（小時）
+      zh: 限流周期（小时）
+      tr: Hiz Limiti Donemi (saat)
+  - default: 127.0.0.1
+    edit: true
+    envKey: IP_WHITELIST
+    labelEn: IP Allow List
+    labelZh: IP 白名单
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: IP Allow List
+      es-es: Lista de IP permitidas
+      ja: IP 許可リスト
+      ms: Senarai IP Dibenarkan
+      pt-br: Lista de IPs permitidos
+      ru: Список разрешённых IP
+      ko: IP 허용 목록
+      zh-Hant: IP 白名單
+      zh: IP 白名单
+      tr: IP Izin Listesi

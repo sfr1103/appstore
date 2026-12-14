@@ -1,0 +1,33 @@
+name: FluxDown
+tags:
+  - "实用工具"
+title: FluxDown
+description: "Rust 驱动的多协议下载管理器服务端，支持 HTTP、HTTPS、FTP、BitTorrent、磁力链接与 HLS/DASH 流媒体，提供无头 Web 界面、REST API、aria2 兼容 JSON-RPC 与 MCP 端点。"
+additionalProperties:
+  key: fluxdown
+  name: FluxDown
+  tags:
+    - Tool
+  shortDescZh: "Rust 驱动的多协议下载管理器服务端"
+  shortDescEn: "Rust-powered multi-protocol download manager server"
+  description:
+    en: "Rust-powered multi-protocol download manager server with HTTP, HTTPS, FTP, BitTorrent, magnet links and HLS/DASH streaming, headless web UI, REST API, aria2-compatible JSON-RPC and MCP endpoint."
+    es-es: "Servidor gestor de descargas multiprotocolo basado en Rust con HTTP, HTTPS, FTP, BitTorrent, enlaces magnet y streaming HLS/DASH, interfaz web headless, API REST, JSON-RPC compatible con aria2 y endpoint MCP."
+    ja: "HTTP、HTTPS、FTP、BitTorrent、マグネットリンク、HLS/DASH ストリーミングに対応した Rust 製の多プロトコルダウンロードマネージャーサーバー。ヘッドレス Web UI、REST API、aria2 互換 JSON-RPC、MCP エンドポイントを提供。"
+    ms: "Pelayan pengurus muat turun berbilang protokol berasaskan Rust dengan HTTP, HTTPS, FTP, BitTorrent, pautan magnet dan penstriman HLS/DASH, UI web tanpa paparan, API REST, JSON-RPC serasi aria2 dan titik akhir MCP."
+    pt-br: "Servidor gerenciador de downloads multiprotocolo baseado em Rust com HTTP, HTTPS, FTP, BitTorrent, links magnet e streaming HLS/DASH, interface web headless, API REST, JSON-RPC compativel com aria2 e endpoint MCP."
+    ru: "Сервер многопротокольного менеджера загрузок на Rust с HTTP, HTTPS, FTP, BitTorrent, magnet-ссылками и потоковой передачей HLS/DASH: headless веб-интерфейс, REST API, JSON-RPC совместимый с aria2 и MCP-эндпоинт."
+    ko: "HTTP, HTTPS, FTP, BitTorrent, 마그넷 링크, HLS/DASH 스트리밍을 지원하는 Rust 기반 다중 프로토콜 다운로드 관리자 서버입니다. 헤드리스 웹 UI, REST API, aria2 호환 JSON-RPC, MCP 엔드포인트를 제공합니다."
+    zh-Hant: "Rust 驅動的多協定下載管理器服務端，支援 HTTP、HTTPS、FTP、BitTorrent、磁力連結與 HLS/DASH 串流，提供無頭 Web 介面、REST API、aria2 相容 JSON-RPC 與 MCP 端點。"
+    zh: "Rust 驱动的多协议下载管理器服务端，支持 HTTP、HTTPS、FTP、BitTorrent、磁力链接与 HLS/DASH 流媒体，提供无头 Web 界面、REST API、aria2 兼容 JSON-RPC 与 MCP 端点。"
+    tr: "HTTP, HTTPS, FTP, BitTorrent, magnet baglantilari ve HLS/DASH akisi destekli, Rust tabanli cok protokollu indirme yoneticisi sunucusu. Bassiz web arayuzu, REST API, aria2 uyumlu JSON-RPC ve MCP ucu sunar."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/zerx-lab/FluxDown
+  github: https://github.com/zerx-lab/FluxDown
+  document: https://github.com/zerx-lab/FluxDown/blob/main/website-v2/src/content/docs/zh/headless-server/setup.md

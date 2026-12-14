@@ -1,0 +1,33 @@
+name: VideoX
+tags:
+  - "实用工具"
+title: "VideoX 聚合视频"
+description: "轻量自建式流媒体与媒体库应用：聚合视频站、电视直播(IPTV)与网盘(AList/WebDAV)，按 TMDB 元数据浏览本地媒体库，支持 HLS/M3U8、FLV、MP4 及网盘原画直接播放，可选服务器端智能转码。"
+additionalProperties:
+  key: videox
+  name: VideoX
+  tags:
+    - Tool
+  shortDescZh: "多源视频聚合播放 + 网盘媒体库管理"
+  shortDescEn: "Multi-source video aggregation, playback and media-library management"
+  description:
+    en: "Lightweight self-hosted streaming and media-library app: aggregate video sites, live TV (IPTV) and cloud drives (AList/WebDAV), browse a local library with TMDB metadata, and play HLS/M3U8, FLV, MP4 and cloud originals directly, with optional server-side transcoding."
+    es-es: "Aplicacion ligera de streaming y biblioteca multimedia autoalojada: agrega sitios de video, TV en vivo (IPTV) y nubes (AList/WebDAV), explora una biblioteca local con metadatos de TMDB y reproduce HLS/M3U8, FLV, MP4 y originales en la nube, con transcodificacion opcional en el servidor."
+    ja: "軽量なセルフホスト型ストリーミング兼メディアライブラリ。動画サイト、ライブ TV(IPTV)、クラウドドライブ(AList/WebDAV)を集約し、TMDB メタデータ付きでローカルライブラリを閲覧、HLS/M3U8・FLV・MP4・クラウド原本を直接再生でき、任意でサーバー側トランスコードも可能です。"
+    ms: "Aplikasi penstriman dan pustaka media yang dihoskan sendiri dan ringan: mengagregasi laman video, TV langsung (IPTV) dan pemacu awan (AList/WebDAV), menyemak imbas pustaka tempatan dengan metadata TMDB, dan memainkan HLS/M3U8, FLV, MP4 serta asal awan terus, dengan transkod sisi pelayan pilihan."
+    pt-br: "Aplicativo leve de streaming e biblioteca de midia auto-hospedado: agrega sites de video, TV ao vivo (IPTV) e nuvens (AList/WebDAV), navega em uma biblioteca local com metadados do TMDB e reproduz HLS/M3U8, FLV, MP4 e originais da nuvem, com transcodificacao opcional no servidor."
+    ru: "Легкое самостоятельно размещаемое приложение для стриминга и медиатеки: объединяет видеосайты, IPTV и облачные диски (AList/WebDAV), просматривает локальную библиотеку с метаданными TMDB и воспроизводит HLS/M3U8, FLV, MP4 и облачные оригиналы, с опциональным транскодированием на сервере."
+    ko: "가벼운 자체 호스팅 스트리밍 및 미디어 라이브러리 앱입니다. 동영상 사이트, 라이브 TV(IPTV), 클라우드 드라이브(AList/WebDAV)를 통합하고 TMDB 메타데이터로 로컬 라이브러리를 탐색하며 HLS/M3U8, FLV, MP4, 클라우드 원본을 직접 재생하고 선택적 서버 트랜스코딩을 지원합니다."
+    zh-Hant: "輕量自架式串流與媒體庫應用：聚合影片站、電視直播(IPTV)與雲端硬碟(AList/WebDAV)，以 TMDB 中繼資料瀏覽本機媒體庫，支援 HLS/M3U8、FLV、MP4 與網盤原畫直接播放，並可選用伺服器端智慧轉碼。"
+    zh: "轻量自建式流媒体与媒体库应用：聚合视频站、电视直播(IPTV)与网盘(AList/WebDAV)，按 TMDB 元数据浏览本地媒体库，支持 HLS/M3U8、FLV、MP4 及网盘原画直接播放，可选服务器端智能转码。"
+    tr: "Hafif, kendi sunucunuzda barindirilan yayin ve medya kutuphanesi uygulamasi: video sitelerini, canli TV'yi (IPTV) ve bulut diskleri (AList/WebDAV) toplar, TMDB meta verileriyle yerel kutuphaneyi gezer ve HLS/M3U8, FLV, MP4 ile bulut orijinallerini dogrudan oynatir; istege bagli sunucu tarafi donusturme sunar."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/txwebroot/VideoX
+  github: https://github.com/txwebroot/VideoX
+  document: https://github.com/txwebroot/VideoX/blob/main/README.md

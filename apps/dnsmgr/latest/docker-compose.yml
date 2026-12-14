@@ -1,0 +1,49 @@
+services:
+  dnsmgr-web:
+    # Primary service: 1Panel replaces ${CONTAINER_NAME} with the name chosen
+    # at install time, so multiple instances do not collide.
+    container_name: ${CONTAINER_NAME}
+    # The upstream image runs supervisord + crond and needs a TTY; both flags
+    # come straight from the official docker-compose example.
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    ports:
+      # php-fpm/nginx listens on 80 inside the image.
+      - ${PANEL_APP_PORT_HTTP}:80
+    volumes:
+      # Site files, installed app and the SQLite-free config all live here.
+      - ./data:/app/www
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+    depends_on:
+      - dnsmgr-mysql
+    networks:
+      - 1panel-network
+    labels:
+      createdBy: Apps
+
+  dnsmgr-mysql:
+    # Secondary services must derive from the primary name.
+    container_name: ${CONTAINER_NAME}-mysql
+    restart: unless-stopped
+    # Not published on the host: dnsmgr-web reaches it by service name
+    # (dnsmgr-mysql:3306), and MySQL root over the LAN is not needed.
+    expose:
+      - "3306"
+    volumes:
+      - ./mysql/conf/my.cnf:/etc/mysql/my.cnf
+      - ./mysql/logs:/logs
+      - ./mysql/data:/var/lib/mysql
+    environment:
+      # Must match the password typed on the dnsmgr install page.
+      MYSQL_ROOT_PASSWORD: ${PANEL_DB_ROOT_PASSWORD}
+      TZ: ${TZ:-Asia/Shanghai}
+    networks:
+      - 1panel-network
+    labels:
+      createdBy: Apps
+
+networks:
+  1panel-network:
+    external: true

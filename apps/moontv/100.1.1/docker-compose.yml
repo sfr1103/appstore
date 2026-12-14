@@ -1,0 +1,65 @@
+services:
+  moontv-luna-core:
+    image: ghcr.io/moontechlab/lunatv:v100.1.1
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/moontechlab/lunatv:v100.1.1
+    container_name: ${CONTAINER_NAME}
+    restart: unless-stopped
+    networks:
+      - 1panel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:3000
+    environment:
+      # Required in database (kvrocks) mode. Set a strong password.
+      USERNAME: ${USERNAME}
+      PASSWORD: ${PASSWORD}
+      # Storage backend this stack provisions. Keep kvrocks to use the bundled store.
+      NEXT_PUBLIC_STORAGE_TYPE: kvrocks
+      # Points at the bundled kvrocks service. The suffix ${CONTAINER_NAME}-moontv-luna-kvrocks
+      # matches the container_name the generator assigns, so instances do not collide.
+      KVROCKS_URL: redis://${CONTAINER_NAME}-moontv-luna-kvrocks:6666
+      TZ: ${TZ:-Asia/Shanghai}
+    depends_on:
+      moontv-luna-kvrocks:
+        condition: service_healthy
+    labels:
+      createdBy: Apps
+
+  moontv-luna-kvrocks:
+    image: apache/kvrocks:2.14.0
+    container_name: ${CONTAINER_NAME}-moontv-luna-kvrocks
+    restart: unless-stopped
+    networks:
+      - 1panel-network
+    volumes:
+      # IMPORTANT: keep a NAMED volume, not a bind mount. kvrocks keeps its
+      # kvrocks.conf inside /var/lib/kvrocks; a bind mount to an empty host dir
+      # would hide that config and kvrocks would fail to start. Docker copies the
+      # image content into a fresh named volume on first use.
+      - moontv-luna-kvrocks-data:/var/lib/kvrocks
+    healthcheck:
+      # kvrocks speaks the redis protocol on 6666.
+      test:
+        - CMD
+        - redis-cli
+        - "-p"
+        - "6666"
+        - ping
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      # Extra start buffer for slow disks/servers.
+      start_period: 20s
+    labels:
+      createdBy: Apps
+
+volumes:
+  moontv-luna-kvrocks-data:
+    # Bind the volume name to this instance so several MoonTV installs on the same
+    # 1Panel host do not share (and clobber) one kvrocks data volume.
+    name: ${CONTAINER_NAME}-kvrocks-data
+
+networks:
+  1panel-network:
+    external: true

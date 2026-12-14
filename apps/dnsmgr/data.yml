@@ -1,0 +1,33 @@
+name: DNSMgr
+tags:
+  - "实用工具"
+title: "DNSMgr 域名解析管理"
+description: "基于 PHP 8 + ThinkPHP 的多平台域名解析管理系统。把阿里云、腾讯云、华为云、Cloudflare、DNSPod 等众多服务商的解析记录汇总到同一后台，支持解析记录批量增删改、Cloudflare 优选 IP 自动测速切换、SSL 证书在线申请与自动部署、子账户与开放 API、解析故障容灾切换。内置 nginx + php-fpm + crond（由 supervisord 托管），附 MySQL 5.7 数据库，开箱即用。"
+additionalProperties:
+  key: dnsmgr
+  name: DNSMgr
+  tags:
+    - Tool
+  shortDescZh: "多平台 DNS 解析统一管理 + CF 优选 IP + SSL 证书自动部署"
+  shortDescEn: "Unified multi-provider DNS manager with Cloudflare IP picking and SSL automation"
+  description:
+    en: "PHP 8 + ThinkPHP based multi-provider DNS record management system. Aggregates DNS records from Aliyun, Tencent Cloud, Huawei Cloud, Cloudflare, DNSPod and many other providers behind one admin UI, with bulk record create/edit/delete, Cloudflare optimised-IP speed testing and switching, SSL certificate issuance and automatic deployment, sub-accounts and an open API, and record failover. Ships nginx, php-fpm and crond supervised by supervisord, plus a MySQL 5.7 database, ready to run."
+    es-es: "Sistema de gestion de registros DNS multi-proveedor basado en PHP 8 + ThinkPHP. Agrega registros DNS de Aliyun, Tencent Cloud, Huawei Cloud, Cloudflare, DNSPod y muchos otros proveedores en una sola interfaz, con creacion, edicion y borrado masivo de registros, prueba de velocidad y cambio de IP optimizada de Cloudflare, emision y despliegue automatico de certificados SSL, subcuentas y API abierta, y conmutacion por error de registros. Incluye nginx, php-fpm y crond supervisados por supervisord, mas una base de datos MySQL 5.7, listo para usar."
+    ja: "PHP 8 + ThinkPHP ベースのマルチプロバイダー DNS レコード管理システム。阿里云、Tencent Cloud、Huawei Cloud、Cloudflare、DNSPod など多数のプロバイダーの DNS レコードを一つの管理画面に集約し、レコードの一括作成・編集・削除、Cloudflare 最適化 IP の速度測定と切り替え、SSL 証明書の発行と自動配置、サブアカウントとオープン API、レコードのフェイルオーバーに対応します。supervisord 管理下の nginx、php-fpm、crond と MySQL 5.7 データベースを同梱し、すぐに利用できます。"
+    ms: "Sistem pengurusan rekod DNS berbilang pembekal berasaskan PHP 8 + ThinkPHP. Mengumpulkan rekod DNS daripada Aliyun, Tencent Cloud, Huawei Cloud, Cloudflare, DNSPod dan banyak lagi pembekal dalam satu UI pentadbir, dengan penciptaan, suntingan dan pemadaman rekod secara pukal, ujian kelajuan dan pertukaran IP optimum Cloudflare, pengeluaran dan penggunaan sijil SSL automatik, sub-akaun dan API terbuka, serta failover rekod. Disertakan nginx, php-fpm dan crond di bawah supervisord, serta pangkalan data MySQL 5.7, sedia digunakan."
+    pt-br: "Sistema de gerenciamento de registros DNS multi-provedor baseado em PHP 8 + ThinkPHP. Agrega registros DNS de Aliyun, Tencent Cloud, Huawei Cloud, Cloudflare, DNSPod e muitos outros provedores em uma unica interface, com criacao, edicao e exclusao em massa de registros, teste de velocidade e troca de IP otimizado do Cloudflare, emissao e implantacao automatica de certificados SSL, subcontas e API aberta, e failover de registros. Inclui nginx, php-fpm e crond sob supervisord, alem de um banco MySQL 5.7, pronto para uso."
+    ru: "Система управления DNS-записями для множества провайдеров на PHP 8 + ThinkPHP. Собирает DNS-записи из Aliyun, Tencent Cloud, Huawei Cloud, Cloudflare, DNSPod и многих других провайдеров в одном интерфейсе: массовое создание, изменение и удаление записей, тестирование скорости и переключение оптимальных IP Cloudflare, выпуск и автоматическое развертывание SSL-сертификатов, субаккаунты и открытый API, а также отказоустойчивое переключение записей. Включает nginx, php-fpm и crond под управлением supervisord, а также базу данных MySQL 5.7 — готово к работе."
+    ko: "PHP 8 + ThinkPHP 기반의 다중 공급자 DNS 레코드 관리 시스템입니다. Aliyun, Tencent Cloud, Huawei Cloud, Cloudflare, DNSPod 등 다양한 공급자의 DNS 레코드를 하나의 관리 화면으로 통합하며, 레코드 일괄 생성/수정/삭제, Cloudflare 최적 IP 속도 측정 및 전환, SSL 인증서 발급과 자동 배포, 하위 계정과 오픈 API, 레코드 장애 조치를 지원합니다. supervisord로 관리되는 nginx, php-fpm, crond와 MySQL 5.7 데이터베이스를 포함해 바로 사용할 수 있습니다."
+    zh-Hant: "基於 PHP 8 + ThinkPHP 的多平台域名解析管理系統。把阿里雲、騰訊雲、華為雲、Cloudflare、DNSPod 等眾多服務商的解析記錄匯總到同一後台，支援解析記錄批次新增修改刪除、Cloudflare 優選 IP 自動測速切換、SSL 憑證線上申請與自動部署、子帳戶與開放 API、解析故障容災切換。內建 nginx + php-fpm + crond（由 supervisord 託管），附 MySQL 5.7 資料庫，開箱即用。"
+    zh: "基于 PHP 8 + ThinkPHP 的多平台域名解析管理系统。把阿里云、腾讯云、华为云、Cloudflare、DNSPod 等众多服务商的解析记录汇总到同一后台，支持解析记录批量增删改、Cloudflare 优选 IP 自动测速切换、SSL 证书在线申请与自动部署、子账户与开放 API、解析故障容灾切换。内置 nginx + php-fpm + crond（由 supervisord 托管），附 MySQL 5.7 数据库，开箱即用。"
+    tr: "PHP 8 + ThinkPHP tabanli, coklu saglayici destekli DNS kayit yonetim sistemi. Aliyun, Tencent Cloud, Huawei Cloud, Cloudflare, DNSPod ve daha fazlasinin DNS kayitlarini tek bir yonetim arayuzunde toplar; toplu kayit ekleme, duzenleme ve silme, Cloudflare optimize IP hiz testi ve gecisi, SSL sertifikasi olusturma ve otomatik dagitim, alt hesaplar ve acik API, kayit yedekleme destegi sunar. supervisord altinda nginx, php-fpm ve crond ile birlikte MySQL 5.7 veritabani icerir, kullanima hazirdir."
+  type: tool
+  crossVersionUpdate: false
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://blog.cccyun.cn
+  github: https://github.com/netcccyun/dnsmgr
+  document: https://github.com/netcccyun/dnsmgr/blob/main/README.md

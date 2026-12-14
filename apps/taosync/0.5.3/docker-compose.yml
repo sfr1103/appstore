@@ -1,0 +1,41 @@
+services:
+  taoSync:
+    image: dr34m/tao-sync:v0.5.3
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      # Web panel. TAO_PORT is pinned to 8023 so the container side matches.
+      - ${PANEL_APP_PORT_HTTP}:8023
+      # Built-in HTTPS listener, off by default and enabled from the panel
+      # settings; mapped in advance so switching it on needs no re-creation.
+      # HTTPS refuses to use port 8024 or the current HTTP port, so keep 8025.
+      - ${PANEL_APP_PORT_HTTPS}:8025
+    environment:
+      # Container listen port. A full port number here, unlike some other apps
+      # that take a full bind address.
+      TAO_PORT: 8023
+      # Initial admin password, applied only while the database is first created.
+      # Blank or RANDOM makes the program generate a random one, which has to be
+      # read from the container log or data/log. An empty value here is treated as
+      # blank by the program, so leaving the field empty still starts normally.
+      TAO_PASSWORD: ${TAO_PASSWORD}
+      # Log timestamps and scheduled job times.
+      TZ: ${TZ}
+      # Everything else keeps the image defaults (TAO_EXPIRES=2, TAO_LOG_LEVEL=1,
+      # TAO_CONSOLE_LEVEL=2, TAO_LOG_SAVE=7, TAO_TASK_SAVE=0, TAO_TASK_TIMEOUT=72);
+      # those are also editable from the panel settings, which writes
+      # data/config.ini and takes precedence over these variables afterwards.
+    volumes:
+      # SQLite database, logs, config.ini and any encryption keys.
+      - ./data:/app/data
+      # To sync local files with the built-in engine, add the host directories
+      # you want to read here, for example:
+      #   - ./storage/photos:/storage/photos
+      # then pick /storage/photos inside the panel.
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

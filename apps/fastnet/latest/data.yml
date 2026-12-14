@@ -1,0 +1,57 @@
+additionalProperties:
+  formFields:
+  - default: 3200
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Port
+    labelZh: 端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Port
+      es-es: Puerto
+      ja: ポート
+      ms: Port
+      pt-br: Porta
+      ru: Порт
+      ko: 포트
+      zh-Hant: 埠
+      zh: 端口
+      tr: Bağlantı Noktası
+  - default: ''
+    edit: true
+    envKey: FASTNET_TOKEN
+    labelEn: Access Token (optional)
+    labelZh: 访问 Token（可选）
+    required: false
+    type: password
+    label:
+      en: Access Token (optional)
+      es-es: Token de acceso (opcional)
+      ja: アクセストークン（任意）
+      ms: Token Akses (pilihan)
+      pt-br: Token de acesso (opcional)
+      ru: Токен доступа (необязательно)
+      ko: 액세스 토큰(선택)
+      zh-Hant: 存取 Token（可選）
+      zh: 访问 Token（可选）
+      tr: Erişim Belirteci (isteğe bağlı)
+  - default: Asia/Shanghai
+    edit: true
+    envKey: TZ
+    labelEn: Timezone
+    labelZh: 时区
+    required: false
+    type: text
+    label:
+      en: Timezone
+      es-es: Zona horaria
+      ja: タイムゾーン
+      ms: Zon Waktu
+      pt-br: Fuso horario
+      ru: Часовой пояс
+      ko: 시간대
+      zh-Hant: 時區
+      zh: 时区
+      tr: Saat Dilimi

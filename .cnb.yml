@@ -1,0 +1,85 @@
+# appstore 自动同步流水线（全程在 cnb 内运行，不依赖 GitHub Actions）
+#
+# 逻辑：
+#   1. check_updates.py  查询 Docker Hub / GHCR 上游 tag，跳过 latest/beta/nightly 等浮动标签与预发布
+#   2. collect_candidates.py 筛出需要更新的应用；无候选时 exit 78 正常结束
+#   3. apply_updates.py --keep 3  复制新版本目录、retag compose，每个应用只保留最新 3 个数字版本，
+#      多出的最旧版本目录自动删除；latest / beta / sha-* 等固定目录永不删除
+#   4. validate_changed.py 校验改动包结构
+#   5. 有变更则用内置 CNB_TOKEN 提交并推回 main
+
+main:
+  # 每次推送 main 时跑一遍（兼作首次配置后的冒烟测试；无更新会自动结束）
+  push:
+    - name: on-push-sync
+      stages: &sync
+        - name: 检查上游新版本
+          image: python:3.12-slim
+          script:
+            - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
+            - python3 scripts/check_updates.py --apps apps --out updates.json --exclude cloudreve-new
+
+        - name: 筛选更新候选
+          image: python:3.12-slim
+          script:
+            - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
+            - python3 scripts/collect_candidates.py --updates updates.json --out candidates.json
+            - |
+              COUNT=$(python3 -c "import json;print(len(json.load(open('candidates.json'))))")
+              echo "candidates=$COUNT"
+              if [ "$COUNT" = "0" ]; then echo "无新版本，正常结束"; exit 78; fi
+
+        - name: 生成新版本目录并清理旧版（每应用保留3个）
+          image: python:3.12-slim
+          script:
+            - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
+            - python3 scripts/apply_updates.py --apps apps --updates updates.json --keep 3
+
+        - name: 校验改动包结构
+          image: python:3.12-slim
+          script:
+            - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
+            - python3 scripts/validate_changed.py --candidates candidates.json --apps apps
+
+        - name: 提交并推回 main
+          image: python:3.12-slim
+          script:
+            - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
+            - |
+              set -e
+              git config user.name "cnb-bot"
+              git config user.email "cnb-bot@cnb.cool"
+              git add -A
+              if git diff --cached --quiet; then echo "无变更，跳过提交"; exit 0; fi
+              python3 scripts/summarize.py --ok candidates.json > commit_msg.txt
+              git commit -F commit_msg.txt
+              URL=$(git remote get-url origin | sed 's#https://#https://x-access-token:'"${CNB_TOKEN}"'@#')
+              git remote set-url origin "$URL"
+              git pull --rebase origin main || true
+              git push origin HEAD:main
+
+        - name: 同步镜像到 Gitee / GitCode
+          image: python:3.12-slim
+          env:
+            GITEE_TOKEN: ${GITEE_TOKEN}
+            GITCODE_TOKEN: ${GITCODE_TOKEN}
+          script:
+            - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
+            - |
+              set -e
+              git remote remove gitee 2>/dev/null || true
+              git remote remove gitcode 2>/dev/null || true
+              git remote add gitee https://fr97:${GITEE_TOKEN}@gitee.com/fr97/appstore.git
+              git remote add gitcode https://fr97:${GITCODE_TOKEN}@gitcode.com/fr97/appstore.git
+              git push gitee HEAD:main
+              git push gitcode HEAD:main
+
+  # 每周一 05:30（系统时区 Asia/Shanghai）自动同步一次
+  "crontab: 30 5 * * 1":
+    - name: weekly-appstore-sync
+      stages: *sync
+
+  # 页面手动触发：仓库「云原生构建」页面选择 web_trigger_update 即可立即跑一次
+  web_trigger_update:
+    - name: manual-appstore-sync
+      stages: *sync

@@ -1,0 +1,33 @@
+name: DecoTV
+tags:
+  - "实用工具"
+title: "DecoTV 影视聚合"
+description: "基于 Next.js 的开箱即用、跨平台影视聚合播放器。一次搜索多个 CMS 资源站，用 ArtPlayer 在浏览器播放 HLS，并支持多音轨、Google Cast、用 Kvrocks/Redis/Upstash 同步收藏与进度、可选用户注册、弹幕、PanSou 网盘搜索、FFmpeg 转存下载、直播、TMDB/豆瓣元数据与私人影库（OpenList/Alist/Emby/Jellyfin）。"
+additionalProperties:
+  key: decotv
+  name: DecoTV
+  tags:
+    - Tool
+  shortDescZh: "开箱即用影视聚合播放器，多源搜索 + 多音轨 + 私人影库"
+  shortDescEn: "Out-of-the-box film/TV aggregation player with multi-source search and private library"
+  description:
+    en: "Out-of-the-box, cross-platform film and TV aggregation player built on Next.js. It searches many CMS sources at once, plays HLS in the browser with ArtPlayer, and adds multi-audio tracks, Google Cast, favorites/progress sync via Kvrocks/Redis/Upstash, optional user registration, danmaku, PanSou netdisk search, FFmpeg server-side download, live TV, TMDB/Douban metadata and a private library (OpenList/Alist/Emby/Jellyfin)."
+    es-es: "Reproductor agregador de cine y TV multiplataforma y listo para usar, construido sobre Next.js. Busca en muchas fuentes CMS a la vez, reproduce HLS en el navegador con ArtPlayer y anade pistas de audio multiples, Google Cast, sincronizacion de favoritos/progreso via Kvrocks/Redis/Upstash, registro de usuarios opcional, danmaku, busqueda PanSou, descarga FFmpeg, TV en vivo, metadatos TMDB/Douban y biblioteca privada (OpenList/Alist/Emby/Jellyfin)."
+    ja: "Next.js 製の、すぐ使えるクロスプラットフォームな映画・TV 集約プレーヤー。多数の CMS ソースを一括検索し、ArtPlayer でブラウザ再生、複数音声、Google Cast、Kvrocks/Redis/Upstash によるお気に入り・視聴進捗同期、任意のユーザー登録、弾幕、PanSou 検索、FFmpeg ダウンロード、ライブ TV、TMDB/豆瓣メタデータ、プライベートライブラリ(OpenList/Alist/Emby/Jellyfin)に対応します。"
+    ms: "Pemain agregasi filem dan TV merentas platform yang sedia guna, dibina atas Next.js. Mencari banyak sumber CMS serentak, memainkan HLS dalam pelayar dengan ArtPlayer, dan menambah berbilang trek audio, Google Cast, penyegerakan kegemaran/kemajuan melalui Kvrocks/Redis/Upstash, pendaftaran pengguna pilihan, danmaku, carian PanSou, muat turun FFmpeg, TV langsung, metadata TMDB/Douban dan pustaka peribadi (OpenList/Alist/Emby/Jellyfin)."
+    pt-br: "Player agregador de filmes e TV multiplataforma e pronto para uso, construido sobre Next.js. Busca muitas fontes CMS de uma vez, reproduz HLS no navegador com ArtPlayer e adiciona multiplas faixas de audio, Google Cast, sincronizacao de favoritos/progresso via Kvrocks/Redis/Upstash, registro de usuarios opcional, danmaku, busca PanSou, download FFmpeg, TV ao vivo, metadados TMDB/Douban e biblioteca privada (OpenList/Alist/Emby/Jellyfin)."
+    ru: "Готовый к использованию кроссплатформенный агрегатор фильмов и ТВ на Next.js. Ищет сразу по множеству CMS-источников, воспроизводит HLS в браузере через ArtPlayer и добавляет несколько аудиодорожек, Google Cast, синхронизацию избранного/прогресса через Kvrocks/Redis/Upstash, опциональную регистрацию, данмаку, поиск PanSou, загрузку через FFmpeg, живое ТВ, метаданные TMDB/Douban и приватную библиотеку (OpenList/Alist/Emby/Jellyfin)."
+    ko: "Next.js 기반의 바로 사용 가능한 크로스 플랫폼 영화·TV 통합 플레이어입니다. 여러 CMS 소스를 한 번에 검색하고 ArtPlayer로 브라우저에서 HLS를 재생하며, 다중 오디오 트랙, Google Cast, Kvrocks/Redis/Upstash를 통한 즐겨찾기/진행률 동기화, 선택적 회원가입, 탄막, PanSou 검색, FFmpeg 다운로드, 라이브 TV, TMDB/도우반 메타데이터, 개인 라이브러리(OpenList/Alist/Emby/Jellyfin)를 지원합니다."
+    zh-Hant: "基於 Next.js 的開箱即用、跨平台影視聚合播放器。一次搜尋多個 CMS 資源站，以 ArtPlayer 在瀏覽器播放 HLS，並支援多音軌、Google Cast、以 Kvrocks/Redis/Upstash 同步收藏與進度、可選使用者註冊、彈幕、PanSou 網盤搜尋、FFmpeg 轉存下載、直播、TMDB/豆瓣中繼資料與私人影庫（OpenList/Alist/Emby/Jellyfin）。"
+    zh: "基于 Next.js 的开箱即用、跨平台影视聚合播放器。一次搜索多个 CMS 资源站，用 ArtPlayer 在浏览器播放 HLS，并支持多音轨、Google Cast、用 Kvrocks/Redis/Upstash 同步收藏与进度、可选用户注册、弹幕、PanSou 网盘搜索、FFmpeg 转存下载、直播、TMDB/豆瓣元数据与私人影库（OpenList/Alist/Emby/Jellyfin）。"
+    tr: "Next.js uzerine kurulu, kutudan cikinca calisan, platformlar arasi film ve TV toplayici oynatici. Ayni anda bircok CMS kaynagini arar, ArtPlayer ile tarayicida HLS oynatir; coklu ses parcasi, Google Cast, Kvrocks/Redis/Upstash ile favori/ilerleme esitleme, istege bagli kullanici kaydi, danmaku, PanSou arama, FFmpeg indirme, canli TV, TMDB/Douban meta verileri ve ozel kutuphane (OpenList/Alist/Emby/Jellyfin) ekler."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/Decohererk/DecoTV
+  github: https://github.com/Decohererk/DecoTV
+  document: https://github.com/Decohererk/DecoTV/blob/main/README.md

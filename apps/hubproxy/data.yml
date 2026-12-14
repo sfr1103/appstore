@@ -1,0 +1,33 @@
+name: HubProxy
+tags:
+  - "实用工具"
+title: HubProxy
+description: "轻量的自托管加速代理，可作为 Docker Hub、GHCR、GCR、Quay、registry.k8s.io 的镜像，加速 GitHub releases 与 raw 文件，并支持下载离线镜像包。"
+additionalProperties:
+  key: hubproxy
+  name: HubProxy
+  tags:
+    - Tool
+  shortDescZh: "轻量的 Docker 镜像与 GitHub 文件加速代理"
+  shortDescEn: "Lightweight Docker registry and GitHub file acceleration proxy"
+  description:
+    en: "Lightweight self-hosted acceleration proxy that mirrors Docker Hub, GHCR, GCR, Quay and registry.k8s.io, accelerates GitHub releases and raw files, and downloads offline image archives."
+    es-es: "Proxy de aceleracion autoalojado y ligero que refleja Docker Hub, GHCR, GCR, Quay y registry.k8s.io, acelera releases y archivos raw de GitHub y descarga archivos de imagenes sin conexion."
+    ja: "Docker Hub、GHCR、GCR、Quay、registry.k8s.io をミラーし、GitHub のリリースと raw ファイルを高速化し、オフラインイメージアーカイブを取得できる軽量なセルフホスト型アクセラレーションプロキシ。"
+    ms: "Proksi pecutan hos kendiri yang ringan, mencerminkan Docker Hub, GHCR, GCR, Quay dan registry.k8s.io, mempercepatkan releases dan fail raw GitHub, serta memuat turun arkib imej luar talian."
+    pt-br: "Proxy de aceleracao auto-hospedado e leve que espelha Docker Hub, GHCR, GCR, Quay e registry.k8s.io, acelera releases e arquivos raw do GitHub e baixa arquivos de imagens offline."
+    ru: "Легкий саморазмещаемый прокси-ускоритель, зеркалирующий Docker Hub, GHCR, GCR, Quay и registry.k8s.io, ускоряющий релизы и raw-файлы GitHub и скачивающий офлайн-архивы образов."
+    ko: "Docker Hub, GHCR, GCR, Quay, registry.k8s.io를 미러링하고 GitHub 릴리스와 raw 파일을 가속하며 오프라인 이미지 아카이브를 내려받는 경량 셀프 호스팅 가속 프록시입니다."
+    zh-Hant: "輕量的自架加速代理，可作為 Docker Hub、GHCR、GCR、Quay、registry.k8s.io 的鏡像，加速 GitHub releases 與 raw 檔案，並支援下載離線映像檔。"
+    zh: "轻量的自托管加速代理，可作为 Docker Hub、GHCR、GCR、Quay、registry.k8s.io 的镜像，加速 GitHub releases 与 raw 文件，并支持下载离线镜像包。"
+    tr: "Docker Hub, GHCR, GCR, Quay ve registry.k8s.io icin ayna gorevi goren, GitHub releases ve raw dosyalarini hizlandiran, cevrimdisi imaj arsivlerini indirebilen hafif kendi barindirdiginiz hizlandirma proksisi."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://sky22333.github.io/hubproxy/en
+  github: https://github.com/sky22333/hubproxy
+  document: https://sky22333.github.io/hubproxy/en

@@ -1,0 +1,33 @@
+name: PanSou
+tags:
+  - "实用工具"
+title: "PanSou 网盘搜索"
+description: "高性能网盘资源搜索服务，支持 TG 频道与插件并行搜索、结果智能排序与网盘类型分类，内置 Web 界面，开箱即用。"
+additionalProperties:
+  key: pansou
+  name: PanSou
+  tags:
+    - Tool
+  shortDescZh: "高性能网盘资源搜索服务，支持多插件与 TG 频道"
+  shortDescEn: "High-performance netdisk search with multi-plugin and Telegram channel support"
+  description:
+    en: "High-performance netdisk resource search service that queries Telegram channels and plugins concurrently, ranks results intelligently and groups them by drive type, packaged with a built-in web UI."
+    es-es: "Servicio de busqueda de recursos en la nube de alto rendimiento que consulta canales de Telegram y plugins en paralelo, ordena los resultados de forma inteligente y los agrupa por tipo de disco, con interfaz web integrada."
+    ja: "Telegram チャンネルとプラグインを並列検索し、結果を賢く並べ替えてドライブ種別ごとに分類する高性能なネットディスク検索サービス。Web UI を同梱。"
+    ms: "Perkhidmatan carian sumber cakera awan berprestasi tinggi yang menyoal saluran Telegram dan plugin secara serentak, menyusun hasil secara pintar dan mengelompokkannya mengikut jenis pemacu, dengan UI web terbina dalam."
+    pt-br: "Servico de busca de recursos em drives de nuvem de alto desempenho que consulta canais do Telegram e plugins em paralelo, ordena resultados de forma inteligente e os agrupa por tipo de drive, com interface web integrada."
+    ru: "Высокопроизводительный сервис поиска ресурсов на облачных дисках: параллельно опрашивает каналы Telegram и плагины, умно ранжирует результаты и группирует их по типу диска; включает веб-интерфейс."
+    ko: "Telegram 채널과 플러그인을 병렬로 조회하고 결과를 지능적으로 정렬해 드라이브 종류별로 묶는 고성능 넷디스크 검색 서비스입니다. 웹 UI가 포함되어 있습니다."
+    zh-Hant: "高效能網盤資源搜尋服務，支援 TG 頻道與外掛並行搜尋、結果智慧排序與網盤類型分類，內建 Web 介面，開箱即用。"
+    zh: "高性能网盘资源搜索服务，支持 TG 频道与插件并行搜索、结果智能排序与网盘类型分类，内置 Web 界面，开箱即用。"
+    tr: "Telegram kanallarini ve eklentileri es zamanli olarak sorgulayan, sonuclari akilli sekilde siralayan ve disk turune gore gruplayan yuksek performansli bulut disk arama hizmeti; gomulu web arayuzu ile birlikte."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/fish2018/pansou
+  github: https://github.com/fish2018/pansou
+  document: https://github.com/fish2018/pansou/blob/main/README.md

@@ -1,0 +1,33 @@
+name: OneImg
+tags:
+  - "实用工具"
+title: "初春图床 OneImg"
+description: "基于 Vue 3 + Go 的自托管图床与图片管理系统，支持本地磁盘、S3、Cloudflare R2、FTP、WebDAV 与 Telegram 等多种存储后端。"
+additionalProperties:
+  key: oneimg
+  name: OneImg
+  tags:
+    - Tool
+  shortDescZh: "基于 Vue 3 + Go 的自托管图床系统"
+  shortDescEn: "Self-hosted image hosting system built with Vue 3 and Go"
+  description:
+    en: "Self-hosted image hosting and gallery system built with Vue 3 and Go, supporting local disk, S3, Cloudflare R2, FTP, WebDAV and Telegram storage backends."
+    es-es: "Sistema de alojamiento de imagenes autoalojado creado con Vue 3 y Go, compatible con almacenamiento en disco local, S3, Cloudflare R2, FTP, WebDAV y Telegram."
+    ja: "Vue 3 と Go で構築されたセルフホスト型の画像ホスティングおよびギャラリーシステム。ローカルディスク、S3、Cloudflare R2、FTP、WebDAV、Telegram のストレージに対応。"
+    ms: "Sistem pengehosan imej hos kendiri yang dibina dengan Vue 3 dan Go, menyokong storan cakera setempat, S3, Cloudflare R2, FTP, WebDAV dan Telegram."
+    pt-br: "Sistema de hospedagem de imagens auto-hospedado criado com Vue 3 e Go, com suporte a armazenamento em disco local, S3, Cloudflare R2, FTP, WebDAV e Telegram."
+    ru: "Самостоятельно размещаемая система хостинга изображений на Vue 3 и Go с поддержкой локального диска, S3, Cloudflare R2, FTP, WebDAV и Telegram."
+    ko: "Vue 3와 Go로 구축된 셀프 호스팅 이미지 호스팅 및 갤러리 시스템으로 로컬 디스크, S3, Cloudflare R2, FTP, WebDAV, Telegram 스토리지를 지원합니다."
+    zh-Hant: "基於 Vue 3 + Go 的自架圖床與圖片管理系統，支援本機磁碟、S3、Cloudflare R2、FTP、WebDAV 與 Telegram 等儲存後端。"
+    zh: "基于 Vue 3 + Go 的自托管图床与图片管理系统，支持本地磁盘、S3、Cloudflare R2、FTP、WebDAV 与 Telegram 等多种存储后端。"
+    tr: "Vue 3 ve Go ile gelistirilmis, yerel disk, S3, Cloudflare R2, FTP, WebDAV ve Telegram depolamayi destekleyen kendi barindirdiginiz gorsel barindirma ve galeri sistemi."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/onexru/oneimg
+  github: https://github.com/onexru/oneimg
+  document: https://www.tr0.cn/oneimgapi/

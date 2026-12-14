@@ -1,0 +1,35 @@
+name: FastNet
+tags:
+  - "实用工具"
+title: "FastNet 网络诊断"
+description: "浏览器端网络诊断与测速工具。可执行快速体检、NAT 类型检测、IPv6 就绪度、多来源下载测速、Ookla SpeedTest 与内网/Homebox 吞吐测试，并把实时进度以 SSE 推送到网页界面与 JSON API。"
+additionalProperties:
+  key: fastnet
+  name: FastNet
+  tags:
+    - Tool
+  shortDescZh: "浏览器端网络诊断与测速工具，支持 NAT/IPv6/SpeedTest"
+  shortDescEn: "Browser-based network diagnostics and speed test with NAT/IPv6/SpeedTest"
+  description:
+    en: "Browser-based network diagnostics and speed test tool. It runs quick health checks, NAT type detection, IPv6 readiness, multi-source download speed tests, Ookla SpeedTest and LAN/Homebox throughput tests, and streams live progress to a web UI plus a JSON API."
+    es-es: "Herramienta de diagnostico de red y test de velocidad en el navegador. Ejecuta chequeos rapidos, deteccion del tipo de NAT, preparacion para IPv6, test de descarga multi-fuente, Ookla SpeedTest y pruebas de rendimiento LAN/Homebox, con progreso en vivo en una interfaz web y una API JSON."
+    ja: "ブラウザで使えるネットワーク診断・速度測定ツール。簡易ヘルスチェック、NAT タイプ判定、IPv6 対応状況、マルチソースのダウンロード速度、Ookla SpeedTest、LAN/Homebox のスループット測定を実行し、進捗を Web UI と JSON API にライブ配信します。"
+    ms: "Alat diagnostik rangkaian dan ujian kelajuan berasaskan pelayar. Menjalankan pemeriksaan pantas, pengesanan jenis NAT, kesediaan IPv6, ujian muat turun berbilang sumber, Ookla SpeedTest dan ujian daya tahan LAN/Homebox, dengan kemajuan langsung pada UI web dan API JSON."
+    pt-br: "Ferramenta de diagnostico de rede e teste de velocidade no navegador. Executa verificacoes rapidas, deteccao do tipo de NAT, prontidao para IPv6, teste de download multi-fonte, Ookla SpeedTest e testes de throughput LAN/Homebox, com progresso ao vivo em uma interface web e API JSON."
+    ru: "Сетевая диагностика и тест скорости в браузере. Выполняет быструю проверку, определение типа NAT, готовность к IPv6, многопоточный тест загрузки, Ookla SpeedTest и измерение пропускной способности LAN/Homebox с передачей прогресса в веб-интерфейс и JSON API."
+    ko: "브라우저 기반 네트워크 진단 및 속도 측정 도구입니다. 빠른 점검, NAT 유형 감지, IPv6 준비 상태, 다중 소스 다운로드 속도, Ookla SpeedTest, LAN/Homebox 처리량 테스트를 실행하며 진행 상황을 웹 UI와 JSON API로 실시간 전송합니다."
+    zh-Hant: "瀏覽器端網路診斷與測速工具。可執行快速健檢、NAT 類型偵測、IPv6 就緒度、多來源下載測速、Ookla SpeedTest 與內網/Homebox 吞吐測試，並把即時進度串流到網頁介面與 JSON API。"
+    zh: "浏览器端网络诊断与测速工具。可执行快速体检、NAT 类型检测、IPv6 就绪度、多来源下载测速、Ookla SpeedTest 与内网/Homebox 吞吐测试，并把实时进度以 SSE 推送到网页界面与 JSON API。"
+    tr: "Tarayici tabanli ag tanilama ve hiz testi araci. Hizli saglik kontrolu, NAT turu tespiti, IPv6 hazirligi, cok kaynakli indirme hizi testi, Ookla SpeedTest ve LAN/Homebox hiz testlerini calistirir; ilerlemeyi canli olarak web arayuzune ve JSON API'ye aktarir."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm/v6
+    - arm/v7
+    - arm64
+  recommend: 0
+  website: https://www.koolcenter.com/t/topic/9148
+  github: https://github.com/linkease/docker_fastnet
+  document: https://github.com/linkease/docker_fastnet/blob/main/README.md

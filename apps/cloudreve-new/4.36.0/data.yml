@@ -1,0 +1,77 @@
+additionalProperties:
+  formFields:
+  - default: 5212
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Web UI Port (5212)
+    labelZh: 网页端口（5212）
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Web UI Port (5212)
+      es-es: Puerto web (5212)
+      ja: WebUI ポート（5212）
+      ms: Port WebUI (5212)
+      pt-br: Porta web (5212)
+      ru: Порт веб-интерфейса (5212)
+      ko: 웹 UI 포트(5212)
+      zh-Hant: 網頁埠（5212）
+      zh: 网页端口（5212）
+      tr: Web Arayuz Portu (5212)
+  - default: 6888
+    edit: true
+    envKey: PANEL_APP_ARIA2_PORT
+    labelEn: Aria2 Download Port (TCP, 6888)
+    labelZh: 离线下载端口（TCP，6888）
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Aria2 Download Port (TCP, 6888)
+      es-es: Puerto de descarga aria2 (TCP, 6888)
+      ja: aria2 ダウンロードポート（TCP、6888）
+      ms: Port Muat Turun Aria2 (TCP, 6888)
+      pt-br: Porta de download aria2 (TCP, 6888)
+      ru: Порт загрузки aria2 (TCP, 6888)
+      ko: aria2 다운로드 포트(TCP, 6888)
+      zh-Hant: 離線下載埠（TCP，6888）
+      zh: 离线下载端口（TCP，6888）
+      tr: Aria2 Indirme Portu (TCP, 6888)
+  - default: 6888
+    edit: true
+    envKey: PANEL_APP_ARIA2_UDP_PORT
+    labelEn: Aria2 DHT Port (UDP, 6888)
+    labelZh: DHT 端口（UDP，6888）
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Aria2 DHT Port (UDP, 6888)
+      es-es: Puerto DHT (UDP, 6888)
+      ja: DHT ポート（UDP、6888）
+      ms: Port DHT (UDP, 6888)
+      pt-br: Porta DHT (UDP, 6888)
+      ru: Порт DHT (UDP, 6888)
+      ko: DHT 포트(UDP, 6888)
+      zh-Hant: DHT 埠（UDP，6888）
+      zh: DHT 端口（UDP，6888）
+      tr: DHT Portu (UDP, 6888)
+  - default: Asia/Shanghai
+    edit: true
+    envKey: TZ
+    labelEn: Timezone
+    labelZh: 时区
+    required: false
+    type: text
+    label:
+      en: Timezone
+      es-es: Zona horaria
+      ja: タイムゾーン
+      ms: Zon Waktu
+      pt-br: Fuso horario
+      ru: Часовой пояс
+      ko: 시간대
+      zh-Hant: 時區
+      zh: 时区
+      tr: Saat Dilimi

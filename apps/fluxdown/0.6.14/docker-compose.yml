@@ -1,0 +1,40 @@
+services:
+  fluxdown-server:
+    image: ghcr.io/zerx-lab/fluxdown-server:0.6.14
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/zerx-lab/fluxdown-server:0.6.14
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      # Single HTTP port serving the web UI, /api/v1, /jsonrpc, /rpc and /mcp.
+      - ${PANEL_APP_PORT_HTTP}:17800
+    # tini is PID 1 in the image, so a normal `docker stop` also stops fluxdownd.
+    environment:
+      # Listens on IPv4 and IPv6 inside the container; falls back to 0.0.0.0 when
+      # the container has no IPv6. A bare port here would break the listener.
+      FLUXDOWN_BIND: "[::]:17800"
+      # Fallback UI language for first load (en / zh). A user's own choice in
+      # the browser always wins afterwards.
+      FLUXDOWN_LANG: ${FLUXDOWN_LANG}
+      # Optional pre-seeded access key, so unattended installs can skip the guided
+      # setup. Only takes effect while no key exists yet, and never generates the
+      # one-time bootstrap code. An empty value would be handed to the container as
+      # an empty string, which fails the key rules and is ignored with a warning, so
+      # the guided setup still works; leaving the field blank is safe.
+      # The key must be 8-128 ASCII visible chars with both letters and digits.
+      FLUXDOWN_TOKEN: ${FLUXDOWN_TOKEN}
+    volumes:
+      # Database (SQLite), logs and the access key live here. Put this on an SSD or
+      # cache pool if the download disk is meant to spin down.
+      - ./data:/data
+      # Container's HOME is /root, so this is the default download directory.
+      # Point it at the disk that should hold the actual files.
+      - ./downloads:/root/Downloads
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

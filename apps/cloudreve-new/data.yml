@@ -1,0 +1,33 @@
+name: Cloudreve-New
+tags:
+  - "实用工具"
+title: "Cloudreve-New 云盘"
+description: "基于 Cloudreve v4 社区源码的 GPL-3.0 非官方分支（sfr97/Cloudreve-New），内含原版划为 Pro 的功能：滥用举报、审计日志、SSO/OIDC 单点登录、VAS 支付、分享链接 ACL、按用户组的存储策略。其余特性与官方 v4 一致：多存储后端（本地、S3、OneDrive、Google Drive、WebDAV、115 等）、分享链接、离线/aria2 下载、WebDAV 端点、多用户与群组权限，内置 ffmpeg/vips/libreoffice 预览处理。"
+additionalProperties:
+  key: cloudreve-new
+  name: Cloudreve-New
+  tags:
+    - Tool
+  shortDescZh: "Cloudreve v4 分支：含原版 Pro 功能（SSO/OIDC、审计日志、举报、VAS 支付）"
+  shortDescEn: "Cloudreve v4 fork with Pro-tier features: SSO/OIDC, audit logs, abuse reports, VAS payments"
+  description:
+    en: "Unofficial GPL-3.0 fork of the Cloudreve v4 community source (sfr97/Cloudreve-New). It ships features that upstream reserves for Pro: abuse reports, audit logs, SSO/OIDC single sign-on, VAS payments, share ACLs and per-group storage policies. The rest matches official v4: multiple storage backends (local, S3, OneDrive, Google Drive, WebDAV, 115, etc.), sharing links, offline/aria2 download, a WebDAV endpoint, multi-user and group permissions, and a built-in preview pipeline (thumbnails and media metadata via ffmpeg/vips/libreoffice)."
+    es-es: "Fork no oficial bajo GPL-3.0 del codigo comunitario de Cloudreve v4 (sfr97/Cloudreve-New). Incluye funciones que en el proyecto original son exclusivas de Pro: denuncias de abuso, registros de auditoria, SSO/OIDC, pagos VAS, ACL de enlaces compartidos y politicas de almacenamiento por grupo. El resto coincide con la v4 oficial: multiples backends (local, S3, OneDrive, Google Drive, WebDAV, 115, etc.), enlaces de uso compartido, descarga offline/aria2, endpoint WebDAV, multiusuario y permisos de grupo, y vista previa integrada (miniaturas y metadatos via ffmpeg/vips/libreoffice)."
+    ja: "Cloudreve v4 コミュニティソースの非公式 GPL-3.0 フォーク(sfr97/Cloudreve-New)。本家で Pro 限定の機能を搭載しています: 不正利用報告、監査ログ、SSO/OIDC シングルサインオン、VAS 決済、共有リンク ACL、グループ別ストレージポリシー。それ以外は公式 v4 と同一です: 複数のストレージバックエンド(ローカル、S3、OneDrive、Google Drive、WebDAV、115 など)、共有リンク、オフライン/aria2 ダウンロード、WebDAV エンドポイント、マルチユーザーとグループ権限、組み込みのプレビュー処理(ffmpeg/vips/libreoffice によるサムネイルとメディア情報)。"
+    ms: "Fork tidak rasmi GPL-3.0 daripada sumber komuniti Cloudreve v4 (sfr97/Cloudreve-New). Ia menyertakan ciri yang di projek asal hanya tersedia dalam Pro: laporan penyalahgunaan, log audit, SSO/OIDC, pembayaran VAS, ACL pautan perkongsian dan polisi storan mengikut kumpulan. Selebihnya sama dengan v4 rasmi: berbilang backend storan (tempatan, S3, OneDrive, Google Drive, WebDAV, 115, dll), pautan perkongsian, muat turun luar talian/aria2, titik akhir WebDAV, berbilang pengguna dan kebenaran kumpulan, serta pratonton terbina dalam (thumbnail dan metadata media melalui ffmpeg/vips/libreoffice)."
+    pt-br: "Fork nao oficial sob GPL-3.0 do codigo da comunidade Cloudreve v4 (sfr97/Cloudreve-New). Traz recursos que no projeto original sao exclusivos do Pro: denuncias de abuso, logs de auditoria, SSO/OIDC, pagamentos VAS, ACL de links de compartilhamento e politicas de armazenamento por grupo. O restante iguala o v4 oficial: varios backends (local, S3, OneDrive, Google Drive, WebDAV, 115, etc.), links de compartilhamento, download offline/aria2, endpoint WebDAV, multiusuario e permissoes de grupo, e visualizacao integrada (miniaturas e metadados via ffmpeg/vips/libreoffice)."
+    ru: "Неофициальный форк исходников сообщества Cloudreve v4 под GPL-3.0 (sfr97/Cloudreve-New). Включает функции, которые в оригинале доступны только в Pro: жалобы на злоупотребления, журналы аудита, SSO/OIDC, платежи VAS, ACL для ссылок общего доступа и политики хранения по группам. Остальное совпадает с официальной v4: множество бэкендов (локальный, S3, OneDrive, Google Drive, WebDAV, 115 и др.), ссылки общего доступа, офлайн/aria2-загрузка, конечная точка WebDAV, многопользовательский режим и права групп, встроенный предпросмотр (миниатюры и метаданные через ffmpeg/vips/libreoffice)."
+    ko: "Cloudreve v4 커뮤니티 소스의 비공식 GPL-3.0 포크(sfr97/Cloudreve-New)입니다. 원본에서 Pro 전용인 기능을 포함합니다: 남용 신고, 감사 로그, SSO/OIDC 싱글 사인온, VAS 결제, 공유 링크 ACL, 그룹별 스토리지 정책. 나머지는 공식 v4와 동일합니다: 다양한 스토리지 백엔드(로컬, S3, OneDrive, Google Drive, WebDAV, 115 등), 공유 링크, 오프라인/aria2 다운로드, WebDAV 엔드포인트, 다중 사용자 및 그룹 권한, 내장 미리보기(ffmpeg/vips/libreoffice 기반 썸네일과 미디어 메타데이터)."
+    zh-Hant: "基於 Cloudreve v4 社群原始碼的 GPL-3.0 非官方分支（sfr97/Cloudreve-New），內含原版列為 Pro 的功能：濫用檢舉、稽核日誌、SSO/OIDC 單一登入、VAS 支付、分享連結 ACL、按使用者群組的儲存策略。其餘特性與官方 v4 一致：多種儲存後端（本機、S3、OneDrive、Google Drive、WebDAV、115 等）、分享連結、離線/aria2 下載、WebDAV 端點、多使用者與群組權限，內建 ffmpeg/vips/libreoffice 預覽處理。"
+    zh: "基于 Cloudreve v4 社区源码的 GPL-3.0 非官方分支（sfr97/Cloudreve-New），内含原版划为 Pro 的功能：滥用举报、审计日志、SSO/OIDC 单点登录、VAS 支付、分享链接 ACL、按用户组的存储策略。其余特性与官方 v4 一致：多存储后端（本地、S3、OneDrive、Google Drive、WebDAV、115 等）、分享链接、离线/aria2 下载、WebDAV 端点、多用户与群组权限，内置 ffmpeg/vips/libreoffice 预览处理。"
+    tr: "Cloudreve v4 topluluk kaynaginin GPL-3.0 resmi olmayan fork'u (sfr97/Cloudreve-New). Orijinalde yalnizca Pro'da bulunan ozellikleri icerir: kotuye kullanim bildirimleri, denetim kayitlari, SSO/OIDC, VAS odemeleri, paylasim baglantisi ACL'leri ve gruba ozel depolama politikalari. Geri kalani resmi v4 ile aynidir: birden fazla depolama arka ucu (yerel, S3, OneDrive, Google Drive, WebDAV, 115 vb.), paylasim baglantilari, cevrimdisi/aria2 indirme, WebDAV uc noktasi, cok kullanicili ve grup izinleri, yerlesik onizleme (ffmpeg/vips/libreoffice ile kucuk resim ve medya ust verisi)."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/sfr97/Cloudreve-New
+  github: https://github.com/sfr97/Cloudreve-New
+  document: https://docs.cloudreve.org

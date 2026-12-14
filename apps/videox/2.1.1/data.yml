@@ -1,0 +1,57 @@
+additionalProperties:
+  formFields:
+  - default: 3100
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Port
+    labelZh: 端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Port
+      es-es: Puerto
+      ja: ポート
+      ms: Port
+      pt-br: Porta
+      ru: Порт
+      ko: 포트
+      zh-Hant: 埠
+      zh: 端口
+      tr: Bağlantı Noktası
+  - default: /opt/videox/media
+    edit: true
+    envKey: MEDIA_FOLDER_PATH
+    labelEn: Host media folder path
+    labelZh: 宿主机媒体目录
+    required: true
+    type: text
+    label:
+      en: Host media folder path
+      es-es: Ruta de la carpeta multimedia del host
+      ja: ホストのメディアフォルダパス
+      ms: Laluan folder media hos
+      pt-br: Caminho da pasta de midia no host
+      ru: Путь к папке с медиафайлами на хосте
+      ko: 호스트 미디어 폴더 경로
+      zh-Hant: 主機媒體目錄
+      zh: 宿主机媒体目录
+      tr: Sunucu medya klasoru yolu
+  - default: Asia/Shanghai
+    edit: true
+    envKey: TZ
+    labelEn: Timezone
+    labelZh: 时区
+    required: false
+    type: text
+    label:
+      en: Timezone
+      es-es: Zona horaria
+      ja: タイムゾーン
+      ms: Zon Waktu
+      pt-br: Fuso horario
+      ru: Часовой пояс
+      ko: 시간대
+      zh-Hant: 時區
+      zh: 时区
+      tr: Saat Dilimi

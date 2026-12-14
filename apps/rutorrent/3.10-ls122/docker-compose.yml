@@ -1,0 +1,40 @@
+services:
+  rutorrent:
+    # NOTE: linuxserver/rutorrent is DEPRECATED upstream (2025-03-22); consider
+    # migrating to crazy-max/docker-rtorrent-rutorrent for long-term use.
+    image: ghcr.io/linuxserver/rutorrent:v3.10-ls122
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/linuxserver/rutorrent:v3.10-ls122
+    container_name: ${CONTAINER_NAME}
+    restart: unless-stopped
+    networks:
+      - 1panel-network
+    ports:
+      # ruTorrent web UI
+      - ${PANEL_APP_PORT_HTTP}:80
+      # BitTorrent listen port (inbound peers)
+      - ${PANEL_TORRENTING_PORT}:51413
+      # DHT port
+      - ${PANEL_DHT_PORT}:6881/udp
+      # NOTE: container port 5000 is the rtorrent scgi RPC port — an internal,
+      # unauthenticated control channel between the PHP UI and rtorrent over
+      # localhost inside this same container. It is intentionally NOT published;
+      # exposing it would allow unauthenticated torrent control.
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+      # Map the container process to a host user/group so /config and /downloads
+      # permissions line up. Fixed at 1000 like the official 1Panel qbittorrent app;
+      # change here if your host dirs are owned by a different UID/GID.
+      PUID: 1000
+      PGID: 1000
+      UMASK: "022"
+    volumes:
+      - ./config:/config
+      - ./downloads:/downloads
+    labels:
+      createdBy: Apps
+
+networks:
+  1panel-network:
+    external: true

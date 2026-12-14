@@ -1,0 +1,31 @@
+services:
+  videox:
+    image: ghcr.io/txwebroot/videox:2.1.0
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/txwebroot/videox:2.1.0
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:3100
+    environment:
+      # Log timestamps and scheduled scans use this zone.
+      TZ: ${TZ:-Asia/Shanghai}
+      # Baked into the image already; kept explicit for clarity.
+      NODE_ENV: production
+      PORT: "3100"
+    volumes:
+      # SQLite DB, settings, image cache, transcode temp and the on-demand
+      # ffmpeg/ffprobe binaries (data/bin) all live here. This is the only
+      # state that must persist.
+      - ./data:/app/backend/data
+      # Host video folder. Mounted read-write because the app may write .strm
+      # and NFO sidecar files next to the media.
+      - ${MEDIA_FOLDER_PATH}:/media
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

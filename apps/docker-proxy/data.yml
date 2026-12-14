@@ -1,0 +1,36 @@
+name: "Docker Proxy"
+tags:
+  - "实用工具"
+title: "Docker Proxy"
+description: "自建多仓库镜像加速服务，带 Web 管理面板。把 Docker Hub、GHCR、Quay、K8s、MCR、Elastic、NVCR 等统一收敛到一个本地加速入口。"
+additionalProperties:
+  key: docker-proxy
+  name: "Docker Proxy"
+  tags:
+    - Tool
+  shortDescZh: "多仓库镜像加速 + HubCMD 管理面板"
+  shortDescEn: "Multi-registry image acceleration with HubCMD web UI"
+  description:
+    en: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+    es-es: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+    ja: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+    ms: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+    pt-br: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+    ru: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+    ko: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+    zh-Hant: "自建多仓库镜像加速服务，带 Web 管理面板。把 Docker Hub、GHCR、Quay、K8s、MCR、Elastic、NVCR 等统一收敛到一个本地加速入口。"
+    zh: "自建多仓库镜像加速服务，带 Web 管理面板。把 Docker Hub、GHCR、Quay、K8s、MCR、Elastic、NVCR 等统一收敛到一个本地加速入口。"
+    tr: "Self-hosted multi-registry acceleration service with a web management UI. Routes Docker Hub, GHCR, Quay, K8s, MCR, Elastic and NVCR through one local endpoint."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  updateRepos:
+    - dqzboy/hubcmd-ui
+    - dqzboy/registry
+  website: https://github.com/dqzboy/Docker-Proxy
+  github: https://github.com/dqzboy/Docker-Proxy
+  document: "https://github.com/dqzboy/Docker-Proxy#-部署"

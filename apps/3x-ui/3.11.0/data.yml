@@ -1,0 +1,39 @@
+additionalProperties:
+  formFields:
+  - default: 2053
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Web UI Port
+    labelZh: 面板端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Web UI Port
+      es-es: Puerto de la interfaz web
+      ja: Web UI ポート
+      ms: Port Web UI
+      pt-br: Porta da interface web
+      ru: Порт веб-интерфейса
+      ko: 웹 UI 포트
+      zh-Hant: 面板埠
+      zh: 面板端口
+      tr: Web UI Bağlantı Noktası
+  - default: /
+    edit: true
+    envKey: XUI_INIT_WEB_BASE_PATH
+    labelEn: Web Base Path
+    labelZh: 面板路径
+    required: false
+    type: text
+    label:
+      en: Web Base Path
+      es-es: Ruta base web
+      ja: Web ベースパス
+      ms: Laluan asas web
+      pt-br: Caminho base da web
+      ru: Базовый путь панели
+      ko: 웹 기본 경로
+      zh-Hant: 面板路徑
+      zh: 面板路径
+      tr: Web Taban Yolu

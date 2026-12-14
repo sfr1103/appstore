@@ -1,0 +1,33 @@
+name: MoonTVPlus
+tags:
+  - "实用工具"
+title: "MoonTVPlus 影视聚合"
+description: "基于 MoonTV 二次开发的增强版影视聚合播放器。聚合多个 CMS 影视源，用 ArtPlayer 在浏览器播放 HLS，并新增外部播放器、Anime4K 超分、弹幕、豆瓣评论、磁力搜索、WebTV、追番订阅、离线下载与观影室。以「应用 + Redis」两个容器部署。"
+additionalProperties:
+  key: moontvplus
+  name: MoonTVPlus
+  tags:
+    - Tool
+  shortDescZh: "增强版影视聚合播放器，多源搜索 + 超分 + 弹幕 + 观影室"
+  shortDescEn: "Enhanced film/TV aggregation player with multi-source search, SR, danmaku and watch parties"
+  description:
+    en: "Enhanced fork of MoonTV: a self-hosted film and TV aggregation player. It merges many CMS video sources, plays HLS in the browser with ArtPlayer, and adds external players, Anime4K super-resolution, danmaku, Douban reviews, magnet search, WebTV, subscriptions, offline download and watch parties. Deployed as two containers: the app plus a Redis store."
+    es-es: "Fork mejorado de MoonTV: un reproductor agregador de cine y TV autoalojado. Une muchas fuentes CMS, reproduce HLS en el navegador con ArtPlayer y anade reproductores externos, superresolucion Anime4K, danmaku, resenas de Douban, busqueda magnet, WebTV, suscripciones, descarga offline y salas de visionado. Se despliega como dos contenedores: la app y un almacen Redis."
+    ja: "MoonTV の拡張フォーク。自ホスト型の映画・TV 集約プレーヤーです。多数の CMS 動画ソースを統合し、ArtPlayer でブラウザ再生、外部プレーヤー、Anime4K 超解像、弾幕、豆瓣レビュー、マグネット検索、WebTV、購読、オフラインDL、ウォッチパーティに対応。アプリと Redis の 2 コンテナで構成します。"
+    ms: "Fork dipertingkat MoonTV: pemain agregasi filem dan TV yang dihoskan sendiri. Menggabungkan banyak sumber video CMS, memainkan HLS dalam pelayar dengan ArtPlayer, dan menambah pemain luaran, super-resolusi Anime4K, danmaku, ulasan Douban, carian magnet, WebTV, langganan, muat turun luar talian dan bilik tontonan. Dilaksanakan sebagai dua kontena: aplikasi dan stor Redis."
+    pt-br: "Fork aprimorado do MoonTV: um player agregador de filmes e TV auto-hospedado. Combina muitas fontes CMS de video, reproduz HLS no navegador com ArtPlayer e adiciona players externos, super-resolucao Anime4K, danmaku, resenhas do Douban, busca magnet, WebTV, assinaturas, download offline e salas de assistir. Implantado como dois contêineres: o app e um armazenamento Redis."
+    ru: "Улучшенный форк MoonTV: самостоятельно размещаемый агрегатор фильмов и ТВ. Объединяет множество CMS-источников видео, воспроизводит HLS в браузере через ArtPlayer и добавляет внешние плееры, суперразрешение Anime4K, данмаку, отзывы Douban, поиск по магнитам, WebTV, подписки, офлайн-загрузку и комнаты совместного просмотра. Разворачивается как два контейнера: приложение и хранилище Redis."
+    ko: "MoonTV의 향상된 포크로, 자체 호스팅 영화·TV 통합 플레이어입니다. 여러 CMS 비디오 소스를 통합하고 ArtPlayer로 브라우저에서 HLS를 재생하며, 외부 플레이어, Anime4K 초해상도, 탄막, 도우반 리뷰, 마그넷 검색, WebTV, 구독, 오프라인 다운로드, 함께보기를 추가합니다. 앱과 Redis 두 컨테이너로 배포합니다."
+    zh-Hant: "基於 MoonTV 二次開發的增強版影視聚合播放器。聚合多個 CMS 影視源，以 ArtPlayer 在瀏覽器播放 HLS，並新增外部播放器、Anime4K 超分、彈幕、豆瓣評論、磁力搜尋、WebTV、追番訂閱、離線下載與觀影室。以「應用 + Redis」兩個容器部署。"
+    zh: "基于 MoonTV 二次开发的增强版影视聚合播放器。聚合多个 CMS 影视源，用 ArtPlayer 在浏览器播放 HLS，并新增外部播放器、Anime4K 超分、弹幕、豆瓣评论、磁力搜索、WebTV、追番订阅、离线下载与观影室。以「应用 + Redis」两个容器部署。"
+    tr: "MoonTV'nin gelismis bir fork'u: kendi sunucunuzda barindirilan film ve TV toplayici oynatici. Bircok CMS video kaynagini birlestirir, ArtPlayer ile tarayicida HLS oynatir; harici oynaticilar, Anime4K super cozunurluk, danmaku, Douban incelemeleri, magnet arama, WebTV, abonelikler, cevrimdisi indirme ve izleme odalari ekler. Uygulama ve Redis olmak uzere iki konteyner olarak dagitilir."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/mtvpls/MoonTVPlus
+  github: https://github.com/mtvpls/MoonTVPlus
+  document: https://github.com/mtvpls/MoonTVPlus/blob/main/README.md

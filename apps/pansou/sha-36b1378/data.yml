@@ -1,0 +1,151 @@
+additionalProperties:
+  formFields:
+  - default: 80
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Port
+    labelZh: 端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Port
+      es-es: Puerto
+      ja: ポート
+      ms: Port
+      pt-br: Porta
+      ru: Порт
+      ko: 포트
+      zh-Hant: 埠
+      zh: 端口
+      tr: Bağlantı Noktası
+  - default: 443
+    edit: true
+    envKey: PANEL_APP_PORT_HTTPS
+    labelEn: HTTPS Port
+    labelZh: HTTPS 端口
+    required: false
+    rule: paramPort
+    type: number
+    label:
+      en: HTTPS Port
+      es-es: Puerto HTTPS
+      ja: HTTPS ポート
+      ms: Port HTTPS
+      pt-br: Porta HTTPS
+      ru: Порт HTTPS
+      ko: HTTPS 포트
+      zh-Hant: HTTPS 埠
+      zh: HTTPS 端口
+      tr: HTTPS Bağlantı Noktası
+  - default: localhost
+    edit: true
+    envKey: DOMAIN
+    labelEn: Domain
+    labelZh: 域名
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Domain
+      es-es: Dominio
+      ja: ドメイン
+      ms: Domain
+      pt-br: Dominio
+      ru: Домен
+      ko: 도메인
+      zh-Hant: 網域
+      zh: 域名
+      tr: Alan Adi
+  - default: ''
+    envKey: AUTH_USERS
+    labelEn: Users (user:pass,comma)
+    labelZh: 用户账号
+    required: true
+    rule: paramCommon
+    type: text
+    label:
+      en: Users (user:pass,comma)
+      es-es: Usuarios (usuario:clave,coma)
+      ja: ユーザー（user:pass、カンマ区切り）
+      ms: Pengguna (user:pass, koma)
+      pt-br: Usuarios (usuario:senha, virgula)
+      ru: Пользователи (user:pass через запятую)
+      ko: 사용자(user:pass, 쉼표)
+      zh-Hant: 使用者帳號
+      zh: 用户账号
+      tr: Kullanicilar (kullanici:sifre, virgul)
+  - default: ''
+    envKey: AUTH_JWT_SECRET
+    labelEn: JWT Secret
+    labelZh: JWT 密钥
+    required: true
+    type: password
+    label:
+      en: JWT Secret
+      es-es: Secreto JWT
+      ja: JWT シークレット
+      ms: Rahsia JWT
+      pt-br: Segredo JWT
+      ru: Секрет JWT
+      ko: JWT 시크릿
+      zh-Hant: JWT 密鑰
+      zh: JWT 密钥
+      tr: JWT Gizli Anahtari
+  - default: 24
+    edit: true
+    envKey: AUTH_TOKEN_EXPIRY
+    labelEn: Token Expiry (hours)
+    labelZh: Token 有效期（小时）
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Token Expiry (hours)
+      es-es: Caducidad del token (horas)
+      ja: トークン有効期限（時間）
+      ms: Tamat Tempoh Token (jam)
+      pt-br: Validade do token (horas)
+      ru: Срок действия токена (часы)
+      ko: 토큰 만료(시간)
+      zh-Hant: Token 有效期（小時）
+      zh: Token 有效期（小时）
+      tr: Token Gecerliligi (saat)
+  - default: ''
+    edit: true
+    envKey: ENABLED_PLUGINS
+    labelEn: Enabled Plugins
+    labelZh: 启用插件
+    required: true
+    rule: paramCommon
+    type: text
+    label:
+      en: Enabled Plugins
+      es-es: Plugins habilitados
+      ja: 有効なプラグイン
+      ms: Plugin Dibenarkan
+      pt-br: Plugins habilitados
+      ru: Включённые плагины
+      ko: 활성 플러그인
+      zh-Hant: 啟用外掛
+      zh: 启用插件
+      tr: Etkin Eklentiler
+  - default: Asia/Shanghai
+    edit: true
+    envKey: TZ
+    labelEn: Timezone
+    labelZh: 时区
+    required: false
+    rule: paramCommon
+    type: text
+    label:
+      en: Timezone
+      es-es: Zona horaria
+      ja: タイムゾーン
+      ms: Zon Waktu
+      pt-br: Fuso horario
+      ru: Часовой пояс
+      ko: 시간대
+      zh-Hant: 時區
+      zh: 时区
+      tr: Saat Dilimi
