@@ -3,12 +3,11 @@
 # 1Panel 本地应用一键安装 / 更新脚本
 #
 # 用法：
-#   sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sfr97/appstore/main/install.sh)"
-#   Gitee 同样支持：https://gitee.com/fr97/appstore/raw/main/install.sh
-#   注意：GitCode 的 raw 地址回 403，拿不到文件内容，所以自举只能用 GitHub / Gitee。
+#   sudo bash -c "$(curl -fsSL https://gitee.com/fr97/appstore/raw/main/install.sh)"
+#   注意：GitCode 的 raw 地址回 403，拿不到文件内容；cnb 主仓为私有，需令牌，自举只能用 Gitee。
 #
 # 做什么：
-#   1. 克隆本仓库到临时工作目录（按 GitCode -> Gitee -> GitHub 顺序尝试）
+#   1. 克隆本仓库到临时工作目录（按 GitCode -> Gitee 顺序尝试）
 #   2. 把 apps/ 下所有应用复制到 /opt/1panel/resource/apps/local/
 #   3. 提示你在面板里刷新「本地」应用列表
 #
@@ -43,9 +42,8 @@ WORK_DIR="${WORK_DIR:-/opt/1panel/appstore-sync}"
 
 REPO_GITCODE="https://gitcode.com/fr97/appstore.git"
 REPO_GITEE="https://gitee.com/fr97/appstore.git"
-REPO_GITHUB="https://github.com/sfr97/appstore.git"
-# 三个源都是公开的，按 国内镜像 -> GitHub 顺序尝试：国内装机优先走 GitCode / Gitee，
-# 都不通时再回落 GitHub。若你要从私有 fork 安装，先导出令牌：export GIT_TOKEN=xxx
+# 两个公开源按 GitCode -> Gitee 顺序尝试，国内装机优先命中。
+# 若你要从私有 cnb 主仓（sfr97/appstore）安装，先导出令牌：export GIT_TOKEN=xxx
 GIT_TOKEN="${GIT_TOKEN:-}"
 
 # ---------- 颜色 ----------
@@ -99,9 +97,8 @@ pull_repo() {
     # 顺序有讲究：
     #   1) GitCode —— 国内访问快，匿名可克隆
     #   2) Gitee   —— 国内访问快，匿名可克隆
-    #   3) GitHub  —— 境外/其他网络兜底
     # 国内镜像放前面，国内装机第一次就能命中，不用等失败重试。
-    for url in "$REPO_GITCODE" "$REPO_GITEE" "$REPO_GITHUB"; do
+    for url in "$REPO_GITCODE" "$REPO_GITEE"; do
         info "克隆 $url"
         # GIT_TERMINAL_PROMPT=0 + 清空 credential helper：避免 git 停下来问
         # "Username for 'https://...'" 把脚本卡死
@@ -115,7 +112,7 @@ pull_repo() {
     done
 
     err "所有源都克隆失败"
-    dim "请检查网络连通性（GitCode / Gitee / GitHub 三个源都试过了）。"
+    dim "请检查网络连通性（GitCode / Gitee 两个公开源都试过了）。"
     dim "如果你是从私有 fork 安装，请先导出令牌："
     dim "  export GIT_TOKEN=<你的访问令牌>"
     exit 1

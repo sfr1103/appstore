@@ -6,20 +6,21 @@ follows the 1Panel local-app layout and can be copied straight into
 
 ## One-command install (recommended)
 
-The repo is mirrored on three platforms; pick any:
+The primary repo lives on **cnb**, mirrored to **Gitee / GitCode**; content is identical:
 
 | Platform | Repository | Supports `curl \| bash` | Notes |
 |---|---|---|---|
-| GitHub | https://github.com/sfr97/appstore | ✅ yes | Primary repo, most universal |
-| GitCode | https://gitcode.com/fr97/appstore | ❌ clone only | Faster in mainland China, anonymous clone works |
+| cnb (primary) | https://cnb.cool/sfr97/appstore | ❌ clone first | Auto-update and builds run here; private, token required |
 | Gitee | https://gitee.com/fr97/appstore | ✅ yes | Faster in mainland China, raw files work |
+| GitCode | https://gitcode.com/fr97/appstore | ❌ clone first | Faster in mainland China, anonymous clone works |
 
 ### Install
 
-**GitHub (one line)**
+**cnb (primary, clone first)**
 
 ```bash
-sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sfr97/appstore/main/install.sh)"
+rm -rf /tmp/1p-apps && git clone --depth 1 https://cnb.cool/sfr97/appstore.git /tmp/1p-apps
+sudo bash /tmp/1p-apps/install.sh
 ```
 
 **Gitee (one line)**
@@ -35,22 +36,17 @@ rm -rf /tmp/1p-apps && git clone --depth 1 https://gitcode.com/fr97/appstore.git
 sudo bash /tmp/1p-apps/install.sh
 ```
 
-> **Why only GitHub / Gitee support `curl | bash`**
+> **Why only Gitee supports `curl | bash`**
 > GitCode's raw host (`raw.gitcode.com`) returns 403 "preview not supported", not the
-> file content. Feeding HTML to `bash` fails with `Argument list too long` or
-> `invalid option name pipefail`, so GitCode requires cloning first.
+> file content, and cnb provides no raw text feedable to `bash`. Feeding HTML to
+> `bash` fails with `Argument list too long` or `invalid option name pipefail`, so
+> cnb / GitCode require cloning first.
 >
 > **Which source does the one-liner actually use?** The installer tries
-> **GitCode → Gitee → GitHub** in order and falls through on failure, so even the
-> GitHub `curl | bash` pulls repo content from a mainland mirror first.
+> **GitCode → Gitee** in order and falls through on failure, so the Gitee `curl | bash`
+> pulls repo content from a mainland mirror first.
 
 ### Uninstall
-
-**GitHub (one line)**
-
-```bash
-sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sfr97/appstore/main/uninstall.sh)"
-```
 
 **Gitee (one line)**
 
@@ -104,12 +100,12 @@ no update.
 
 ## Manual install (without the script)
 
-Clone from any of the three platforms:
+Clone from any of the platforms:
 
 ```bash
-git clone https://github.com/sfr97/appstore.git   # GitHub
-git clone https://gitcode.com/fr97/appstore.git   # GitCode
+git clone https://cnb.cool/sfr97/appstore.git    # cnb (primary, token required)
 git clone https://gitee.com/fr97/appstore.git     # Gitee
+git clone https://gitcode.com/fr97/appstore.git  # GitCode
 
 cd appstore
 ```

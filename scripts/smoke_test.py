@@ -9,7 +9,7 @@ This catches the two failure modes that actually happen in practice:
   - the tag exists but the manifest cannot be pulled
   - the image starts and immediately crash-loops (bad config/env/data path)
 
-Runs on a GitHub runner with docker available. Must not be used on the host that
+Runs in a CI / build environment with docker available. Must not be used on the host that
 serves the app: it uses ephemeral project names and random free ports.
 
 Usage:
