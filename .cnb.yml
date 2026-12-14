@@ -1,12 +1,9 @@
 # appstore 自动同步流水线（全程在 cnb 内运行，不依赖 GitHub Actions）
 #
-# 逻辑：
-#   1. check_updates.py  查询 Docker Hub / GHCR 上游 tag，跳过 latest/beta/nightly 等浮动标签与预发布
-#   2. collect_candidates.py 筛出需要更新的应用；无候选时 exit 78 正常结束
-#   3. apply_updates.py --keep 3  复制新版本目录、retag compose，每个应用只保留最新 3 个数字版本，
-#      多出的最旧版本目录自动删除；latest / beta / sha-* 等固定目录永不删除
-#   4. validate_changed.py 校验改动包结构
-#   5. 有变更则用内置 CNB_TOKEN 提交并推回 main
+# 主流程：检测上游新版本 → 筛选候选 → 生成新版本目录（每应用保留3个数字版本，旧版删除）
+#         → 校验包结构 → 有变更才提交并推回 main
+# 镜像流程：独立并行流水线，每次触发都把当前 main 推到 Gitee / GitCode，不随「无更新」跳过
+# 令牌存于密钥仓库 sfr97/appstore-secrets/mirror.yml，通过 imports 注入，不进本仓库
 
 main:
   # 每次推送 main 时跑一遍（兼作首次配置后的冒烟测试；无更新会自动结束）
@@ -60,6 +57,10 @@ main:
               git pull --rebase origin main || true
               git push origin HEAD:main
 
+    - imports:
+        - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
+      name: mirror-sync
+      stages: &mirror
         - name: 同步镜像到 Gitee / GitCode
           image: python:3.12-slim
           script:
@@ -79,6 +80,10 @@ main:
         - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
       name: weekly-appstore-sync
       stages: *sync
+    - imports:
+        - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
+      name: mirror-sync
+      stages: *mirror
 
   # 页面手动触发：仓库「云原生构建」页面选择 web_trigger_update 即可立即跑一次
   web_trigger_update:
@@ -86,3 +91,7 @@ main:
         - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
       name: manual-appstore-sync
       stages: *sync
+    - imports:
+        - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
+      name: mirror-sync
+      stages: *mirror
