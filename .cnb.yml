@@ -11,7 +11,9 @@
 main:
   # 每次推送 main 时跑一遍（兼作首次配置后的冒烟测试；无更新会自动结束）
   push:
-    - name: on-push-sync
+    - imports:
+        - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
+      name: on-push-sync
       stages: &sync
         - name: 检查上游新版本
           image: python:3.12-slim
@@ -60,9 +62,6 @@ main:
 
         - name: 同步镜像到 Gitee / GitCode
           image: python:3.12-slim
-          env:
-            GITEE_TOKEN: ${GITEE_TOKEN}
-            GITCODE_TOKEN: ${GITCODE_TOKEN}
           script:
             - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
             - |
@@ -76,10 +75,14 @@ main:
 
   # 每周一 05:30（系统时区 Asia/Shanghai）自动同步一次
   "crontab: 30 5 * * 1":
-    - name: weekly-appstore-sync
+    - imports:
+        - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
+      name: weekly-appstore-sync
       stages: *sync
 
   # 页面手动触发：仓库「云原生构建」页面选择 web_trigger_update 即可立即跑一次
   web_trigger_update:
-    - name: manual-appstore-sync
+    - imports:
+        - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
+      name: manual-appstore-sync
       stages: *sync
