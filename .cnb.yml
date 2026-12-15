@@ -2,7 +2,7 @@
 #
 # 主流程：检测上游新版本 → 筛选候选 → 生成新版本目录（每应用保留3个数字版本，旧版删除）
 #         → 校验包结构 → 有变更才提交并推回 main
-# 镜像流程：独立并行流水线，每次触发都把当前 main 推到 Gitee / GitCode，不随「无更新」跳过
+# 镜像流程：独立并行流水线，每次触发都把当前 main 推到 Gitee / GitCode / GitHub，不随「无更新」跳过
 # 令牌存于密钥仓库 sfr97/appstore-secrets/mirror.yml，通过 imports 注入，不进本仓库
 
 main:
@@ -61,7 +61,7 @@ main:
         - https://cnb.cool/sfr97/appstore-secrets/-/blob/main/mirror.yml
       name: mirror-sync
       stages: &mirror
-        - name: 同步镜像到 Gitee / GitCode
+        - name: 同步镜像到 Gitee / GitCode / GitHub
           image: python:3.12-slim
           script:
             - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
@@ -69,10 +69,13 @@ main:
               set -e
               git remote remove gitee 2>/dev/null || true
               git remote remove gitcode 2>/dev/null || true
+              git remote remove github 2>/dev/null || true
               git remote add gitee https://fr97:${GITEE_TOKEN}@gitee.com/fr97/appstore.git
               git remote add gitcode https://fr97:${GITCODE_TOKEN}@gitcode.com/fr97/appstore.git
+              git remote add github https://sfr97:${GITHUB_TOKEN}@github.com/sfr97/appstore.git
               git push gitee HEAD:main
               git push gitcode HEAD:main
+              git push github HEAD:main
 
   # 每周一 05:30（系统时区 Asia/Shanghai）自动同步一次
   "crontab: 30 5 * * 1":
