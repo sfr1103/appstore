@@ -42,7 +42,8 @@ WORK_DIR="${WORK_DIR:-/opt/1panel/appstore-sync}"
 
 REPO_GITCODE="https://gitcode.com/fr97/appstore.git"
 REPO_GITEE="https://gitee.com/fr97/appstore.git"
-# 两个公开源按 GitCode -> Gitee 顺序尝试，国内装机优先命中。
+REPO_GITHUB="https://github.com/sfr97/appstore.git"
+# 公开源按 GitCode -> Gitee -> GitHub 顺序尝试，国内优先命中，GitHub 作海外兜底。
 # 若你要从私有 cnb 主仓（sfr97/appstore）安装，先导出令牌：export GIT_TOKEN=xxx
 GIT_TOKEN="${GIT_TOKEN:-}"
 
@@ -97,8 +98,9 @@ pull_repo() {
     # 顺序有讲究：
     #   1) GitCode —— 国内访问快，匿名可克隆
     #   2) Gitee   —— 国内访问快，匿名可克隆
+    #   3) GitHub  —— 海外兜底，公开可克隆
     # 国内镜像放前面，国内装机第一次就能命中，不用等失败重试。
-    for url in "$REPO_GITCODE" "$REPO_GITEE"; do
+    for url in "$REPO_GITCODE" "$REPO_GITEE" "$REPO_GITHUB"; do
         info "克隆 $url"
         # GIT_TERMINAL_PROMPT=0 + 清空 credential helper：避免 git 停下来问
         # "Username for 'https://...'" 把脚本卡死
@@ -112,7 +114,7 @@ pull_repo() {
     done
 
     err "所有源都克隆失败"
-    dim "请检查网络连通性（GitCode / Gitee 两个公开源都试过了）。"
+    dim "请检查网络连通性（GitCode / Gitee / GitHub 三个公开源都试过了）。"
     dim "如果你是从私有 fork 安装，请先导出令牌："
     dim "  export GIT_TOKEN=<你的访问令牌>"
     exit 1

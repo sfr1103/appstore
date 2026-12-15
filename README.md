@@ -4,7 +4,7 @@
 `local` 应用目录规范组织，每个应用目录可直接复制到
 `/opt/1panel/resource/apps/local/` 使用。
 
-仓库主站在 **cnb**，并镜像同步到 **Gitee / GitCode** 两个平台，内容一致；
+仓库主站在 **cnb**，并镜像同步到 **Gitee / GitCode / GitHub** 三个平台，内容一致；
 内置 cnb 云原生构建定时自动更新（详见 [自动更新](#自动更新每周一-0530)）。
 
 ## 仓库地址（平台镜像）
@@ -14,6 +14,7 @@
 | cnb（主仓库） | https://cnb.cool/sfr97/appstore | 自动更新与构建在此运行 |
 | Gitee | https://gitee.com/fr97/appstore | 国内镜像，raw 可直接下载 |
 | GitCode | https://gitcode.com/fr97/appstore | 国内镜像，匿名可克隆（不支持 raw 直出，需 clone） |
+| GitHub | https://github.com/sfr97/appstore | 海外镜像，公开可 clone / raw 下载 |
 
 ---
 
@@ -45,7 +46,7 @@
 | 1Panel | 已安装并正常运行，且存在本地应用目录：默认 `/opt/1panel/resource/apps/local` |
 | 权限 | `root`（全程用 `sudo` 执行；脚本会写入 1Panel 的目录） |
 | 依赖 | `bash`、`curl`、`git`。缺 `git` 时先安装：`apt install -y git` / `yum install -y git` / `apk add git` |
-| 网络 | 能访问 **cnb / Gitee / GitCode 任意一个**（脚本会自动切换）；能拉取 Docker Hub 与 `ghcr.io` 的镜像 |
+| 网络 | 能访问 **cnb / Gitee / GitCode / GitHub 任意一个**（脚本会自动切换）；能拉取 Docker Hub 与 `ghcr.io` 的镜像 |
 | 磁盘 | 仓库本身约 2.5 MB；每个应用的镜像几十 MB 到数百 MB，按需预留 |
 
 > 1Panel 不在 `/opt` 时不用改脚本，执行时加环境变量即可：
@@ -65,6 +66,7 @@
 | cnb（主仓库） | https://cnb.cool/sfr97/appstore | ❌ 需 clone | 自动更新与构建在此运行 |
 | Gitee | https://gitee.com/fr97/appstore | ✅ 是 | 国内较快，raw 可直接下载 |
 | GitCode | https://gitcode.com/fr97/appstore | ❌ 需 clone | 国内较快，匿名可克隆 |
+| GitHub | https://github.com/sfr97/appstore | ✅ 是 | 海外访问快，raw 可直接下载 |
 
 > 各平台仓库内容一致，装哪个都一样。国内机器优先 Gitee / GitCode。
 
@@ -88,6 +90,12 @@ sudo bash -c "$(curl -fsSL https://gitee.com/fr97/appstore/raw/main/install.sh)"
 ```bash
 rm -rf /tmp/1p-apps && git clone --depth 1 https://gitcode.com/fr97/appstore.git /tmp/1p-apps
 sudo bash /tmp/1p-apps/install.sh
+```
+
+**GitHub（一行命令）**
+
+```bash
+sudo bash -c "$(curl -fsSL https://github.com/sfr97/appstore/raw/main/install.sh)"
 ```
 
 > **为什么 Gitee 能 `curl | bash`，cnb / GitCode 要先 clone**
@@ -208,6 +216,7 @@ sudo GIT_TOKEN=<你的cnb访问令牌> \
 git clone https://cnb.cool/sfr97/appstore.git   # cnb（主仓库）
 git clone https://gitee.com/fr97/appstore.git     # Gitee
 git clone https://gitcode.com/fr97/appstore.git  # GitCode
+git clone https://github.com/sfr97/appstore.git   # GitHub
 
 cd appstore
 
