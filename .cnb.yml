@@ -75,7 +75,7 @@ main:
               git remote add github https://sfr97:${GITHUB_TOKEN}@github.com/sfr97/appstore.git
               git push gitee HEAD:main
               git push gitcode HEAD:main
-              git push github HEAD:main
+              git push --force github HEAD:main
 
   # 每周一 05:30（系统时区 Asia/Shanghai）自动同步一次
   "crontab: 30 5 * * 1":
