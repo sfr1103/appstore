@@ -104,9 +104,8 @@ sudo bash -c "$(curl -fsSL https://github.com/sfr97/appstore/raw/main/install.sh
 > `Argument list too long` 或 `invalid option name pipefail`，所以这两个源必须
 > **先 clone 再执行**。
 >
-> **Gitee 那条命令内部走的是哪个源？** 安装脚本克隆仓库时按
-> **cnb → Gitee → GitCode** 顺序尝试，失败自动换下一个，所以即便用 Gitee 的
-> `curl | bash`，拉仓库内容也会优先走主仓库。
+> **Gitee / GitHub 那条命令内部走的是哪个源？** 安装脚本克隆仓库时按
+> **GitCode → Gitee → GitHub** 顺序尝试，失败自动换下一个，国内优先命中。
 
 ### 第 2 步：看懂脚本输出
 
@@ -378,7 +377,7 @@ sudo bash /tmp/1p-apps/install.sh
 
 **4. 三个源都克隆失败**
 
-- 检查网络/DNS：`curl -I https://gitee.com`、`curl -I https://cnb.cool`；
+- 检查网络/DNS：`curl -I https://gitee.com`、`curl -I https://gitcode.com`、`curl -I https://github.com`；
 - 私有 fork 需要令牌：`sudo GIT_TOKEN=xxx bash -c "…"`；
 - 也可以手动 clone 后用方式 A 复制。
 
