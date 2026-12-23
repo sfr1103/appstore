@@ -1,8 +1,9 @@
 services:
   pixhelf:
-    image: ghcr.io/sfr1103/dh-pixhelf:0.4.1
-    # Mirror fallback for mainland China — same image, faster pull.
-    # image: ghcr.nju.edu.cn/sfr1103/dh-pixhelf:0.4.1
+    image: ghcr.nju.edu.cn/sfr1103/dh-pixhelf:0.4.1
+    # Nanjing University mirror (ghcr.nju.edu.cn) — fastest inside mainland China.
+    # Swap the line above for the line below if the mirror is unreachable.
+    # image: ghcr.io/sfr1103/dh-pixhelf:0.4.1
     # Upstream image: eureka6688/pixhelf:0.4.1
     container_name: ${CONTAINER_NAME}
     restart: always

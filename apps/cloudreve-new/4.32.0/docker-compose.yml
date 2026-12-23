@@ -2,10 +2,10 @@ services:
   cloudreve:
     # Self-built image, source repo: sfr97/Cloudreve-New
     # Pinned to 4.30.0 (one dir per released tag).
-    image: ghcr.io/sfr97/cloudreve-new:v4.32.0
-    # Mirror fallback for mainland China — same image, faster pull.
-    # Swap the line above for the line below if ghcr.io is slow.
-    # image: ghcr.nju.edu.cn/sfr97/cloudreve-new:4.30.0
+    image: ghcr.nju.edu.cn/sfr97/cloudreve-new:v4.32.0
+    # Nanjing University mirror (ghcr.nju.edu.cn) — fastest inside mainland China.
+    # Swap the line above for the line below if the mirror is unreachable.
+    # image: ghcr.io/sfr97/cloudreve-new:v4.32.0
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     networks:

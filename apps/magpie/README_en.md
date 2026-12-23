@@ -10,7 +10,7 @@ The container runs in **gateway mode**: there are no agents inside it to wire up
 
 ## Faster pulls in mainland China
 
-The default is `ghcr.io`, which is often slow or times out from there. Each compose file already carries a commented mirror line right below the image — swap `image:` for it, same path and tag:
+The default is the Nanjing University mirror `ghcr.nju.edu.cn`, which is the fastest from mainland China. If that mirror is unreachable, each compose file carries a commented `ghcr.io` line right below the image — swap `image:` for it, same path and tag:
 
 ```yaml
 image: ghcr.nju.edu.cn/yetone/magpie:0.1.7195

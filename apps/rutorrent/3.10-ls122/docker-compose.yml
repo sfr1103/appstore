@@ -2,10 +2,10 @@ services:
   rutorrent:
     # NOTE: linuxserver/rutorrent is DEPRECATED upstream (2025-03-22); consider
     # migrating to crazy-max/docker-rtorrent-rutorrent for long-term use.
-    image: ghcr.io/linuxserver/rutorrent:v3.10-ls122
-    # Mirror fallback for mainland China — same image, faster pull.
-    # Swap the line above for the line below if ghcr.io is slow.
-    # image: ghcr.nju.edu.cn/linuxserver/rutorrent:v3.10-ls122
+    image: ghcr.nju.edu.cn/linuxserver/rutorrent:v3.10-ls122
+    # Nanjing University mirror (ghcr.nju.edu.cn) — fastest inside mainland China.
+    # Swap the line above for the line below if the mirror is unreachable.
+    # image: ghcr.io/linuxserver/rutorrent:v3.10-ls122
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     networks:

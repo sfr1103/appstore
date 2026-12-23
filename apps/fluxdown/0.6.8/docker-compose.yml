@@ -1,9 +1,9 @@
 services:
   fluxdown-server:
-    image: ghcr.io/zerx-lab/fluxdown-server:0.6.8
-    # Mirror fallback for mainland China — same image, faster pull.
-    # Swap the line above for the line below if ghcr.io is slow.
-    # image: ghcr.nju.edu.cn/zerx-lab/fluxdown-server:0.6.8
+    image: ghcr.nju.edu.cn/zerx-lab/fluxdown-server:0.6.8
+    # Nanjing University mirror (ghcr.nju.edu.cn) — fastest inside mainland China.
+    # Swap the line above for the line below if the mirror is unreachable.
+    # image: ghcr.io/zerx-lab/fluxdown-server:0.6.8
     container_name: ${CONTAINER_NAME}
     restart: always
     networks:

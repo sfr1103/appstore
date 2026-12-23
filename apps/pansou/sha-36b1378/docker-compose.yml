@@ -2,10 +2,10 @@ services:
   pansou:
     # Pinned by digest — upstream publishes no versioned tags.
     # Auto-update cannot track this app; bump the digest manually.
-    image: ghcr.io/fish2018/pansou-web@sha256:36b137896fc0de747ec12b0196d9f45da29c671438897dae19135ab1f784d0d7
-    # Mirror fallback for mainland China — same image, faster pull.
-    # Swap the line above for the line below if ghcr.io is slow.
-    # image: ghcr.nju.edu.cn/fish2018/pansou-web@sha256:36b137896fc0de747ec12b0196d9f45da29c671438897dae19135ab1f784d0d7
+    image: ghcr.nju.edu.cn/fish2018/pansou-web@sha256:36b137896fc0de747ec12b0196d9f45da29c671438897dae19135ab1f784d0d7
+    # Nanjing University mirror (ghcr.nju.edu.cn) — fastest inside mainland China.
+    # Swap the line above for the line below if the mirror is unreachable.
+    # image: ghcr.io/fish2018/pansou-web@sha256:36b137896fc0de747ec12b0196d9f45da29c671438897dae19135ab1f784d0d7
     container_name: ${CONTAINER_NAME}
     restart: always
     networks:

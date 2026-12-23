@@ -1,8 +1,9 @@
 services:
   danmu-api:
-    image: ghcr.io/sfr1103/dh-danmu-api:1.22.3
-    # Mirror fallback for mainland China — same image, faster pull.
-    # image: ghcr.nju.edu.cn/sfr1103/dh-danmu-api:1.22.3
+    image: ghcr.nju.edu.cn/sfr1103/dh-danmu-api:1.22.3
+    # Nanjing University mirror (ghcr.nju.edu.cn) — fastest inside mainland China.
+    # Swap the line above for the line below if the mirror is unreachable.
+    # image: ghcr.io/sfr1103/dh-danmu-api:1.22.3
     # Upstream image: logvar/danmu-api:1.22.3
     container_name: ${CONTAINER_NAME}
     restart: always

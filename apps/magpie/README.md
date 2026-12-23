@@ -10,7 +10,7 @@ magpie 把已经付费的各种 AI 套餐（Claude、ChatGPT、Copilot、GLM Cod
 
 ## 国内拉取镜像
 
-默认走 `ghcr.io`，国内的机器常常慢或超时。compose 里镜像行下面已经备了一行注释，把 `image:` 换成它即可，路径与 tag 完全一致：
+默认走南京大学反代 `ghcr.nju.edu.cn`，国内直连最快。若镜像站不可用，compose 里镜像行下面备了一行 `ghcr.io` 注释，把它换回 `image:` 即可，路径与 tag 完全一致：
 
 ```yaml
 image: ghcr.nju.edu.cn/yetone/magpie:0.1.7195

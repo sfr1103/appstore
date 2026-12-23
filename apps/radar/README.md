@@ -63,7 +63,8 @@ head -c 24 /dev/urandom | base64 | tr -d '/+=' | head -c 24
 
 ```yaml
   flaresolverr:
-    image: ghcr.io/flaresolverr/flaresolverr:latest
+    image: ghcr.nju.edu.cn/flaresolverr/flaresolverr:latest
+    # image: ghcr.io/flaresolverr/flaresolverr:latest
     container_name: ${CONTAINER_NAME}-flaresolverr
     restart: unless-stopped
     mem_limit: 400m

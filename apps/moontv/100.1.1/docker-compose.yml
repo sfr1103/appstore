@@ -1,9 +1,9 @@
 services:
   moontv-luna-core:
-    image: ghcr.io/moontechlab/lunatv:v100.1.1
-    # Mirror fallback for mainland China — same image, faster pull.
-    # Swap the line above for the line below if ghcr.io is slow.
-    # image: ghcr.nju.edu.cn/moontechlab/lunatv:v100.1.1
+    image: ghcr.nju.edu.cn/moontechlab/lunatv:v100.1.1
+    # Nanjing University mirror (ghcr.nju.edu.cn) — fastest inside mainland China.
+    # Swap the line above for the line below if the mirror is unreachable.
+    # image: ghcr.io/moontechlab/lunatv:v100.1.1
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     networks:
