@@ -77,6 +77,15 @@ main:
               git push gitcode HEAD:main
               git push --force github HEAD:main
 
+        # 镜像清单联动：apps 里出现新的 ghcr.io/sfr97/dh-* tag 时，把它写进
+        # sfr97/docker-mirror 的 mirror.txt，那边的 Actions 会立刻把镜像转存过去。
+        # 没有新 tag 时脚本直接跳过提交，不会产生空跑。
+        - name: 同步镜像清单到 docker-mirror
+          image: python:3.12-slim
+          script:
+            - apt-get update -qq && apt-get install -y -qq --no-install-recommends git >/dev/null 2>&1
+            - python3 scripts/sync_mirror_list.py --apps apps --repo github.com/sfr97/docker-mirror
+
   # 每周一 05:30（系统时区 Asia/Shanghai）自动同步一次
   "crontab: 30 5 * * 1":
     - imports:
