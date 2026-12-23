@@ -2,7 +2,10 @@ services:
   fastnet:
     # FastNet is published only as the floating "latest" tag upstream; there is
     # no versioned tag to pin. Current binary version is 0.8.10.
-    image: linkease/fastnet:latest
+    image: ghcr.io/sfr97/dh-fastnet:latest
+    # Mirror fallback for mainland China — same image, faster pull.
+    # image: ghcr.nju.edu.cn/sfr97/dh-fastnet:latest
+    # Upstream image: linkease/fastnet:latest
     container_name: ${CONTAINER_NAME}
     restart: always
     networks:

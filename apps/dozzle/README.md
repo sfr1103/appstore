@@ -60,7 +60,7 @@ environment:
 
 ## 版本
 
-镜像固定 `amir20/dozzle:v11.5.0`（当前最新 release，与 latest 同 digest）。多架构：amd64 / arm64 / arm/v6 / arm/v7。
+镜像走自建转存 `ghcr.io/sfr97/dh-dozzle`（国内可换 `ghcr.nju.edu.cn/sfr97/dh-dozzle`，与上游 `amir20/dozzle` 同 digest）。多架构：amd64 / arm64 / arm/v6 / arm/v7。
 
 > 注意：Dozzle 官方 README 里举例的版本号是旧版，实际最新是 v11.5.0，以本包为准。
 
