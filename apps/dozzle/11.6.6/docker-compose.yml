@@ -1,9 +1,9 @@
 services:
   dozzle:
-    image: ghcr.io/sfr1103/dh-dozzle:v11.6.2
+    image: ghcr.io/sfr1103/dh-dozzle:v11.6.6
     # Mirror fallback for mainland China — same image, faster pull.
-    # image: ghcr.nju.edu.cn/sfr1103/dh-dozzle:v11.6.2
-    # Upstream image: amir20/dozzle:v11.6.2
+    # image: ghcr.nju.edu.cn/sfr1103/dh-dozzle:v11.6.6
+    # Upstream image: amir20/dozzle:v11.6.6
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     networks:
