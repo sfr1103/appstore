@@ -11,10 +11,14 @@
 
 | 平台 | 地址 | 说明 |
 |---|---|---|
-| cnb（主仓库） | https://cnb.cool/sfr97/appstore | 自动更新与构建在此运行 |
+| cnb（主仓库） | https://cnb.cool/u/sfr97/appstore | 自动更新与构建在此运行 |
 | Gitee | https://gitee.com/fr97/appstore | 国内镜像，raw 可直接下载 |
 | GitCode | https://gitcode.com/fr97/appstore | 国内镜像，匿名可克隆（不支持 raw 直出，需 clone） |
 | GitHub | https://github.com/sfr97/appstore | 海外镜像，公开可 clone / raw 下载 |
+
+> cnb 的网页地址现在是 `https://cnb.cool/u/sfr97/appstore`（带 `/u/` 前缀）。
+> **git 克隆仍用不带 `/u/` 的形式**：`https://cnb.cool/sfr97/appstore.git`
+> —— `/u/` 形式对 git 请求返回 400，实测不可克隆。
 
 ---
 
@@ -63,12 +67,13 @@
 
 | 平台 | 仓库地址 | 支持 `curl \| bash` | 说明 |
 |---|---|---|---|
-| cnb（主仓库） | https://cnb.cool/sfr97/appstore | ❌ 需 clone | 自动更新与构建在此运行 |
+| cnb（主仓库） | https://cnb.cool/u/sfr97/appstore | ❌ 需 clone | 自动更新与构建在此运行 |
 | Gitee | https://gitee.com/fr97/appstore | ✅ 是 | 国内较快，raw 可直接下载 |
 | GitCode | https://gitcode.com/fr97/appstore | ❌ 需 clone | 国内较快，匿名可克隆 |
 | GitHub | https://github.com/sfr97/appstore | ✅ 是 | 海外访问快，raw 可直接下载 |
 
 > 各平台仓库内容一致，装哪个都一样。国内机器优先 Gitee / GitCode。
+> 表格里是网页地址；cnb 克隆时**去掉 `/u/`**，即 `https://cnb.cool/sfr97/appstore.git`。
 
 ### 第 1 步：执行安装命令
 

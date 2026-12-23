@@ -10,7 +10,11 @@ The primary repo lives on **cnb**, mirrored to **Gitee / GitCode**; content is i
 
 | Platform | Repository | Supports `curl \| bash` | Notes |
 |---|---|---|---|
-| cnb (primary) | https://cnb.cool/sfr97/appstore | ❌ clone first | Auto-update and builds run here; private, token required |
+| cnb (primary) | https://cnb.cool/u/sfr97/appstore | ❌ clone first | Auto-update and builds run here |
+
+> The cnb web URL now carries a `/u/` prefix (`https://cnb.cool/u/sfr97/appstore`).
+> **Git still clones without it**: `https://cnb.cool/sfr97/appstore.git`
+> — the `/u/` form answers git with 400 and cannot be cloned.
 | Gitee | https://gitee.com/fr97/appstore | ✅ yes | Faster in mainland China, raw files work |
 | GitCode | https://gitcode.com/fr97/appstore | ❌ clone first | Faster in mainland China, anonymous clone works |
 
@@ -103,7 +107,7 @@ no update.
 Clone from any of the platforms:
 
 ```bash
-git clone https://cnb.cool/sfr97/appstore.git    # cnb (primary, token required)
+git clone https://cnb.cool/sfr97/appstore.git    # cnb (primary; public, no token needed)
 git clone https://gitee.com/fr97/appstore.git     # Gitee
 git clone https://gitcode.com/fr97/appstore.git  # GitCode
 
