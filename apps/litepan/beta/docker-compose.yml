@@ -1,8 +1,8 @@
 services:
   litepan:
-    image: ghcr.io/sfr97/dh-litepan:beta
+    image: ghcr.io/sfr1103/dh-litepan:beta
     # Mirror fallback for mainland China — same image, faster pull.
-    # image: ghcr.nju.edu.cn/sfr97/dh-litepan:beta
+    # image: ghcr.nju.edu.cn/sfr1103/dh-litepan:beta
     # Upstream image: ponphil/litepan:beta
     container_name: ${CONTAINER_NAME}
     restart: always

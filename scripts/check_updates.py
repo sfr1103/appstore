@@ -163,7 +163,7 @@ def version_dirs(app_dir: Path) -> list[str]:
 def current_image(app_dir: Path) -> tuple[str, str]:
     """Upstream image ref and its version dir, from the newest local version dir.
 
-    Mirrored apps point `image:` at ghcr.io/sfr97/dh-*, which only holds the tags
+    Mirrored apps point `image:` at ghcr.io/sfr1103/dh-*, which only holds the tags
     we already mirrored, so querying it would look "already current" forever.
     The real upstream ref lives in the `# Upstream image:` line under it.
     """
@@ -177,7 +177,7 @@ def current_image(app_dir: Path) -> tuple[str, str]:
     if not m:
         raise ValueError(f"{app_dir.name}: no image line in {compose}")
     image = m.group(1).strip().strip('"')
-    if image.startswith("ghcr.io/sfr97/"):
+    if image.startswith("ghcr.io/sfr1103/"):
         up = UPSTREAM_RE.search(text)
         if not up:
             raise ValueError(

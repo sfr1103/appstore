@@ -1,8 +1,8 @@
 services:
   hubcmd-ui:
-    image: ghcr.io/sfr97/dh-hubcmd-ui:v5.1.9
+    image: ghcr.io/sfr1103/dh-hubcmd-ui:v5.1.9
     # Mirror fallback for mainland China — same image, faster pull.
-    # image: ghcr.nju.edu.cn/sfr97/dh-hubcmd-ui:v5.1.9
+    # image: ghcr.nju.edu.cn/sfr1103/dh-hubcmd-ui:v5.1.9
     # Upstream image: dqzboy/hubcmd-ui:v5.1.9
     container_name: "${CONTAINER_NAME}"
     restart: always
@@ -22,9 +22,9 @@ services:
     labels:
       createdBy: Apps
   go-proxy:
-    image: ghcr.io/sfr97/dh-registry:v5.1.9
+    image: ghcr.io/sfr1103/dh-registry:v5.1.9
     # Mirror fallback for mainland China — same image, faster pull.
-    # image: ghcr.nju.edu.cn/sfr97/dh-registry:v5.1.9
+    # image: ghcr.nju.edu.cn/sfr1103/dh-registry:v5.1.9
     # Upstream image: dqzboy/registry:v5.1.9
     container_name: "${CONTAINER_NAME}-go-proxy"
     restart: always
