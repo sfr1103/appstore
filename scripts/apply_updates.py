@@ -178,6 +178,19 @@ def retag_compose(compose: Path, new_tag: str, extra_repos: set[str] | None = No
         text = text[: m.start(3)] + new_ref + text[m.end(3) :]
         changed.append(("" if not m.group(2) else "# ") + f"image: {new_ref}")
 
+    # Keep the "# Upstream image:" note in step with the tag. The version checker
+    # reads that note to find the real upstream repo, so a stale tag there would
+    # make the next run compare against the wrong version.
+    old_tag = active[0].group(3).strip().rsplit("/", 1)[-1]
+    if ":" in old_tag:
+        old_tag = old_tag.rsplit(":", 1)[-1]
+    up_re = re.compile(r"^(\s*#\s*Upstream image:\s*\S+):(\S+)[ \t]*$", re.M)
+
+    def up_sub(m: re.Match) -> str:
+        return f"{m.group(1)}:{new_tag}" if m.group(2) == old_tag else m.group(0)
+
+    text = up_re.sub(up_sub, text)
+
     if not changed:
         raise ValueError(f"image tag already {new_tag} in {compose}")
     compose.write_text(text, encoding="utf-8")

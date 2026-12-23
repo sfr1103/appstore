@@ -54,6 +54,8 @@ def http_get(url: str, headers: dict, timeout: int = 30, attempts: int = 4):
 # Tags that float and can never be "a new version" on their own.
 FLOATING_TAGS = {"latest", "main", "master", "beta", "dev", "nightly", "edge", "stable", "unstable"}
 
+UPSTREAM_RE = re.compile(r"^\s*#\s*Upstream image:\s*(\S+)\s*$", re.M)
+
 SEMVER_RE = re.compile(r"^v?(\d+(?:\.\d+)*)(?:-(\w.*))?$")
 
 # Pre-release / test-build suffixes. Upstreams routinely publish -rc.0,
@@ -159,7 +161,12 @@ def version_dirs(app_dir: Path) -> list[str]:
 
 
 def current_image(app_dir: Path) -> tuple[str, str]:
-    """Image ref and its version dir, from the newest local version dir."""
+    """Upstream image ref and its version dir, from the newest local version dir.
+
+    Mirrored apps point `image:` at ghcr.io/sfr97/dh-*, which only holds the tags
+    we already mirrored, so querying it would look "already current" forever.
+    The real upstream ref lives in the `# Upstream image:` line under it.
+    """
     dirs = version_dirs(app_dir)
     if not dirs:
         raise ValueError(f"{app_dir.name}: no version directories")
@@ -169,7 +176,15 @@ def current_image(app_dir: Path) -> tuple[str, str]:
     m = re.search(r"^\s*image:\s*(.+)$", text, re.M)
     if not m:
         raise ValueError(f"{app_dir.name}: no image line in {compose}")
-    return m.group(1).strip().strip('"\''), newest
+    image = m.group(1).strip().strip('"')
+    if image.startswith("ghcr.io/sfr97/"):
+        up = UPSTREAM_RE.search(text)
+        if not up:
+            raise ValueError(
+                f"{app_dir.name}: mirrored to {image} but no '# Upstream image:' line in {compose.name}"
+            )
+        image = up.group(1).strip()
+    return image, newest
 
 
 def series_alias(tag: str, all_tags: list[str], current_tag: str) -> bool:
