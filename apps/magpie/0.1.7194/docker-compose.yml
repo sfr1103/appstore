@@ -1,0 +1,51 @@
+services:
+  magpie:
+    # The installer substitutes the instance name, so several instances can
+    # coexist on one host.
+    container_name: ${CONTAINER_NAME}
+    image: ghcr.io/yetone/magpie:0.1.7194
+    # Mirror fallback for mainland China — same image, faster pull.
+    # Swap the line above for the line below if ghcr.io is slow.
+    # image: ghcr.nju.edu.cn/yetone/magpie:0.1.7194
+    restart: always
+    # The image's default command is `magpie serve`, the gateway alone with no
+    # browser UI. `web --addr 0.0.0.0:3430 --no-open` adds the UI on 3430 and
+    # makes it listen on the container interface instead of loopback only,
+    # which is what makes the published port reachable. --no-open keeps it from
+    # trying to launch a desktop browser that does not exist in the container.
+    command:
+      - web
+      - --addr
+      - 0.0.0.0:3430
+      - --no-open
+    ports:
+      # 3425 is the gateway agents call (OpenAI / Anthropic / Gemini flavoured
+      # endpoints under /v1). 3430 is the browser UI, which also answers the
+      # gateway's /v1 routes, so a reverse proxy needs only this one.
+      - ${PANEL_APP_PORT_GATEWAY}:3425
+      - ${PANEL_APP_PORT_HTTP}:3430
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+      # Signs the browser UI in. Set (16+ chars of letters, digits, - . _ ~)
+      # the key survives restarts and a browser stays signed in; without it
+      # every start mints a new key and the old link stops working. The UI is
+      # opened as http://<host>:<port>/?k=<key>.
+      MAGPIE_WEB_KEY: ${MAGPIE_WEB_KEY}
+      # Address printed for agents and used in generated links. Point it at the
+      # host's LAN IP (e.g. http://192.168.1.10:3425) so other machines are
+      # told a reachable URL; leave empty to keep 127.0.0.1.
+      MAGPIE_PUBLIC_URL: ${MAGPIE_PUBLIC_URL:-}
+    volumes:
+      # Providers, keys, sign-ins, plugins and usage all live under /config.
+      # The image runs as uid 65532; scripts/init.sh hands this directory to
+      # that uid before first start, otherwise writes fail with EACCES.
+      - ./data:/config
+    labels:
+      createdBy: Apps
+
+    networks:
+      - 1panel-network
+
+networks:
+  1panel-network:
+    external: true

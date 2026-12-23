@@ -121,9 +121,9 @@ sudo bash -c "$(curl -fsSL https://github.com/sfr97/appstore/raw/main/install.sh
 [信息] 克隆 https://gitcode.com/fr97/appstore.git
 [成功] 克隆成功
 
-[成功] 新安装 24 个，更新 0 个，无变化 0 个
+[成功] 新安装 26 个，更新 0 个，无变化 0 个
 
-[成功] 本地应用目录目前共 24 个应用
+[成功] 本地应用目录目前共 26 个应用
 
 面板里的下一步（必须手动，脚本无法操作面板 UI）：
   1. 应用商店 → 右上角「更多」→ 选「本地」
@@ -202,7 +202,7 @@ sudo GIT_TOKEN=<你的cnb访问令牌> \
 4. **安装**：点「安装」，1Panel 会拉镜像并 `docker compose up`；
 5. **访问**：安装完成后在「已安装」里可以看到访问地址。
 
-只想装某一个应用、不想要全部 24 个？用 [手动安装](#手动安装不想用脚本) 里的
+只想装某一个应用、不想要全部 26 个？用 [手动安装](#手动安装不想用脚本) 里的
 「只复制一个目录」方式即可。
 
 ---
@@ -431,6 +431,7 @@ compose 里通常已带一行注释的国内镜像兜底（`ghcr.nju.edu.cn/...`
 | Dozzle 日志查看 | `dozzle` | 11.5.0 | Docker 容器日志实时查看 |
 | Cloudreve 云盘 | `cloudreve-new` | 4.34.0 | 自建镜像 sfr97/Cloudreve-New |
 | Docker Proxy 镜像加速 | `docker-proxy` | 5.1.9 | 多仓库镜像加速 + HubCMD 管理面板（双服务） |
+| magpie AI 编程网关 | `magpie` | 0.1.7195 | 多个 AI 套餐汇成一个网关，给 Claude Code / Codex 等换模型（双端口） |
 | 其他 | `3x-ui` `danmu-api` `fluxdown` `ghproxy` `hubproxy` `lite` `litepan` `oneimg` `pansou` `taosync` `tyopen` | 见各自目录 | — |
 
 > 表中的「版本」是撰写时的最新版本。仓库每周一 05:30 自动同步上游新版本，
@@ -519,8 +520,8 @@ git log --oneline -- apps/dozzle
 
 ### 版本目录与历史版本
 
-每个应用下的每个子目录都是一个**可在 1Panel 中选择安装的版本**。当前共 **194 个
-版本目录**（24 个应用）。
+每个应用下的每个子目录都是一个**可在 1Panel 中选择安装的版本**。当前共 **68 个
+版本目录**（26 个应用）。
 
 历史版本按以下规则补齐：
 

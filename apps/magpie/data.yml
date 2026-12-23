@@ -1,0 +1,33 @@
+name: magpie
+tags:
+  - "实用工具"
+title: "magpie AI 编程网关"
+description: "把已经付费的各种 AI 套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）汇成一个本地网关，让 Claude Code、Codex、Claude Desktop 等编码智能体任选模型，某个套餐额度用尽时自动切到下一个。容器内以网关模式运行：浏览器里管理供应商与密钥、按组做模型路由与配额兜底、查看 token 与费用统计，并通过 3425 端口对局域网内的智能体提供 OpenAI / Anthropic / Gemini 三种协议入口。"
+additionalProperties:
+  key: magpie
+  name: magpie
+  tags:
+    - Tool
+  shortDescZh: "把多个 AI 套餐汇成一个网关，给所有编码智能体换模型"
+  shortDescEn: "Pool every AI plan into one gateway for all coding agents"
+  description:
+    en: "Pools every plan you already pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — behind one local gateway, so Claude Code, Codex, Claude Desktop and other coding agents can use any model, and the next plan takes over when one runs out. Runs in gateway mode in the container: manage providers and keys in the browser, route models in groups with quota fallback, track tokens and cost, and serve agents on port 3425 through OpenAI, Anthropic and Gemini flavoured endpoints."
+    es-es: "Reune todos los planes de IA que ya pagas (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code y mas) detras de una sola puerta de enlace local, para que Claude Code, Codex, Claude Desktop y otros agentes de codigo usen cualquier modelo, y el siguiente plan tome el relevo cuando uno se agota. Se ejecuta en modo pasarela dentro del contenedor: gestiona proveedores y claves en el navegador, enruta modelos por grupos con respaldo de cuota, consulta el consumo de tokens y coste, y sirve a los agentes en el puerto 3425 con endpoints de estilo OpenAI, Anthropic y Gemini."
+    ja: "すでに契約している AI プラン（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code など）を 1 つのローカルゲートウェイに集約し、Claude Code、Codex、Claude Desktop などのコーディングエージェントがあらゆるモデルを使えるようにします。あるプランの枠が尽きれば次のプランが自動で引き継ぎます。コンテナ内ではゲートウェイモードで動作し、ブラウザでプロバイダーとキーを管理、グループ単位のモデルルーティングとクォータ時のフォールバック、トークン数とコストの集計が可能で、3425 番ポートで OpenAI / Anthropic / Gemini 形式のエンドポイントをエージェントに提供します。"
+    ms: "Menggabungkan semua pelan AI yang anda sudah bayar (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code dan lain-lain) di belakang satu get laluan tempatan, supaya Claude Code, Codex, Claude Desktop dan ejen pengekodan lain boleh menggunakan mana-mana model, dan pelan seterusnya mengambil alih apabila satu kehabisan. Berjalan dalam mod get laluan dalam kontena: urus pembekal dan kunci dalam pelayar, halakan model mengikut kumpulan dengan sandaran kuota, jejak token dan kos, serta layan ejen pada port 3425 melalui titik akhir gaya OpenAI, Anthropic dan Gemini."
+    pt-br: "Reune todos os planos de IA que voce ja paga (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code e outros) atras de um unico gateway local, para que Claude Code, Codex, Claude Desktop e outros agentes de codigo usem qualquer modelo, e o proximo plano assuma quando um acabar. Roda em modo gateway no contêiner: gerencie provedores e chaves no navegador, roteie modelos por grupos com fallback de cota, acompanhe tokens e custo, e atenda os agentes na porta 3425 com endpoints nos formatos OpenAI, Anthropic e Gemini."
+    ru: "Объединяет все уже оплаченные тарифы ИИ (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code и другие) за одним локальным шлюзом, чтобы Claude Code, Codex, Claude Desktop и другие агенты для кода могли использовать любую модель, а при исчерпании лимита подхватывался следующий тариф. В контейнере работает в режиме шлюза: управление провайдерами и ключами в браузере, маршрутизация моделей по группам с резервом по квоте, учёт токенов и затрат, а агенты обращаются к порту 3425 через эндпоинты в форматах OpenAI, Anthropic и Gemini."
+    ko: "이미 결제한 AI 요금제(Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code 등)를 하나의 로컬 게이트웨이로 묶어, Claude Code, Codex, Claude Desktop 등 코딩 에이전트가 어떤 모델이든 사용할 수 있게 하고, 한 요금제가 소진되면 다음 요금제가 자동으로 이어받습니다. 컨테이너에서는 게이트웨이 모드로 동작하며, 브라우저에서 공급자와 키를 관리하고 그룹 단위 모델 라우팅과 쿼터 폴백, 토큰·비용 집계를 제공하며, 3425 포트로 OpenAI / Anthropic / Gemini 형식 엔드포인트를 에이전트에 제공합니다."
+    zh-Hant: "把已經付費的各種 AI 方案（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）匯集成一個本地閘道，讓 Claude Code、Codex、Claude Desktop 等編碼代理自由選擇模型，某個方案額度用盡時自動切換到下一個。容器內以閘道模式執行：在瀏覽器管理供應商與金鑰、依群組做模型路由與額度備援、檢視 token 與費用統計，並透過 3425 埠對區域網路內的代理提供 OpenAI / Anthropic / Gemini 三種協定入口。"
+    zh: "把已经付费的各种 AI 套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）汇成一个本地网关，让 Claude Code、Codex、Claude Desktop 等编码智能体任选模型，某个套餐额度用尽时自动切到下一个。容器内以网关模式运行：浏览器里管理供应商与密钥、按组做模型路由与配额兜底、查看 token 与费用统计，并通过 3425 端口对局域网内的智能体提供 OpenAI / Anthropic / Gemini 三种协议入口。"
+    tr: "Zaten odediginiz tum AI planlarini (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code ve daha fazlasi) tek bir yerel gecit arkasinda toplar; boylece Claude Code, Codex, Claude Desktop ve diger kodlama ajanlari istedigi modeli kullanabilir, bir plan tukendiginde siradaki devreye girer. Konteynerde gecit modunda calisir: saglayicilari ve anahtarlari tarayicidan yonetin, gruplar halinde model yonlendirme ve kota yedegi yapin, token ve maliyet takibi tutun; ajanlara 3425 portundan OpenAI, Anthropic ve Gemini formatlarinda uclar sunun."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://usemagpie.ai
+  github: https://github.com/yetone/magpie
+  document: https://usemagpie.ai/docs/docker

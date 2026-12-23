@@ -139,6 +139,7 @@ apps/<key>/
 | Dozzle | `dozzle` | 11.5.0 | Real-time Docker log viewer |
 | Cloudreve | `cloudreve-new` | 4.19.5 | Self-hosted cloud drive |
 | Docker Proxy | `docker-proxy` | 5.1.9 | Multi-registry acceleration + HubCMD UI (2 services) |
+| magpie | `magpie` | 0.1.7195 | Pools every AI plan into one gateway for Claude Code / Codex (2 ports) |
 | Others | `3x-ui` `danmu-api` `fluxdown` `ghproxy` `hubproxy` `lite` `litepan` `oneimg` `pansou` `taosync` `tyopen` | see each dir | — |
 
 ## Important notes

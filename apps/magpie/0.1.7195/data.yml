@@ -1,0 +1,95 @@
+additionalProperties:
+  formFields:
+  - default: 3425
+    edit: true
+    envKey: PANEL_APP_PORT_GATEWAY
+    labelEn: Gateway Port
+    labelZh: 网关端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Gateway Port
+      es-es: Puerto de pasarela
+      ja: ゲートウェイポート
+      ms: Port Get Laluan
+      pt-br: Porta do gateway
+      ru: Порт шлюза
+      ko: 게이트웨이 포트
+      zh-Hant: 閘道埠
+      zh: 网关端口
+      tr: Gecit Portu
+  - default: 3430
+    edit: true
+    envKey: PANEL_APP_PORT_HTTP
+    labelEn: Web UI Port
+    labelZh: 管理页端口
+    required: true
+    rule: paramPort
+    type: number
+    label:
+      en: Web UI Port
+      es-es: Puerto de la interfaz web
+      ja: Web UI ポート
+      ms: Port UI Web
+      pt-br: Porta da interface web
+      ru: Порт веб-интерфейса
+      ko: 웹 UI 포트
+      zh-Hant: 管理頁埠
+      zh: 管理页端口
+      tr: Web Arayuz Portu
+  - default: magpie-web-key-please-change
+    edit: true
+    envKey: MAGPIE_WEB_KEY
+    labelEn: Web UI Key
+    labelZh: 管理页密钥
+    required: true
+    rule: paramCommon
+    type: password
+    label:
+      en: Web UI Key
+      es-es: Clave de la interfaz web
+      ja: Web UI キー
+      ms: Kunci UI Web
+      pt-br: Chave da interface web
+      ru: Ключ веб-интерфейса
+      ko: 웹 UI 키
+      zh-Hant: 管理頁金鑰
+      zh: 管理页密钥
+      tr: Web Arayuz Anahtari
+  - default: ""
+    edit: true
+    envKey: MAGPIE_PUBLIC_URL
+    labelEn: Public Gateway URL
+    labelZh: 对外网关地址
+    required: false
+    type: text
+    label:
+      en: Public Gateway URL (optional)
+      es-es: URL publica de la pasarela (opcional)
+      ja: 公開ゲートウェイ URL（任意）
+      ms: URL Get Laluan Awam (pilihan)
+      pt-br: URL publica do gateway (opcional)
+      ru: Публичный URL шлюза (необязательно)
+      ko: 공개 게이트웨이 URL (선택)
+      zh-Hant: 對外閘道位址（選填）
+      zh: 对外网关地址（选填）
+      tr: Genel Gecit URL'si (istege bagli)
+  - default: Asia/Shanghai
+    edit: true
+    envKey: TZ
+    labelEn: Timezone
+    labelZh: 时区
+    required: false
+    type: text
+    label:
+      en: Timezone
+      es-es: Zona horaria
+      ja: タイムゾーン
+      ms: Zon Waktu
+      pt-br: Fuso horario
+      ru: Часовой пояс
+      ko: 시간대
+      zh-Hant: 時區
+      zh: 时区
+      tr: Saat Dilimi
