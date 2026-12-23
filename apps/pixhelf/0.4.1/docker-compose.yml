@@ -1,0 +1,31 @@
+services:
+  pixhelf:
+    image: eureka6688/pixhelf:0.4.1
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:3002
+    environment:
+      # Log timestamps and scan scheduling use this zone.
+      TZ: ${TZ:-Asia/Shanghai}
+      # NOTE: do NOT add empty PIXHELF_* variables here. src/config.rs rejects
+      # an empty value for any of them and aborts startup. Add only when set,
+      # e.g. behind a reverse proxy:
+      #   PIXHELF_PUBLIC_URL: https://photos.example.com
+      #   PIXHELF_TRUSTED_PROXIES: 172.16.0.0/12
+    volumes:
+      # Gallery: original photos and videos. Must be writable because the admin
+      # uploads and manages files here (the older :ro form is out of date).
+      - ./pic:/data/pic
+      # Application data: accounts, settings, search index and thumbnails all
+      # live under CACHE_DIR (default /data/.pixhelf-data/thumbnails, so this
+      # covers /data/.pixhelf-data). Upstream renamed it from .pixhelf-cache;
+      # a leftover .pixhelf-cache would make the binary abort on startup.
+      - ./data:/data/.pixhelf-data
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true
